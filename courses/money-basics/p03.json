@@ -1,0 +1,19 @@
+{"slides":[
+{"t":"key","term":"Return","def":"How much you gained or lost, as a percent of what you put in.","note":"You put in 100 and it becomes 108. Return = +8%."},
+{"t":"key","term":"Risk","def":"The chance that the result is different from what you expected, including losing money. Not only the bad side: big swings both ways."},
+{"t":"flow","title":"The basic trade-off","items":["Low risk (cash, safe bonds)","Medium risk (mixed funds)","High risk (stocks, single companies)"],"caption":"Lower risk usually means a lower expected return. Higher expected return usually means bigger swings. No free lunch."},
+{"t":"key","term":"Volatility","def":"How much a price jumps up and down. It is often measured with the **standard deviation** of returns.","note":"A calm investment moves a little each day. A volatile one can move 5% in a day."},
+{"t":"key","term":"Drawdown","def":"The fall from a high point down to a low point, before it recovers.","note":"The US stock index S&P 500 fell about 57% from October 2007 to March 2009, and about 34% in a month in early 2020."},
+{"t":"bars","title":"The gain you need to get back to even","data":[["After -10%",11],["After -20%",25],["After -33%",50],["After -50%",100],["After -75%",300]],"unit":"%","caption":"Losses are hard to repair. A 50% fall needs a 100% rise."},
+{"t":"example","title":"Why -50% then +50% is not even","problem":"You have 100. It falls 50%, then rises 50%. What do you have?","steps":["After the fall: 100 × 0.5 = 50.","After the rise: 50 × 1.5 = 75."],"answer":"75, not 100. This is why avoiding huge losses matters."},
+{"t":"text","title":"Risk you can pick and risk you cannot","bullets":["**One company can fail.** You can reduce this by owning many (Part 6).","**The whole market can fall.** You cannot remove this, you can only choose how much to take.","Your real risk: needing the money when prices are low."]}
+],
+"summary":["Return is gain as a percent. Risk is how uncertain and how bad the outcome can be.","Higher expected return comes with bigger swings.","A drawdown is a fall from a peak. Big falls need much bigger rises to recover.","Only take risk you can sit through, and do not invest money you need soon."],
+"test":[
+{"type":"num","q":"An investment falls 50%. What rise (in %) do you need to get back to the start?","answer":100,"tol":1,"unit":"%","why":"100 → 50. To go from 50 back to 100 you need to double: +100%."},
+{"type":"mc","q":"Which is usually true?","options":["High expected return with no risk is common","Higher expected return usually means higher risk","Risk only means losing money","Stocks are always safer than bonds"],"answer":1,"why":"Investors want to be paid for taking risk, so assets with bigger swings usually have to offer higher expected returns."},
+{"type":"num","q":"You have 200. It rises 50%, then falls 50%. How much do you have?","answer":150,"tol":0.5,"unit":"","why":"200 × 1.5 = 300, then 300 × 0.5 = 150."},
+{"type":"mc","q":"What is a drawdown?","options":["A fee paid to the broker","The fall from a high point to a later low point","The average yearly return","A type of bond"],"answer":1,"why":"Drawdown measures how far you are below your previous peak."},
+{"type":"mc","q":"You need money for a house deposit in 1 year. Which is the most sensible place for it?","options":["A single growth stock","A stock fund, since stocks win in the long run","A safe savings account","A risky new coin"],"answer":2,"why":"With a 1-year need, a drop could force you to sell at a loss. Long-run averages do not help if the time is short."},
+{"type":"recall","q":"Explain why a 50% loss hurts more than a 50% gain helps.","model":"Because the loss is taken from the bigger number, and the gain is added on the smaller number. 100 → 50 → 75. You need +100% to get back to even."}
+]}

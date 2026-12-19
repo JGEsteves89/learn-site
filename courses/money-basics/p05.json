@@ -1,0 +1,19 @@
+{"slides":[
+{"t":"key","term":"Bond","def":"A loan that you give to a government or a company. They promise to pay you interest and give the money back at a fixed date.","note":"You are the lender, not an owner."},
+{"t":"text","title":"The parts of a bond","bullets":["**Face value:** what you get back at the end (often 1,000).","**Coupon:** the yearly interest, as a percent of face value.","**Maturity:** the date the loan ends."]},
+{"t":"example","title":"A simple bond","problem":"Face value 1,000. Coupon 5%. Maturity 10 years. What do you receive?","steps":["Each year: 5% × 1,000 = 50.","For 10 years: 50 × 10 = 500.","At the end: your 1,000 back."],"answer":"500 of interest and your 1,000 back, if the borrower pays."},
+{"t":"text","title":"Bond risks","bullets":["**Default risk:** the borrower cannot pay. Governments of stable countries are seen as safest. Weaker companies pay higher interest because of this risk.","**Interest rate risk:** see the next slide.","**Inflation risk:** fixed payments buy less if prices rise."]},
+{"t":"flow","title":"Why bond prices fall when rates rise","items":["Market rates rise from 5% to 6%","New bonds pay 6%. Your old bond pays only 5%","Nobody pays full price for your 5% bond","Its price falls until its yield matches the market"],"caption":"Rates up means old bond prices down. Rates down means old bond prices up."},
+{"t":"key","term":"Yield","def":"The return you earn on the bond at the price you pay. If you buy below face value, your yield is higher than the coupon.","note":"A 50 coupon on a bond bought for 900 is a yield of about 5.6% (50 ÷ 900), plus you gain when you get 1,000 back."},
+{"t":"text","title":"Long or short?","bullets":["Longer bonds react **more** to rate changes.","Short bonds are calmer, but earn a bit less usually.","Stocks and bonds often move differently, which is why mixing them can smooth the ride. Not always: in 2022 both fell."]},
+{"t":"think","q":"You hold a 5% bond. Rates in the market now fall to 3%. Is your bond price up or down?","a":"**Up.** Your 5% bond now pays more than new bonds. Buyers will pay a higher price for it."}
+],
+"summary":["A bond is a loan: you get coupons and your face value back at maturity.","Main risks: default, interest rate, inflation.","When market rates rise, existing bond prices fall (and the other way).","Longer bonds move more when rates change."],
+"test":[
+{"type":"mc","q":"Market interest rates rise. What happens to the price of an existing bond with a lower fixed coupon?","options":["It rises","It falls","It stays the same","It is cancelled"],"answer":1,"why":"New bonds pay more, so buyers want a discount on the older, lower-paying bond."},
+{"type":"num","q":"A bond has face value 1,000 and a 4% coupon. How much interest do you get per year?","answer":40,"tol":0.5,"unit":"","why":"4% × 1,000 = 40."},
+{"type":"mc","q":"If you buy a bond, what are you?","options":["An owner of the company","A lender to the borrower","A partner with a vote","A tax collector"],"answer":1,"why":"You lend money. Owners hold shares."},
+{"type":"tf","q":"Bonds are completely risk-free.","answer":false,"why":"They can lose value when rates rise, the borrower can default, and inflation can eat the fixed payments."},
+{"type":"mc","q":"Which bond reacts more to a rise in interest rates?","options":["A bond maturing in 1 year","A bond maturing in 30 years","They react the same","Neither reacts"],"answer":1,"why":"A longer bond is locked into the old rate for longer, so its price moves more."},
+{"type":"recall","q":"Why do bond prices and interest rates move in opposite directions?","model":"Old bonds pay a fixed coupon. If new bonds pay more, the old bond must become cheaper to give buyers the same return. If new bonds pay less, the old one becomes more valuable."}
+]}

@@ -1,0 +1,19 @@
+{"slides":[
+{"t":"key","term":"Interest","def":"The price of using money. A bank pays you interest to hold your savings. You pay interest when you borrow."},
+{"t":"key","term":"Simple interest","def":"Interest is paid only on the money you first put in.","note":"1,000 at 5% simple: you get 50 every year. After 10 years: 1,500."},
+{"t":"key","term":"Compound interest","def":"Interest is also paid on the interest you already earned. Your growth earns growth.","note":"1,000 at 5% compound for 10 years: 1,000 × 1.05 to the power 10 = about 1,629."},
+{"t":"bars","title":"1,000 at 5% after 30 years","data":[["Simple interest",2500],["Compound interest",4322]],"unit":"","caption":"Same rate, same money. The gap grows bigger every year."},
+{"t":"example","title":"How long to double?","problem":"You earn 6% a year, compounded. About how many years to double your money?","steps":["Use the **Rule of 72**: years to double ≈ 72 ÷ rate.","72 ÷ 6 = 12."],"answer":"About 12 years. (The exact answer is 11.9.)"},
+{"t":"text","title":"Time matters more than you think","bullets":["Start early: the last years are where the biggest jumps happen.","At 7%, money doubles about every 10 years.","So 1 unit at age 25 can be about 8 units at age 55 (three doublings)."]},
+{"t":"text","title":"Compounding works against you too","bullets":["Credit card debt often charges 20% or more.","Unpaid interest is added to the debt. Then you pay interest on it.","Paying off high-interest debt is like earning a sure return of the same rate."]},
+{"t":"think","q":"Which is better: 5% for 20 years, or 4% for 25 years? (Both start with 1,000.)","a":"4% for 25 years: 1.04^25 = 2.67, so about 2,666. And 5% for 20 years: 1.05^20 = 2.65, so about 2,653. Almost equal. Time can make up for a lower rate."}
+],
+"summary":["Simple interest uses only your first money. Compound interest also earns on past interest.","1,000 at 5% grows to about 1,629 in 10 years and 4,322 in 30 years.","Rule of 72: years to double ≈ 72 ÷ rate.","Compounding works for savings and against debt."],
+"test":[
+{"type":"num","q":"Rule of 72: at 9% a year, about how many years to double your money?","answer":8,"tol":0.5,"unit":"years","why":"72 ÷ 9 = 8."},
+{"type":"mc","q":"What makes compound interest different from simple interest?","options":["It has a higher rate","You earn interest on past interest too","It is paid more often by law","It only works for banks"],"answer":1,"why":"Compound interest adds the earned interest to the base, so next time it earns interest as well."},
+{"type":"num","q":"You put 1,000 in at 5% simple interest. How much do you have after 10 years?","answer":1500,"tol":1,"unit":"","why":"50 a year × 10 years = 500, plus your 1,000."},
+{"type":"mc","q":"You owe 2,000 on a card at 22% a year and have 2,000 in a savings account at 3%. What is the best first move?","options":["Keep both, savings feel safe","Pay the card with the savings","Invest the 2,000 in stocks","Pay only the minimum on the card"],"answer":1,"why":"The debt costs 22% and the savings earn 3%. Paying the debt gives a sure 22% return. (Keep some emergency cash, see Part 10.)"},
+{"type":"tf","q":"Compound interest grows the same amount every year.","answer":false,"why":"It grows by a bigger amount each year, because the base is bigger each year."},
+{"type":"recall","q":"Explain why starting to save early matters, even with small amounts.","model":"Compounding needs time. Early money has more years to double, and money earned earlier also earns its own returns. The last years produce the biggest jumps."}
+]}

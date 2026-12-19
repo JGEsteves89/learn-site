@@ -1,0 +1,19 @@
+{"slides":[
+{"t":"key","term":"Diversification","def":"Do not put all your eggs in one basket. Own many different assets, so one failure does not hurt too much.","note":"It reduces the risk of one company failing. It does not remove the risk of the whole market falling."},
+{"t":"key","term":"Fund","def":"A pool of money from many people, used to buy many assets (stocks, bonds). You own a small slice of the whole pool."},
+{"t":"key","term":"Index fund and ETF","def":"An **index fund** copies an index, like the S&P 500, instead of picking stocks. An **ETF** (exchange-traded fund) is a fund you buy and sell on a stock exchange like a share.","note":"One purchase can give you hundreds of companies."},
+{"t":"flow","title":"Active vs passive","items":["**Active fund:** a manager picks stocks to beat the market","**Passive fund:** copies the market, no picking, low cost"],"caption":"Active costs more. Passive costs little."},
+{"t":"text","title":"Do active managers win?","bullets":["The S&P SPIVA reports compare active funds with their index.","Over 15 years, **most** active US stock funds (roughly 9 out of 10 in recent reports) did worse than their index.","A big reason: costs. A few funds win for a while, but it is hard to know which in advance."]},
+{"t":"key","term":"Expense ratio","def":"The yearly fee of a fund, as a percent of your money. It is taken from the fund quietly, so you never see a bill.","note":"A broad index ETF can cost about 0.03% to 0.2%. Many active funds cost 0.5% to 1% or more."},
+{"t":"bars","title":"10,000 grown for 30 years at 7% a year before fees","data":[["Fee 0.1% a year",74000],["Fee 1% a year",57400]],"unit":"","caption":"Simple model: return minus fee. The 0.9% difference costs about 16,600 over 30 years."},
+{"t":"think","q":"Why is a low fee so powerful?","a":"It is charged **every year**, on a growing balance, and it compounds just like returns do. Small percent × many years × a big balance."}
+],
+"summary":["Diversification lowers the risk of one failure but not the risk of the whole market.","Funds and ETFs let you own hundreds of assets in one purchase.","Index funds copy the market at low cost. Most active funds trail their index over long periods.","Fees compound: 1% vs 0.1% can cost more than a fifth of your final money over 30 years."],
+"test":[
+{"type":"mc","q":"What does diversification protect you from best?","options":["A fall of the entire market","One company failing","Inflation","Taxes"],"answer":1,"why":"Spreading across many assets limits the damage from a single failure. The whole market can still fall."},
+{"type":"mc","q":"What is an ETF?","options":["A loan to a government","A fund that trades on an exchange like a share","A savings account","A type of company"],"answer":1,"why":"ETF = exchange-traded fund. You buy it through a broker, like a stock."},
+{"type":"tf","q":"Over long periods, most active stock funds beat the index after costs.","answer":false,"why":"SPIVA reports show most active large-cap funds trail the index over 10 to 15 years."},
+{"type":"mc","q":"Fund A costs 0.1% a year. Fund B costs 1% and holds nearly the same stocks. Which should you expect to end up with more money?","options":["Fund B, because it costs more so it must be better","Fund A, because it keeps more of the return","They end the same","You cannot say"],"answer":1,"why":"If the holdings are similar, the cheaper fund keeps 0.9% more of the return every year."},
+{"type":"num","q":"You hold 20,000 in a fund with a 0.5% expense ratio. About how much do you pay in fees in one year?","answer":100,"tol":1,"unit":"","why":"0.5% × 20,000 = 100."},
+{"type":"recall","q":"Explain why owning one index ETF is more diversified than owning five stocks you picked.","model":"An index ETF holds hundreds of companies, so one failure matters very little. Five stocks can be hurt a lot by one bad company."}
+]}

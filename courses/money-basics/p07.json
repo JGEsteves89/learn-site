@@ -1,0 +1,19 @@
+{"slides":[
+{"t":"key","term":"Exchange","def":"A marketplace where buyers and sellers meet. A broker is the company that sends your order to it."},
+{"t":"key","term":"Bid and ask","def":"**Bid:** the highest price a buyer offers now. **Ask:** the lowest price a seller wants now. The ask is always higher than the bid.","note":"Example: bid 99.90, ask 100.10."},
+{"t":"key","term":"Spread","def":"The gap between ask and bid. It is a hidden cost each time you trade.","note":"Spread 0.20 on a price of 100 = 0.2%."},
+{"t":"example","title":"The cost of a round trip","problem":"Bid 99.90, ask 100.10. You buy one share and sell it again right away, with no price move. What do you lose?","steps":["You buy at the ask: 100.10.","You sell at the bid: 99.90.","Difference: 0.20."],"answer":"0.20, or 0.2% of the price, before any broker fee."},
+{"t":"text","title":"Two main order types","bullets":["**Market order:** buy or sell now at the best price available. Fast, but you get whatever the price is.","**Limit order:** buy or sell only at your price or better. Safe on price, but it may never fill."]},
+{"t":"key","term":"Liquidity","def":"How easy it is to buy or sell quickly without moving the price. Big popular stocks have high liquidity. Small obscure ones have low liquidity and wide spreads."},
+{"t":"flow","title":"What happens to your order","items":["You send an order to your broker","The broker sends it to an exchange or market maker","It matches with someone on the other side","You own the shares (settlement takes a day or so)"],"caption":"A market maker is a firm that always offers to buy and sell, and earns the spread."},
+{"t":"think","q":"A thinly traded stock has bid 9.00 and ask 10.00. Is a market order a good idea?","a":"Risky. The spread is about **10%**. You would lose that just by buying and selling. A limit order is better."}
+],
+"summary":["Bid is what buyers offer, ask is what sellers want, spread is the gap.","The spread is a real cost of each trade.","Market orders are fast. Limit orders control the price but may not fill.","Liquidity means easy trading with a small spread."],
+"test":[
+{"type":"mc","q":"You use a market order to buy. At which price do you normally buy?","options":["The bid","The ask","The midpoint","Yesterday's close"],"answer":1,"why":"Buyers pay the ask. Sellers receive the bid."},
+{"type":"num","q":"Bid is 49.80 and ask is 50.20. What is the spread?","answer":0.4,"tol":0.01,"unit":"","why":"50.20 - 49.80 = 0.40."},
+{"type":"mc","q":"You want to buy at no more than 20.00, and you do not mind waiting. Which order fits?","options":["Market order","Limit order at 20.00","Any order, they are the same","Sell order"],"answer":1,"why":"A limit order never pays more than your price. It might not fill if the price stays higher."},
+{"type":"tf","q":"A wide spread is good news for someone who trades often.","answer":false,"why":"Each trade pays the spread, so a wide spread is a bigger cost, especially for frequent trading."},
+{"type":"num","q":"Bid 99.50, ask 100.50. You buy and sell right away. What % of the price do you lose (about)?","answer":1,"tol":0.05,"unit":"%","why":"You lose 1.00 on a price near 100, which is about 1%."},
+{"type":"recall","q":"What is liquidity, and why does it matter to a trader?","model":"Liquidity is how easily you can trade without moving the price. High liquidity means small spreads and fast fills. Low liquidity means higher costs and slippage."}
+]}

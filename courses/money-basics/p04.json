@@ -1,0 +1,19 @@
+{"slides":[
+{"t":"key","term":"Stock (share)","def":"A small piece of ownership in a company. If you own 1% of the shares, you own 1% of the company."},
+{"t":"text","title":"How shareholders earn","bullets":["**Price rise:** you sell for more than you paid.","**Dividends:** the company shares part of its profit in cash. Not all companies pay them.","**Risk:** if the company does badly, the price can fall. In the worst case it goes to zero."]},
+{"t":"key","term":"Market capitalisation","def":"The total value of a company on the market: share price × number of shares.","note":"10 million shares at 50 each = 500 million market cap."},
+{"t":"text","title":"What moves a share price?","bullets":["**Company news:** profits, new products, bad news.","**Expectations:** the price already includes what people expect. Good news that is less good than expected can push the price down.","**Interest rates and mood of the whole market.**"]},
+{"t":"flow","title":"Price is set by buyers and sellers","items":["More people want to buy than sell","Buyers offer higher prices","Price goes up"],"caption":"If more people want to sell, the same chain works in reverse."},
+{"t":"key","term":"Stock index","def":"A list of many stocks that shows how a group of companies did together.","note":"The S&P 500 follows 500 large US companies. Bigger companies count more (weighted by market cap). The Dow Jones follows 30 companies."},
+{"t":"example","title":"Dividend yield","problem":"A share costs 50 and pays 2 in dividends per year. What is the dividend yield?","steps":["Yield = dividend ÷ price.","2 ÷ 50 = 0.04."],"answer":"4% a year, before tax. The price can still move up or down."},
+{"t":"think","q":"A company reports a record profit, and the share price falls. How can that be?","a":"The market expected an even bigger profit. Prices move on **surprises** compared with expectations, not on good news alone."}
+],
+"summary":["A share is part ownership of a company.","You earn from price rises and dividends, and you can lose money.","Market cap = price × number of shares.","Prices move on supply and demand, and on surprises versus expectations.","An index (like the S&P 500) shows how a group of stocks did."],
+"test":[
+{"type":"num","q":"A company has 20 million shares at a price of 15 each. What is its market cap, in millions?","answer":300,"tol":0.5,"unit":"million","why":"20 million × 15 = 300 million."},
+{"type":"mc","q":"What do you own when you buy a share?","options":["A loan to the company","A small part of the company","A promise of a fixed payment","A bank account"],"answer":1,"why":"A share is ownership. A loan to a company is a bond (next part)."},
+{"type":"num","q":"A share costs 80 and pays 3.2 dividend per year. What is the dividend yield (in %)?","answer":4,"tol":0.05,"unit":"%","why":"3.2 ÷ 80 = 0.04, so 4%."},
+{"type":"mc","q":"A company's profit rises 10%, but the analysts expected 20%. What often happens to the price?","options":["It rises, because profit rose","It falls, because it was below expectations","It cannot move","It always stays flat"],"answer":1,"why":"The old price already included the 20% hope. A miss can push it down."},
+{"type":"tf","q":"A stock index like the S&P 500 is one company.","answer":false,"why":"It is a list of 500 companies used to track how the group did."},
+{"type":"recall","q":"Name the two ways a shareholder can earn money, and one risk.","model":"1) The price goes up and you sell higher. 2) Dividends paid from profit. Risk: the price falls, even to zero if the company fails."}
+]}
