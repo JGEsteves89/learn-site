@@ -1,0 +1,115 @@
+{
+ "slides": [
+  {
+   "t": "key",
+   "term": "Method 5: reward the opposite",
+   "def": "Choose a behaviour that cannot happen together with the bad one, and reward it a lot."
+  },
+  {
+   "t": "example",
+   "title": "Alba or Oli screaming for a toy",
+   "problem": "They scream when they want something.",
+   "steps": [
+    "Pick a replacement: 'Can I have it, please?' in a calm voice.",
+    "When they ask calmly, give the toy at once.",
+    "Screaming gets no toy, and calm asking gets it."
+   ],
+   "answer": "The calm ask works, so it grows."
+  },
+  {
+   "t": "key",
+   "term": "Method 6: put it on cue",
+   "def": "Teach the behaviour on a cue. Then it only happens when you ask.",
+   "note": "A dog that barks when told 'speak' and not otherwise."
+  },
+  {
+   "t": "key",
+   "term": "Method 7: shape absence",
+   "def": "Reward moments without the behaviour. A little longer each time.",
+   "note": "Reward a dog for 5 seconds of quiet. Then 10. Then 20."
+  },
+  {
+   "t": "key",
+   "term": "Method 8: change motivation",
+   "def": "Remove the reason for the behaviour.",
+   "note": "A dog that digs from boredom: more walks and toys."
+  },
+  {
+   "t": "think",
+   "q": "Ringo chews shoes. Which of 5 to 8 would you use first?",
+   "a": "Method 8: more chew toys and exercise. Method 5: reward chewing his own toy."
+  },
+  {
+   "t": "text",
+   "title": "Common mistake",
+   "bullets": [
+    "Only saying 'no'.",
+    "Not giving a better way to get what they want.",
+    "The need is still there, so the learner finds another bad way."
+   ]
+  }
+ ],
+ "summary": [
+  "Reward a behaviour that cannot happen with the bad one.",
+  "A cue can make a bad behaviour happen only when you ask.",
+  "Reward time without the behaviour.",
+  "Fix the reason behind the behaviour."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Ringo digs holes because he is bored. Which method fits best?",
+   "options": [
+    "Shout",
+    "More exercise and toys",
+    "Take him away",
+    "Punish after"
+   ],
+   "answer": 1,
+   "why": "Method 8: change the reason he does it."
+  },
+  {
+   "type": "mc",
+   "q": "A child screams to get a snack. What to reward?",
+   "options": [
+    "Calm asking",
+    "Screaming for 10 minutes",
+    "Running away",
+    "Nothing"
+   ],
+   "answer": 0,
+   "why": "Rewarding calm asking gives the same result with a better action."
+  },
+  {
+   "type": "tf",
+   "q": "Method 7 means rewarding the learner for being without the bad behaviour.",
+   "answer": true,
+   "why": "Reward time without it, and make the time longer step by step."
+  },
+  {
+   "type": "mc",
+   "q": "A child leaves wet towels on the floor. Which is the best first step?",
+   "options": [
+    "Scold daily",
+    "Make a hook near the bath and praise towels on it",
+    "Give no rewards",
+    "Take the towels away"
+   ],
+   "answer": 1,
+   "why": "Make the right behaviour easy and reward it (method 5)."
+  },
+  {
+   "type": "tf",
+   "q": "Shaping can be used to build a calm behaviour step by step.",
+   "answer": true,
+   "why": "Reward longer and longer calm moments.",
+   "review": "Part 6"
+  },
+  {
+   "type": "recall",
+   "q": "Why is 'no' alone not enough?",
+   "model": "It does not show what to do instead. The need is still there, so another bad behaviour may come.",
+   "review": "Part 11"
+  }
+ ]
+}

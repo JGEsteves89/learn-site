@@ -1,0 +1,126 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A hook",
+   "bullets": [
+    "You say 'good dog' 10 seconds after he sat. He is now standing and sniffing.",
+    "What did he learn? Maybe: 'sniffing earns praise'."
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Timing",
+   "def": "The reward must come within about a second of the behaviour, so the learner knows which action earned it."
+  },
+  {
+   "t": "key",
+   "term": "Marker (bridge)",
+   "def": "A short sound or word that says 'yes, that exact moment was right'. A clicker or the word 'yes'.",
+   "note": "The marker is a promise: a reward will follow."
+  },
+  {
+   "t": "flow",
+   "title": "How a marker works",
+   "items": [
+    "Behaviour happens",
+    "Click or 'yes' at once",
+    "Reward a moment later"
+   ],
+   "caption": "The click says 'that!'. The treat can come a few seconds later."
+  },
+  {
+   "t": "example",
+   "title": "Teach the marker",
+   "problem": "Make a clicker meaningful to Ringo.",
+   "steps": [
+    "Click.",
+    "Give a treat straight away.",
+    "Repeat about 10 to 20 times in calm moments."
+   ],
+   "answer": "Now the click alone means 'good news is coming'."
+  },
+  {
+   "t": "think",
+   "q": "Why is a marker better than saying 'good boy' a few seconds late?",
+   "a": "The marker is short and exact. It points to one moment. Late words point to whatever he is doing then."
+  },
+  {
+   "t": "text",
+   "title": "For children",
+   "bullets": [
+    "Use a short phrase at the right moment: 'Yes! That is it.'",
+    "Say it as the child does the thing, not at bedtime.",
+    "Then add the reward or the hug."
+   ]
+  }
+ ],
+ "summary": [
+  "Reward within about a second.",
+  "A marker (click or 'yes') marks the right moment.",
+  "The reward follows the marker.",
+  "Late rewards teach the wrong thing."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "You thank your child at dinner for tidying in the morning. What is the problem?",
+   "options": [
+    "Nothing, any thanks is good",
+    "Too late to link to the tidying",
+    "Thanks should never be spoken",
+    "It is too early"
+   ],
+   "answer": 1,
+   "why": "The link between behaviour and result is weak after many hours. Praise close to the moment works much better."
+  },
+  {
+   "type": "mc",
+   "q": "What does a clicker do?",
+   "options": [
+    "It scares the dog",
+    "It marks the exact right moment",
+    "It is a treat",
+    "It replaces training"
+   ],
+   "answer": 1,
+   "why": "The click says 'that exact thing was right', then a reward follows."
+  },
+  {
+   "type": "tf",
+   "q": "The treat must come at the exact same instant as the click.",
+   "answer": false,
+   "why": "The click bridges the gap. The treat can follow a moment later, as long as it does come."
+  },
+  {
+   "type": "mc",
+   "q": "You click, but give no treat after. What happens over time?",
+   "options": [
+    "The click gets more powerful",
+    "The click loses its meaning",
+    "Nothing changes",
+    "Ringo learns faster"
+   ],
+   "answer": 1,
+   "why": "A marker is a promise. If the promise is broken, the signal means less."
+  },
+  {
+   "type": "mc",
+   "q": "Which is the best marker?",
+   "options": [
+    "A short click or 'yes' at the exact moment",
+    "A long speech",
+    "A cuddle at bedtime",
+    "A sigh"
+   ],
+   "answer": 0,
+   "why": "A short signal at the exact moment points to the right action.",
+   "review": "Part 2"
+  },
+  {
+   "type": "recall",
+   "q": "Explain why timing matters, with an example.",
+   "model": "The learner links the reward to what it was doing right then. A late reward can reward the wrong action, like praise after the dog stood up instead of when he sat."
+  }
+ ]
+}

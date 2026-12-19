@@ -1,0 +1,133 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A hook",
+   "bullets": [
+    "Ringo whines. You say 'quiet, quiet' and pat him.",
+    "The child shouts and you finally look up.",
+    "Did you just reward the behaviour?"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Accidental reinforcement",
+   "def": "A reward that arrives after a behaviour you do not want, often attention."
+  },
+  {
+   "t": "example",
+   "title": "The whining dog",
+   "problem": "Ringo whines at the door. You open it.",
+   "steps": [
+    "He whines.",
+    "You open the door.",
+    "He learns that whining opens doors."
+   ],
+   "answer": "You trained him to whine."
+  },
+  {
+   "t": "example",
+   "title": "The loud child",
+   "problem": "A child only gets attention when loud.",
+   "steps": [
+    "Calm child: ignored.",
+    "Loud child: you come at once.",
+    "Loudness wins attention."
+   ],
+   "answer": "Catch calm moments and give attention then."
+  },
+  {
+   "t": "think",
+   "q": "What did you reward by accident this week?",
+   "a": "Common ones: whining, interrupting, loud play. Notice them."
+  },
+  {
+   "t": "flow",
+   "title": "Fix it",
+   "items": [
+    "Notice what the learner gains",
+    "Remove that gain",
+    "Reward the better behaviour"
+   ],
+   "caption": "Ask: what do they get from it?"
+  },
+  {
+   "t": "text",
+   "title": "Common mistake",
+   "bullets": [
+    "'He knows he is doing wrong.'",
+    "Learners follow what pays, not what is right.",
+    "Watch your own habits first."
+   ]
+  }
+ ],
+ "summary": [
+  "We often reward bad habits by accident.",
+  "Attention is a strong reward.",
+  "Ask: what does the learner get?",
+  "Remove the gain and reward the better behaviour."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Ringo barks and you give him a treat to stop him. What may he learn?",
+   "options": [
+    "Bark to get a treat",
+    "Barking is bad",
+    "To be quiet",
+    "Nothing"
+   ],
+   "answer": 0,
+   "why": "The treat came after barking, so it can reward barking."
+  },
+  {
+   "type": "tf",
+   "q": "Attention, even scolding, can be a reward.",
+   "answer": true,
+   "why": "For many learners any attention is better than none."
+  },
+  {
+   "type": "mc",
+   "q": "A child only gets attention when upset. What is the best fix?",
+   "options": [
+    "More attention when calm",
+    "Less attention ever",
+    "Punish upsets",
+    "Ignore all"
+   ],
+   "answer": 0,
+   "why": "Give attention to calm moments so calm pays."
+  },
+  {
+   "type": "mc",
+   "q": "Which question finds the cause of a habit?",
+   "options": [
+    "What does the learner gain from it?",
+    "Who is to blame?",
+    "How loud is it?",
+    "How old is the learner?"
+   ],
+   "answer": 0,
+   "why": "The gain explains why the habit stays."
+  },
+  {
+   "type": "mc",
+   "q": "What is extinction?",
+   "options": [
+    "Stop rewarding a behaviour so it fades",
+    "Punishing it",
+    "Giving a treat",
+    "Giving a cue"
+   ],
+   "answer": 0,
+   "why": "It fades, often after a burst.",
+   "review": "Part 10"
+  },
+  {
+   "type": "recall",
+   "q": "Give one example of accidental reinforcement at home.",
+   "model": "For example: giving a snack to stop a child's whining teaches the child to whine for snacks.",
+   "review": "Part 10"
+  }
+ ]
+}

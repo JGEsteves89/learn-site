@@ -1,0 +1,132 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A hook",
+   "bullets": [
+    "You cannot reward a behaviour that never happens.",
+    "How do you teach Ringo to go to his bed and lie down on his own?",
+    "You build it, step by step."
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Shaping",
+   "def": "Rewarding small steps that get closer and closer to the final behaviour, until you have it."
+  },
+  {
+   "t": "flow",
+   "title": "Shaping Ringo to lie on his bed",
+   "items": [
+    "Reward looking at the bed",
+    "Reward one step toward it",
+    "Reward paws on the bed",
+    "Reward standing on the bed",
+    "Reward lying down"
+   ],
+   "caption": "Each step is a small win. The dog learns what pays."
+  },
+  {
+   "t": "example",
+   "title": "Shaping a child to read for 10 minutes",
+   "problem": "The child reads for 2 minutes before stopping.",
+   "steps": [
+    "Praise 2 minutes of reading.",
+    "A few days later, praise 4 minutes.",
+    "Then 6, 8, 10 minutes."
+   ],
+   "answer": "Small steps up. Each step is easy to reach."
+  },
+  {
+   "t": "think",
+   "q": "Why not wait for the full behaviour and reward only that?",
+   "a": "It may never happen. Or it takes so long that the learner gives up. Small steps keep success and fun alive."
+  },
+  {
+   "t": "text",
+   "title": "Why shaping is kind",
+   "bullets": [
+    "The learner wins often.",
+    "No force, no fear.",
+    "It works with animals that cannot be told what to do."
+   ]
+  },
+  {
+   "t": "text",
+   "title": "Common mistake",
+   "bullets": [
+    "Waiting for perfect.",
+    "Asking for a big jump.",
+    "Giving up because the first step is small."
+   ]
+  }
+ ],
+ "summary": [
+  "Shaping builds a new behaviour in small steps.",
+  "Reward each step that is a little closer.",
+  "The learner wins often, so they stay keen.",
+  "Do not wait for the perfect behaviour."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What is shaping?",
+   "options": [
+    "Pushing the dog into position",
+    "Rewarding small steps toward a goal",
+    "Giving the biggest reward only",
+    "Waiting until it is perfect"
+   ],
+   "answer": 1,
+   "why": "Shaping rewards approximations: tries that are close, then closer."
+  },
+  {
+   "type": "mc",
+   "q": "You want Ringo to touch a target with his nose. He has never done it. What first?",
+   "options": [
+    "Wait until he does it perfectly",
+    "Reward looking at it, then moving toward it",
+    "Shout 'touch'",
+    "Use a leash and pull him"
+   ],
+   "answer": 1,
+   "why": "Start with what he can already do and move closer."
+  },
+  {
+   "type": "tf",
+   "q": "In shaping, you must wait for the final behaviour before giving any reward.",
+   "answer": false,
+   "why": "You reward the small steps on the way. That is the point of shaping."
+  },
+  {
+   "type": "mc",
+   "q": "A child will not start homework. Which is a shaping step?",
+   "options": [
+    "Praise sitting at the desk",
+    "Punish after 1 hour",
+    "Give a toy after a month",
+    "Ignore everything"
+   ],
+   "answer": 0,
+   "why": "Praise the first small step, then ask for a bit more each time."
+  },
+  {
+   "type": "mc",
+   "q": "Why does shaping start with small steps?",
+   "options": [
+    "The learner can win often and stay keen",
+    "It is faster in all cases",
+    "It needs no reward",
+    "It avoids a marker"
+   ],
+   "answer": 0,
+   "why": "Easy wins keep the learner trying.",
+   "review": "Part 5"
+  },
+  {
+   "type": "recall",
+   "q": "Describe how you would shape a messy child to put clothes in the basket.",
+   "model": "Praise holding the clothes, then walking toward the basket, then dropping one item in, then all items. Reward each step, then ask for a bit more."
+  }
+ ]
+}

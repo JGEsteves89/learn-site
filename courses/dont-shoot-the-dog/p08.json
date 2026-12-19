@@ -1,0 +1,128 @@
+{
+ "slides": [
+  {
+   "t": "key",
+   "term": "Cue",
+   "def": "A signal that tells the learner: 'now is the time to do it'. A word, a hand sign, a bell.",
+   "note": "Also called a command, but it works as a signal, not as a threat."
+  },
+  {
+   "t": "key",
+   "term": "Stimulus control",
+   "def": "The behaviour happens when the cue is given, and does not happen when it is not given."
+  },
+  {
+   "t": "flow",
+   "title": "How to add a cue",
+   "items": [
+    "Get the behaviour (shape it)",
+    "Say the cue just as it starts",
+    "Reward",
+    "Later: the cue comes first"
+   ],
+   "caption": "At first the cue comes just before the behaviour, so the learner links them."
+  },
+  {
+   "t": "example",
+   "title": "Ringo's 'sit'",
+   "problem": "He already sits often.",
+   "steps": [
+    "Say 'sit' as he starts to sit. Reward.",
+    "Repeat many times.",
+    "Then say 'sit' first. Reward if he sits."
+   ],
+   "answer": "The word became a cue."
+  },
+  {
+   "t": "think",
+   "q": "Why shouldn't you repeat a cue again and again?",
+   "a": "The learner learns that the first ones can be ignored. Say it once. Wait. Help if needed."
+  },
+  {
+   "t": "text",
+   "title": "Practical rules",
+   "bullets": [
+    "One cue, one meaning.",
+    "Do not give the cue if you cannot reward.",
+    "Use the same word in the same tone."
+   ]
+  },
+  {
+   "t": "text",
+   "title": "Common mistake",
+   "bullets": [
+    "Saying the cue before the behaviour exists.",
+    "Using many words for the same thing.",
+    "Cue, cue, cue: nagging."
+   ]
+  }
+ ],
+ "summary": [
+  "A cue is a signal for the behaviour.",
+  "First get the behaviour, then add the cue.",
+  "Say the cue once.",
+  "Reward when the learner follows the cue."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What should come first when teaching a new cue?",
+   "options": [
+    "The cue word, many times",
+    "The behaviour (shaped), then the cue",
+    "A punishment",
+    "A long talk"
+   ],
+   "answer": 1,
+   "why": "Cue words mean nothing until the behaviour exists. Link the cue to it."
+  },
+  {
+   "type": "mc",
+   "q": "You tell a child 'clean up' ten times. What is the likely result?",
+   "options": [
+    "The child learns to wait until the tenth",
+    "The child cleans faster",
+    "The child learns 'clean up' means something big",
+    "Nothing changes"
+   ],
+   "answer": 0,
+   "why": "Repeating teaches that the early cues do not matter."
+  },
+  {
+   "type": "tf",
+   "q": "A cue should be said once and then you wait.",
+   "answer": true,
+   "why": "Repeating makes the cue weaker."
+  },
+  {
+   "type": "mc",
+   "q": "What is 'stimulus control'?",
+   "options": [
+    "Behaviour happens when you give the cue, not otherwise",
+    "The dog is on a leash",
+    "The child is quiet",
+    "You control all rewards"
+   ],
+   "answer": 0,
+   "why": "The cue controls when the behaviour appears."
+  },
+  {
+   "type": "mc",
+   "q": "A reward after the behaviour helps a cue to...",
+   "options": [
+    "Become meaningful",
+    "Disappear",
+    "Be louder",
+    "Be ignored"
+   ],
+   "answer": 0,
+   "why": "The cue predicts the behaviour, which is rewarded.",
+   "review": "Part 3"
+  },
+  {
+   "type": "recall",
+   "q": "How do you add a cue to a behaviour Ringo already does?",
+   "model": "Say the cue as he starts the behaviour, reward. Repeat. Then say the cue before and reward if he does it."
+  }
+ ]
+}

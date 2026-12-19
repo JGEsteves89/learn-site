@@ -1,0 +1,125 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A common problem",
+   "bullets": [
+    "Your dog jumps on guests. Your child leaves shoes in the hall.",
+    "Most of us shout, nag or punish.",
+    "Does it fix the problem for good? Often it does not."
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Think of one thing someone keeps doing that annoys you. What did you do the last times? Did it stop?",
+   "a": "Most people nag or get angry. It often works a little, then the habit comes back. This course shows a calmer way that lasts."
+  },
+  {
+   "t": "key",
+   "term": "Behaviour",
+   "def": "Anything a living thing does that you can see: sit, jump, shout, tidy a room.",
+   "note": "Feelings and 'attitude' are not behaviours. 'Sits when asked' is."
+  },
+  {
+   "t": "key",
+   "term": "Consequence",
+   "def": "What happens right after a behaviour. The learner links the two.",
+   "note": "Behaviour followed by something good tends to happen more. Behaviour followed by nothing tends to fade."
+  },
+  {
+   "t": "flow",
+   "title": "The simple loop",
+   "items": [
+    "Behaviour",
+    "Something happens right after",
+    "The behaviour becomes more or less likely"
+   ],
+   "caption": "This is how pets, children and adults all learn, every day, whether we plan it or not."
+  },
+  {
+   "t": "text",
+   "title": "What this course is based on",
+   "bullets": [
+    "The book *Don't Shoot the Dog* by Karen Pryor, about training with rewards.",
+    "Pryor learned it while training dolphins, then used it with dogs, people and herself.",
+    "The title says: you do not need to 'shoot the dog' (use force) to change behaviour."
+   ]
+  },
+  {
+   "t": "text",
+   "title": "A common wrong idea",
+   "bullets": [
+    "'Reward means a bribe.' Not quite.",
+    "A bribe is offered **before**, to stop trouble.",
+    "A reward comes **after** the good behaviour, as a thank you."
+   ]
+  }
+ ],
+ "summary": [
+  "Behaviour is what you can see someone do.",
+  "What happens right after a behaviour teaches the learner.",
+  "Rewards work on pets, children and adults.",
+  "A reward comes after the behaviour. A bribe comes before."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Which one is a behaviour you can see?",
+   "options": [
+    "Ringo is naughty",
+    "Ringo sits at the door",
+    "Ringo wants attention",
+    "Ringo is stubborn"
+   ],
+   "answer": 1,
+   "why": "'Sits at the door' is something you can watch. The other options are guesses about feelings or character."
+  },
+  {
+   "type": "tf",
+   "q": "A reward given after good behaviour is the same thing as a bribe.",
+   "answer": false,
+   "why": "A bribe comes before, to stop trouble. A reward comes after, to make good behaviour happen again."
+  },
+  {
+   "type": "mc",
+   "q": "A child tidies a room. Nothing is said. What is likely to happen over time?",
+   "options": [
+    "Tidying becomes more likely",
+    "Tidying becomes much more likely",
+    "Tidying slowly becomes less likely",
+    "Nothing can change"
+   ],
+   "answer": 2,
+   "why": "Behaviour followed by nothing tends to fade. A small thank you gives the child a reason to repeat it."
+  },
+  {
+   "type": "mc",
+   "q": "What is a 'consequence'?",
+   "options": [
+    "The thing that happens right after a behaviour",
+    "A punishment",
+    "The reason for a behaviour",
+    "A rule you tell the child"
+   ],
+   "answer": 0,
+   "why": "A consequence is simply what follows. It can be good, bad or nothing."
+  },
+  {
+   "type": "mc",
+   "q": "Which is the best example of a reward after the behaviour?",
+   "options": [
+    "Offering a sweet to stop the shouting",
+    "A smile and thanks right after a child helps",
+    "A new toy bought next month",
+    "A warning to behave"
+   ],
+   "answer": 1,
+   "why": "A reward comes after the behaviour, close in time."
+  },
+  {
+   "type": "recall",
+   "q": "In your own words: why does what happens right after a behaviour matter?",
+   "model": "Because the learner links the behaviour to the result. Good results make the behaviour more likely. Nothing makes it fade."
+  }
+ ]
+}

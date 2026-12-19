@@ -1,0 +1,141 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "Steps of a plan",
+   "bullets": [
+    "1 Choose ONE behaviour.",
+    "2 Choose the reward.",
+    "3 Make steps and a cue."
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "A one-page plan",
+   "items": [
+    "Behaviour I want",
+    "Reward and marker",
+    "Small steps",
+    "Cue",
+    "Check each week"
+   ],
+   "caption": "Write it on one page and put it on the fridge."
+  },
+  {
+   "t": "example",
+   "title": "Plan: Ringo greets guests calmly",
+   "problem": "Ringo jumps up on guests.",
+   "steps": [
+    "Reward: small treat. Marker: 'yes'.",
+    "Steps: sit 1 second, 3 seconds, 10 seconds with a guest.",
+    "Cue: 'sit'. Guests wait for sit."
+   ],
+   "answer": "The calm greeting pays and jumping does not."
+  },
+  {
+   "t": "example",
+   "title": "Plan: kids put on shoes alone",
+   "problem": "Kids need many reminders.",
+   "steps": [
+    "Reward: a high five and 'ready!'.",
+    "Steps: one shoe, two shoes, the bag too.",
+    "Cue: a timer song."
+   ],
+   "answer": "No nagging. More independence."
+  },
+  {
+   "t": "think",
+   "q": "Which one behaviour will you start with this week?",
+   "a": "Pick the one that annoys you most and has an easy first step."
+  },
+  {
+   "t": "text",
+   "title": "When it does not work",
+   "bullets": [
+    "Is the reward good enough for them?",
+    "Are steps too big?",
+    "Did you accidentally reward the old habit?"
+   ]
+  },
+  {
+   "t": "text",
+   "title": "Keep going",
+   "bullets": [
+    "Rewards are for learning. Later fade them.",
+    "Return to the plan after a setback.",
+    "Celebrate small wins."
+   ]
+  }
+ ],
+ "summary": [
+  "Choose one behaviour at a time.",
+  "Pick a reward, a marker and small steps.",
+  "Add a cue when the behaviour is easy.",
+  "If it does not work, check reward, step size and accidental rewards."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "How many behaviours should you plan at first?",
+   "options": [
+    "One",
+    "Ten",
+    "Everything",
+    "None"
+   ],
+   "answer": 0,
+   "why": "One keeps the plan clear."
+  },
+  {
+   "type": "mc",
+   "q": "Ringo ignores a new cue. What first?",
+   "options": [
+    "Shout it",
+    "Check if the behaviour exists and the reward is good",
+    "Punish",
+    "Give up"
+   ],
+   "answer": 1,
+   "why": "Cues need the behaviour and a reward first.",
+   "review": "Part 8"
+  },
+  {
+   "type": "tf",
+   "q": "If a plan fails, you should check if you rewarded the old habit by accident.",
+   "answer": true,
+   "why": "This is a common hidden cause.",
+   "review": "Part 13"
+  },
+  {
+   "type": "mc",
+   "q": "A child does a task but then stops getting thanks. What is likely?",
+   "options": [
+    "The task fades",
+    "The task increases",
+    "Nothing changes",
+    "The child gets older"
+   ],
+   "answer": 0,
+   "why": "Behaviour with no result tends to fade.",
+   "review": "Part 10"
+  },
+  {
+   "type": "mc",
+   "q": "What do you teach first, the cue or the behaviour?",
+   "options": [
+    "The behaviour, then the cue",
+    "The cue only",
+    "Neither",
+    "Both at once"
+   ],
+   "answer": 0,
+   "why": "The cue means nothing until the behaviour exists.",
+   "review": "Part 8"
+  },
+  {
+   "type": "recall",
+   "q": "Write a one-line plan for a behaviour at home.",
+   "model": "Behaviour, reward, first small step, cue. For example: Ringo sits at the door, treat, 1 second first, cue 'sit'."
+  }
+ ]
+}

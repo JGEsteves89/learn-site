@@ -1,0 +1,127 @@
+{
+ "slides": [
+  {
+   "t": "key",
+   "term": "Continuous reward",
+   "def": "You reward every correct try. Best for learning something new."
+  },
+  {
+   "t": "key",
+   "term": "Variable reward",
+   "def": "You reward some correct tries, not all, and not in a pattern. The learner never knows which one.",
+   "note": "Slot machines work this way: that is why habits last."
+  },
+  {
+   "t": "flow",
+   "title": "The usual plan",
+   "items": [
+    "Learn it: reward every time",
+    "Know it: reward often",
+    "Keep it: reward sometimes"
+   ],
+   "caption": "Move slowly. If it breaks down, go back one step."
+  },
+  {
+   "t": "example",
+   "title": "Ringo's 'stay'",
+   "problem": "He stays 5 seconds.",
+   "steps": [
+    "Week 1: treat every stay.",
+    "Week 2: treat 2 out of 3 stays.",
+    "Week 3: sometimes, with praise every time."
+   ],
+   "answer": "The behaviour stays strong with fewer treats."
+  },
+  {
+   "t": "text",
+   "title": "Jackpot",
+   "bullets": [
+    "Now and then, give a surprise bigger reward for a very good try.",
+    "It makes the learner try harder and keeps hope high.",
+    "Do not make it a habit."
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Which makes the child check the door more: a door that opens every time, or one that opens sometimes?",
+   "a": "The sometimes-door. Not knowing keeps them trying. This is why variable rewards are powerful."
+  },
+  {
+   "t": "text",
+   "title": "Careful",
+   "bullets": [
+    "Never go from every time to never in one jump.",
+    "Do not reward the wrong thing sometimes (like giving in to whining once).",
+    "Whining that sometimes works will last for years."
+   ]
+  }
+ ],
+ "summary": [
+  "Reward every time while learning.",
+  "Later reward some of the time.",
+  "Variable rewards make habits strong.",
+  "Giving in sometimes to a bad behaviour makes it stronger."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "When is the best time to reward every correct try?",
+   "options": [
+    "When the behaviour is new",
+    "When it is perfect",
+    "Never",
+    "Only on weekends"
+   ],
+   "answer": 0,
+   "why": "At first the learner needs clear feedback every time."
+  },
+  {
+   "type": "mc",
+   "q": "Your child whines in the shop. You give in only sometimes. What happens?",
+   "options": [
+    "Whining fades quickly",
+    "Whining gets stronger and lasts",
+    "Nothing changes",
+    "The child learns patience"
+   ],
+   "answer": 1,
+   "why": "Sometimes-rewards are the strongest. Giving in now and then teaches 'keep trying'."
+  },
+  {
+   "type": "tf",
+   "q": "A jackpot is a surprise bigger reward for an unusually good try.",
+   "answer": true,
+   "why": "It adds excitement and effort. Use it rarely."
+  },
+  {
+   "type": "mc",
+   "q": "Ringo does 'sit' well. What is the next step?",
+   "options": [
+    "Stop all rewards now",
+    "Reward every second or third time, slowly",
+    "Add shouting",
+    "Teach a new thing only"
+   ],
+   "answer": 1,
+   "why": "Lower the rate in small steps so the behaviour stays strong."
+  },
+  {
+   "type": "mc",
+   "q": "What is the best way to lower the number of treats?",
+   "options": [
+    "Stop all at once",
+    "Slowly, in small steps",
+    "Double them",
+    "Give only on weekends"
+   ],
+   "answer": 1,
+   "why": "Move slowly, and go back a step if the behaviour breaks.",
+   "review": "Part 4"
+  },
+  {
+   "type": "recall",
+   "q": "Why is a variable reward stronger than a reward every time?",
+   "model": "The learner never knows when it will come, so they keep trying. Habits last longer."
+  }
+ ]
+}

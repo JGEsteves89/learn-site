@@ -1,0 +1,123 @@
+{
+ "slides": [
+  {
+   "t": "key",
+   "term": "Positive reinforcement",
+   "def": "Something good happens right after a behaviour, so the behaviour happens more often.",
+   "note": "'Positive' here means something is added. It does not mean 'nice words only'."
+  },
+  {
+   "t": "key",
+   "term": "Reinforcer",
+   "def": "The good thing you add: a treat, a smile, a game, praise, a chance to go out.",
+   "note": "If the behaviour does not grow, it was not a real reinforcer for that learner."
+  },
+  {
+   "t": "example",
+   "title": "Ringo sits",
+   "problem": "Ringo sits by himself. What do you do?",
+   "steps": [
+    "Ringo sits.",
+    "At once you say 'good' and give a small treat.",
+    "Next time he sits a bit more often."
+   ],
+   "answer": "The treat after the sit is positive reinforcement."
+  },
+  {
+   "t": "example",
+   "title": "A child asks nicely",
+   "problem": "Your child asks for water without whining.",
+   "steps": [
+    "The child says 'Please, can I have water?'",
+    "You answer warmly and give the water at once.",
+    "Asking nicely becomes more likely."
+   ],
+   "answer": "The water and your smile reinforced the polite ask."
+  },
+  {
+   "t": "think",
+   "q": "Who is easier to notice: the dog that is calm, or the dog that barks? What do we usually reward?",
+   "a": "We notice the bark and react. We forget the calm. Catch them being good."
+  },
+  {
+   "t": "flow",
+   "title": "Catch it being good",
+   "items": [
+    "Notice a good behaviour",
+    "Reward it quickly",
+    "See more of it"
+   ],
+   "caption": "Do not wait for the perfect behaviour. Reward good ones when they happen."
+  },
+  {
+   "t": "text",
+   "title": "Common mistake",
+   "bullets": [
+    "Only noticing mistakes.",
+    "Saying 'finally!' with a sigh is not a reward.",
+    "A reward must feel good to the learner."
+   ]
+  }
+ ],
+ "summary": [
+  "Positive reinforcement: add something good right after a behaviour.",
+  "The behaviour then happens more often.",
+  "A reinforcer is anything the learner wants.",
+  "Catch good behaviour. Do not wait for perfect."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Ringo sits and gets a treat. The treat is a...",
+   "options": [
+    "Punishment",
+    "Reinforcer",
+    "Cue",
+    "Bribe"
+   ],
+   "answer": 1,
+   "why": "A treat that makes sitting more likely is a reinforcer."
+  },
+  {
+   "type": "mc",
+   "q": "Your child shares a toy with Oli. Which is the best response?",
+   "options": [
+    "Say nothing, it is normal",
+    "Tell them to share more next time",
+    "Smile and say 'Thank you for sharing, that was kind'",
+    "Give a big gift tomorrow"
+   ],
+   "answer": 2,
+   "why": "A quick, specific thank you follows the behaviour right away. A gift tomorrow is too late."
+  },
+  {
+   "type": "tf",
+   "q": "A reward that the learner does not care about still works.",
+   "answer": false,
+   "why": "A reinforcer is defined by its effect. If behaviour does not grow, it was not a reinforcer for them."
+  },
+  {
+   "type": "mc",
+   "q": "Which one is NOT positive reinforcement?",
+   "options": [
+    "A hug after a child brushes teeth",
+    "A treat after Ringo comes when called",
+    "Taking away a chore if the child shouts",
+    "A game after homework is done"
+   ],
+   "answer": 2,
+   "why": "Positive reinforcement ADDS something good. Taking something away is a different tool (Part 9). The other three add something good after the behaviour."
+  },
+  {
+   "type": "tf",
+   "q": "Positive reinforcement means adding something the learner likes right after a behaviour.",
+   "answer": true,
+   "why": "'Positive' means adding. The learner must like it."
+  },
+  {
+   "type": "recall",
+   "q": "Give one example of positive reinforcement with Ringo or a child.",
+   "model": "For example: Ringo sits, you give a treat at once. Or a child puts shoes away and gets a thank you and a hug."
+  }
+ ]
+}

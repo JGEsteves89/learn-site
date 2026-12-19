@@ -1,0 +1,127 @@
+{
+ "slides": [
+  {
+   "t": "key",
+   "term": "Punishment",
+   "def": "Something unpleasant right after a behaviour, to make it happen less."
+  },
+  {
+   "t": "key",
+   "term": "Negative reinforcement",
+   "def": "An unpleasant thing goes away when the learner does the behaviour, so they do it more.",
+   "note": "Example: a dog pulled by the leash until he sits. The pull stops when he sits."
+  },
+  {
+   "t": "text",
+   "title": "Problems with punishment",
+   "bullets": [
+    "It teaches what NOT to do, not what to do.",
+    "It can cause fear of you.",
+    "It must be exact and quick to work, and it rarely is."
+   ]
+  },
+  {
+   "t": "text",
+   "title": "Problems with negative reinforcement",
+   "bullets": [
+    "The learner acts only to escape.",
+    "It needs the unpleasant thing to be present first.",
+    "Fear and nagging often come with it."
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Think of a punishment that stopped a behaviour for a day, but it came back. Why?",
+   "a": "The learner learned to avoid you, not to change. When the threat was gone, the old habit returned."
+  },
+  {
+   "t": "example",
+   "title": "Child leaves a mess",
+   "problem": "Child leaves toys out. You shout and take a toy away.",
+   "steps": [
+    "The child may stop for the day.",
+    "Next day the toys are out again.",
+    "The child may also hide toys, or be scared of you."
+   ],
+   "answer": "A reward for tidying gives a lasting better habit."
+  },
+  {
+   "t": "text",
+   "title": "When is it used?",
+   "bullets": [
+    "Sometimes safety needs a quick stop.",
+    "Even then, teach the right behaviour afterwards with rewards.",
+    "Long term, rewards give better results."
+   ]
+  }
+ ],
+ "summary": [
+  "Punishment adds something unpleasant after a behaviour.",
+  "Negative reinforcement removes an unpleasant thing when the learner acts.",
+  "Both can cause fear and do not teach the right behaviour.",
+  "Rewards give calmer, longer results."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Negative reinforcement means...",
+   "options": [
+    "Adding a bad thing to stop a behaviour",
+    "Removing an unpleasant thing when they act, so they do it more",
+    "Taking away a reward",
+    "Giving no reaction"
+   ],
+   "answer": 1,
+   "why": "Remove the bad thing and the behaviour grows. It is not the same as punishment."
+  },
+  {
+   "type": "tf",
+   "q": "Punishment tells the learner what to do instead.",
+   "answer": false,
+   "why": "It only says what not to do, so you still must teach the good behaviour."
+  },
+  {
+   "type": "mc",
+   "q": "Which is a problem of punishment?",
+   "options": [
+    "It can create fear of you",
+    "It is always too quiet",
+    "It is too fast",
+    "It is too expensive"
+   ],
+   "answer": 0,
+   "why": "Fear of the person giving the punishment is a common side effect."
+  },
+  {
+   "type": "mc",
+   "q": "Ringo takes a toy off the table. You scold him. What may he learn?",
+   "options": [
+    "To take things when you are away",
+    "To never touch toys",
+    "To be a good dog",
+    "Nothing at all"
+   ],
+   "answer": 0,
+   "why": "He may only learn to avoid you when you are watching."
+  },
+  {
+   "type": "mc",
+   "q": "What do rewards teach that punishment does not?",
+   "options": [
+    "What to do",
+    "How to run",
+    "When to wait",
+    "Nothing"
+   ],
+   "answer": 0,
+   "why": "Rewards show the good behaviour to repeat.",
+   "review": "Part 2"
+  },
+  {
+   "type": "recall",
+   "q": "Why is a reward usually better than punishment?",
+   "model": "It teaches what to do, builds trust, and the good behaviour lasts. Punishment teaches fear or avoidance.",
+   "review": "Part 2"
+  }
+ ]
+}

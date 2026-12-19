@@ -1,0 +1,134 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A hook",
+   "bullets": [
+    "Ringo barks at the door. Your child interrupts. What can you do?",
+    "Pryor lists eight different ways to stop an unwanted behaviour.",
+    "Some are bad. Some are very good."
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "The eight ways (my words)",
+   "items": [
+    "1 Remove the learner",
+    "2 Punish",
+    "3 Use negative reinforcement",
+    "4 Stop rewarding it (extinction)"
+   ],
+   "caption": "The first four stop the behaviour but teach little."
+  },
+  {
+   "t": "flow",
+   "title": "The better four",
+   "items": [
+    "5 Reward the opposite behaviour",
+    "6 Put the behaviour on cue",
+    "7 Shape the behaviour to be absent",
+    "8 Change what the learner wants"
+   ],
+   "caption": "These teach something new, so the change lasts."
+  },
+  {
+   "t": "key",
+   "term": "Incompatible behaviour",
+   "def": "A behaviour that cannot happen at the same time as the unwanted one.",
+   "note": "A dog cannot jump up and sit at the same time."
+  },
+  {
+   "t": "example",
+   "title": "Ringo jumps on guests",
+   "problem": "What is a method 5 plan?",
+   "steps": [
+    "Teach 'sit' by the door.",
+    "Reward sitting when a guest arrives.",
+    "Guests only greet him when he sits."
+   ],
+   "answer": "Sitting and jumping cannot be done together."
+  },
+  {
+   "t": "think",
+   "q": "Which of the eight is the easiest for a busy parent to start with today?",
+   "a": "Most people find methods 4 and 5 (stop rewarding, and reward the opposite) simple to start."
+  },
+  {
+   "t": "text",
+   "title": "Order of choice",
+   "bullets": [
+    "First try 5 to 8.",
+    "Use 4 (extinction) with a good plan.",
+    "Use 1 to 3 only if you must, for safety."
+   ]
+  }
+ ],
+ "summary": [
+  "There are eight ways to stop a behaviour.",
+  "The first four (remove, punish, negative reinforcement, extinction) are weaker.",
+  "The better four teach something new.",
+  "Rewarding an incompatible behaviour is a strong, simple method."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Which is an example of an incompatible behaviour for 'barking at the door'?",
+   "options": [
+    "Lying quietly on his bed",
+    "Barking more",
+    "Scratching the door",
+    "Running around"
+   ],
+   "answer": 0,
+   "why": "He cannot lie quietly and bark at once."
+  },
+  {
+   "type": "tf",
+   "q": "Methods 5 to 8 usually teach the learner something new.",
+   "answer": true,
+   "why": "They give a replacement or a new reason to behave well."
+  },
+  {
+   "type": "mc",
+   "q": "You send a child to their room for hitting. Which method is it closest to?",
+   "options": [
+    "Remove the learner",
+    "Reward the opposite",
+    "Cue",
+    "Change motivation"
+   ],
+   "answer": 0,
+   "why": "This is method 1: take the learner away. It does not teach what to do instead."
+  },
+  {
+   "type": "mc",
+   "q": "Your child interrupts. Which is method 5?",
+   "options": [
+    "Shout 'stop'",
+    "Reward waiting quietly with a hand on your arm",
+    "Ignore forever",
+    "Send to bed"
+   ],
+   "answer": 1,
+   "why": "Rewarding a quiet wait gives a replacement behaviour."
+  },
+  {
+   "type": "mc",
+   "q": "Which method teaches the learner something new?",
+   "options": [
+    "Rewarding the opposite behaviour",
+    "Taking them away",
+    "Scolding",
+    "Ignoring only"
+   ],
+   "answer": 0,
+   "why": "The learner gets a better way to earn a reward.",
+   "review": "Part 10"
+  },
+  {
+   "type": "recall",
+   "q": "Name two of the eight methods and say if they teach something new.",
+   "model": "For example: punishment (does not teach what to do) and rewarding the opposite behaviour (teaches a new habit)."
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "People learn the same way",
+   "bullets": [
+    "A thank you after a good act makes it more likely.",
+    "Complaints about what is wrong do little.",
+    "Be specific: 'Thank you for putting the plates away.'"
+   ]
+  },
+  {
+   "t": "example",
+   "title": "Reward a habit in a child",
+   "problem": "Your child brushes teeth only when asked.",
+   "steps": [
+    "Praise right after brushing without being asked.",
+    "Make the reward small and quick.",
+    "Wait a week, then reward every second time."
+   ],
+   "answer": "The habit slowly stands alone."
+  },
+  {
+   "t": "example",
+   "title": "Train yourself",
+   "problem": "You want to walk every morning.",
+   "steps": [
+    "Pick a small step: 10 minutes.",
+    "Reward yourself right after (coffee, a song).",
+    "Raise the time slowly."
+   ],
+   "answer": "Shaping works on yourself."
+  },
+  {
+   "t": "think",
+   "q": "Which behaviour in yourself would you like to shape? What is the first small step?",
+   "a": "The best step is easy enough to do on your worst day."
+  },
+  {
+   "t": "text",
+   "title": "Family rules",
+   "bullets": [
+    "Agree as a family on what is rewarded.",
+    "Be consistent.",
+    "Praise the effort, not only the result."
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "A weekly habit",
+   "items": [
+    "Pick one behaviour",
+    "Reward it every day",
+    "Review on Sunday"
+   ],
+   "caption": "Small steps over weeks give big changes."
+  },
+  {
+   "t": "text",
+   "title": "Common mistake",
+   "bullets": [
+    "Waiting for big achievements before praising.",
+    "Praise that is vague ('good job').",
+    "Only noticing the negative."
+   ]
+  }
+ ],
+ "summary": [
+  "People respond to rewards like animals do.",
+  "Be specific and quick.",
+  "Shape your own habits in small steps.",
+  "Be consistent as a family."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Which praise is best?",
+   "options": [
+    "Good job",
+    "Thank you for putting your plate in the sink",
+    "You are great",
+    "Finally"
+   ],
+   "answer": 1,
+   "why": "It names the exact behaviour."
+  },
+  {
+   "type": "tf",
+   "q": "You can shape your own habits with small steps and quick rewards.",
+   "answer": true,
+   "why": "Shaping works on any learner, including you."
+  },
+  {
+   "type": "mc",
+   "q": "Your child reads for 5 minutes. Goal is 20. Best next step?",
+   "options": [
+    "Punish for less",
+    "Praise 5, then ask for 7 next",
+    "Wait until 20",
+    "Skip reading"
+   ],
+   "answer": 1,
+   "why": "Small steps up.",
+   "review": "Part 6"
+  },
+  {
+   "type": "mc",
+   "q": "What helps most with consistency?",
+   "options": [
+    "Everyone at home uses the same plan",
+    "Different rules every day",
+    "Only one person trains",
+    "Secret rules"
+   ],
+   "answer": 0,
+   "why": "Mixed signals make learning slow."
+  },
+  {
+   "type": "mc",
+   "q": "What is an extinction burst?",
+   "options": [
+    "The behaviour gets worse before it fades",
+    "A new trick",
+    "A reward",
+    "A cue"
+   ],
+   "answer": 0,
+   "why": "Stay calm and keep going.",
+   "review": "Part 10"
+  },
+  {
+   "type": "recall",
+   "q": "Pick a habit for yourself and describe the first step and the reward.",
+   "model": "For example: walk 10 minutes after breakfast; reward a coffee afterward. Raise the time each week."
+  }
+ ]
+}

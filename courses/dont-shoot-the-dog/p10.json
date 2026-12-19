@@ -1,0 +1,121 @@
+{
+ "slides": [
+  {
+   "t": "key",
+   "term": "Extinction",
+   "def": "A behaviour that used to be rewarded stops being rewarded. Over time it fades."
+  },
+  {
+   "t": "example",
+   "title": "Whining for sweets",
+   "problem": "A child whines and sometimes gets sweets.",
+   "steps": [
+    "You decide: no sweets for whining, ever.",
+    "At first the whining gets louder and longer.",
+    "After days of no result, whining fades."
+   ],
+   "answer": "Extinction: the whining stopped paying."
+  },
+  {
+   "t": "key",
+   "term": "Extinction burst",
+   "def": "A short time when the behaviour gets worse before it gets better.",
+   "note": "It means the learner is testing: 'does it still work?'"
+  },
+  {
+   "t": "flow",
+   "title": "What extinction looks like",
+   "items": [
+    "Behaviour stops paying",
+    "It gets worse for a while",
+    "It fades"
+   ],
+   "caption": "If you give in during the burst, you teach 'try harder'. That makes it stronger."
+  },
+  {
+   "t": "think",
+   "q": "Ringo barks at the table for food. You decide never to feed him there. What happens first?",
+   "a": "He barks more, louder. This is the burst. Stay calm, and do not give in."
+  },
+  {
+   "t": "text",
+   "title": "Make it work",
+   "bullets": [
+    "Be sure everyone in the family does the same.",
+    "Reward a better behaviour in its place (Part 12).",
+    "Be ready for the burst."
+   ]
+  },
+  {
+   "t": "text",
+   "title": "Common mistake",
+   "bullets": [
+    "Giving in once 'to stop the noise'.",
+    "That teaches: 'when it is loud, it works'.",
+    "You get a stronger, longer habit."
+   ]
+  }
+ ],
+ "summary": [
+  "Extinction: stop rewarding a behaviour and it fades.",
+  "The behaviour often gets worse first (extinction burst).",
+  "Giving in during the burst makes it stronger.",
+  "Reward a better behaviour at the same time."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Ringo's barking gets louder when you stop feeding him at the table. This is...",
+   "options": [
+    "A sign extinction failed",
+    "An extinction burst",
+    "A new trick",
+    "A punishment"
+   ],
+   "answer": 1,
+   "why": "It is normal. It usually passes if you stay calm and consistent."
+  },
+  {
+   "type": "tf",
+   "q": "If you give in during an extinction burst, the behaviour gets stronger.",
+   "answer": true,
+   "why": "The learner learns that trying harder works."
+  },
+  {
+   "type": "mc",
+   "q": "What is the best help to extinction?",
+   "options": [
+    "Shouting louder",
+    "Reward a better behaviour as well",
+    "Leaving the room forever",
+    "Give a big gift"
+   ],
+   "answer": 1,
+   "why": "The learner needs a new way to get the good result."
+  },
+  {
+   "type": "mc",
+   "q": "Which is a real example of extinction?",
+   "options": [
+    "Giving a toy for crying",
+    "Ignoring crying that used to get a toy, every time",
+    "Shouting at crying",
+    "Hiding the toy"
+   ],
+   "answer": 1,
+   "why": "The behaviour no longer pays, every time, so it fades."
+  },
+  {
+   "type": "tf",
+   "q": "A variable reward makes a habit last longer.",
+   "answer": true,
+   "why": "If the bad habit sometimes pays, it is hard to remove.",
+   "review": "Part 5"
+  },
+  {
+   "type": "recall",
+   "q": "What do you do when a behaviour gets worse after you stop rewarding it?",
+   "model": "Stay calm and keep not rewarding it. It is an extinction burst. Reward a better behaviour instead."
+  }
+ ]
+}

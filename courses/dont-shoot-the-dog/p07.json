@@ -1,0 +1,128 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "Why rules",
+   "bullets": [
+    "Shaping is easy to do badly.",
+    "The learner stops, gets bored or invents something odd.",
+    "A few rules fix most problems."
+   ]
+  },
+  {
+   "t": "text",
+   "title": "Rules 1 and 2",
+   "bullets": [
+    "**One thing at a time.** Work on one change: only duration, or only distance, not both.",
+    "**Small steps.** Make each step easy enough that they win most of the time."
+   ]
+  },
+  {
+   "t": "text",
+   "title": "Rules 3 and 4",
+   "bullets": [
+    "**Stay with a step until it is easy,** before you ask for more.",
+    "**If they fail, go back one step.** Do not stay and push."
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "The shaping loop",
+   "items": [
+    "Reward the current step",
+    "Easy now? Ask a bit more",
+    "Fails? Step back"
+   ],
+   "caption": "Success rate about 8 or 9 out of 10 means you can raise the bar."
+  },
+  {
+   "t": "example",
+   "title": "Ringo's 'stay'",
+   "problem": "He stays 5 seconds and then jumps up at 10 seconds.",
+   "steps": [
+    "Go back to 5 seconds.",
+    "Reward 5, then 6, then 7.",
+    "Do not also move away until the time is easy."
+   ],
+   "answer": "One thing at a time: first time, then distance."
+  },
+  {
+   "t": "think",
+   "q": "Ringo fails 'stay' three times in a row at 10 seconds. What do you do?",
+   "a": "Go back to a length where he wins, then build up in smaller steps."
+  },
+  {
+   "t": "text",
+   "title": "Short sessions",
+   "bullets": [
+    "3 to 5 minutes is enough.",
+    "End on a good try.",
+    "Many short sessions beat one long one."
+   ]
+  }
+ ],
+ "summary": [
+  "Change one thing at a time.",
+  "Take small steps.",
+  "Stay until it is easy.",
+  "If they fail, go back one step.",
+  "Keep sessions short and end on a win."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Ringo fails twice at a harder step. What now?",
+   "options": [
+    "Repeat the same step louder",
+    "Go back to an easier step",
+    "Give up the training",
+    "Add a new rule"
+   ],
+   "answer": 1,
+   "why": "Going back to a step where he wins keeps motivation up."
+  },
+  {
+   "type": "mc",
+   "q": "You teach 'stay'. Which is following the 'one thing at a time' rule?",
+   "options": [
+    "Raise time and distance together",
+    "Add time only, keep distance the same",
+    "Use a new place and new person at once",
+    "Add noise and time"
+   ],
+   "answer": 1,
+   "why": "One change per step keeps it clear for the learner."
+  },
+  {
+   "type": "tf",
+   "q": "Longer sessions are always better for learning.",
+   "answer": false,
+   "why": "Short sessions keep focus. End on a good try."
+  },
+  {
+   "type": "mc",
+   "q": "A child spells 7 words right out of 10. What is the best move?",
+   "options": [
+    "Make it much harder at once",
+    "Add a little more difficulty",
+    "Stop for a week",
+    "Go back to the easiest words"
+   ],
+   "answer": 1,
+   "why": "They win most of the time (7 out of 10), so you can raise the bar a bit.",
+   "review": "Part 6"
+  },
+  {
+   "type": "tf",
+   "q": "If the learner fails at a step, stay on it and repeat louder.",
+   "answer": false,
+   "why": "Go back a step, so they win again.",
+   "review": "Part 6"
+  },
+  {
+   "type": "recall",
+   "q": "Name three rules of shaping.",
+   "model": "Any three of: one thing at a time, small steps, stay until easy, go back if they fail, short sessions, end on a win."
+  }
+ ]
+}

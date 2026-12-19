@@ -1,0 +1,126 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "Your reward is not their reward",
+   "bullets": [
+    "Ringo may love chicken, a ball, or a walk.",
+    "Your child may love a game, a story, or screen time.",
+    "Praise only works if they like it."
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Primary reinforcer",
+   "def": "Something good by itself, with no learning needed: food, play, a hug, going outside."
+  },
+  {
+   "t": "key",
+   "term": "Conditioned reinforcer",
+   "def": "A signal that became good because it came before a reward: the click, 'yes', a smile.",
+   "note": "These are what you use most. They are quick and free."
+  },
+  {
+   "t": "think",
+   "q": "Name 3 things Ringo would work for. Name 3 things each child would.",
+   "a": "Good rewards are specific. Watch what they choose when they are free."
+  },
+  {
+   "t": "flow",
+   "title": "Pick a good reward",
+   "items": [
+    "Watch what they like",
+    "Choose small and quick",
+    "Change it so it stays fun"
+   ],
+   "caption": "Many small rewards are better than one big reward."
+  },
+  {
+   "t": "text",
+   "title": "Beware of too big or too much",
+   "bullets": [
+    "A huge reward ends the session (the dog is full).",
+    "Small treats let you do 20 tries.",
+    "Time and attention can be rewards too."
+   ]
+  },
+  {
+   "t": "text",
+   "title": "Common mistake",
+   "bullets": [
+    "'They should do it without a reward.'",
+    "In the beginning, rewards teach. Later you can reward less often (Part 5).",
+    "You also get paid for your work."
+   ]
+  }
+ ],
+ "summary": [
+  "Use rewards the learner likes, not what you like.",
+  "Primary reinforcers are good by themselves.",
+  "Conditioned reinforcers (a click, 'yes') are signals learned from rewards.",
+  "Small, quick and changing rewards work best."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "You use a salad as a treat for Ringo. He ignores it. What does this tell you?",
+   "options": [
+    "Ringo is stubborn",
+    "Salad is not a reward for Ringo",
+    "He needs more salad",
+    "He is too old"
+   ],
+   "answer": 1,
+   "why": "A reward is what the learner wants. Pick something he likes, like small bits of meat."
+  },
+  {
+   "type": "mc",
+   "q": "Which is a conditioned reinforcer?",
+   "options": [
+    "A piece of chicken",
+    "The word 'yes' that always comes before chicken",
+    "A drink of water",
+    "A nap"
+   ],
+   "answer": 1,
+   "why": "The word 'yes' became good because it predicts a reward."
+  },
+  {
+   "type": "mc",
+   "q": "Why use small treats?",
+   "options": [
+    "They cost less only",
+    "You can do many repeats without the dog being full",
+    "Big treats are bad manners",
+    "Small treats are tastier"
+   ],
+   "answer": 1,
+   "why": "Small rewards allow many practice rounds in one short session."
+  },
+  {
+   "type": "mc",
+   "q": "Which is a good reward for a child who packed their school bag?",
+   "options": [
+    "Nothing, it is their duty",
+    "A quick 'Well done, you are ready!' and a high five",
+    "A new game console",
+    "A long speech about duty"
+   ],
+   "answer": 1,
+   "why": "Short, warm and fast fits the behaviour. The console is too big and the speech is not a reward.",
+   "review": "Part 2"
+  },
+  {
+   "type": "tf",
+   "q": "Small treats let you do more practice tries in one session.",
+   "answer": true,
+   "why": "Small and quick rewards keep motivation and avoid a full dog.",
+   "review": "Part 3"
+  },
+  {
+   "type": "recall",
+   "q": "How do you find out what is a good reward for someone?",
+   "model": "Watch what they choose and enjoy. Try a few small things. If the behaviour grows, it works."
+  }
+ ]
+}

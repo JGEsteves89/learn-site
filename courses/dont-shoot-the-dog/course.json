@@ -1,0 +1,105 @@
+{
+ "id": "dont-shoot-the-dog",
+ "title": "Don't Shoot the Dog",
+ "description": "A course based on the book by Karen Pryor, in 15 short parts: rewards, timing, shaping, cues, why punishment is weak, the eight ways to stop a habit, and a plan for home.",
+ "note": "This is a summary in my own words, made for learning. Read the book for the full story. It is not expert advice. For serious dog behaviour problems or a child's health, ask a professional.",
+ "parts": [
+  {
+   "id": "p01",
+   "title": "The big idea: teach, do not punish",
+   "goal": "Why rewarding good behaviour works better than shouting"
+  },
+  {
+   "id": "p02",
+   "title": "Positive reinforcement",
+   "goal": "Adding something good so a behaviour happens more"
+  },
+  {
+   "id": "p03",
+   "title": "Timing and the marker",
+   "goal": "Reward at the exact moment, using a signal"
+  },
+  {
+   "id": "p04",
+   "title": "What counts as a reward",
+   "goal": "Choose rewards from the learner's side"
+  },
+  {
+   "id": "p05",
+   "title": "How often to reward",
+   "goal": "From every time, to sometimes"
+  },
+  {
+   "id": "p06",
+   "title": "Shaping: build a behaviour in small steps",
+   "goal": "Teach something new by rewarding closer and closer tries"
+  },
+  {
+   "id": "p07",
+   "title": "The rules of good shaping",
+   "goal": "Simple rules that keep shaping on track"
+  },
+  {
+   "id": "p08",
+   "title": "Cues: give a signal for the behaviour",
+   "goal": "Teach a behaviour to happen when you ask"
+  },
+  {
+   "id": "p09",
+   "title": "Two tools you may want to avoid: punishment and negative reinforcement",
+   "goal": "Why force and fear work worse than rewards"
+  },
+  {
+   "id": "p10",
+   "title": "Extinction: when a behaviour stops paying",
+   "goal": "What happens when you stop rewarding a behaviour"
+  },
+  {
+   "id": "p11",
+   "title": "The eight ways to stop a behaviour you do not like",
+   "goal": "See all the options, from worst to best"
+  },
+  {
+   "id": "p12",
+   "title": "Reward the better behaviour",
+   "goal": "Make the good behaviour pay more than the bad one"
+  },
+  {
+   "id": "p13",
+   "title": "Accidental training: we reward what we do not want",
+   "goal": "How we teach bad habits without noticing"
+  },
+  {
+   "id": "p14",
+   "title": "Training people, and yourself",
+   "goal": "Use the same ideas with children, a partner and your own habits"
+  },
+  {
+   "id": "p15",
+   "title": "Put it all together: a plan for home",
+   "goal": "Make a simple plan for Ringo and your kids"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Karen Pryor: Don't Shoot the Dog! The New Art of Teaching and Training (book, 1984; revised edition 1999)",
+   "url": "https://en.wikipedia.org/wiki/Karen_Pryor"
+  },
+  {
+   "title": "Wikipedia: Operant conditioning",
+   "url": "https://en.wikipedia.org/wiki/Operant_conditioning"
+  },
+  {
+   "title": "Wikipedia: Shaping (psychology)",
+   "url": "https://en.wikipedia.org/wiki/Shaping_(psychology)"
+  },
+  {
+   "title": "Wikipedia: Extinction burst",
+   "url": "https://en.wikipedia.org/wiki/Extinction_burst"
+  },
+  {
+   "title": "American Academy of Pediatrics: Disciplining your child",
+   "url": "https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Disciplining-Your-Child.aspx"
+  }
+ ]
+}
