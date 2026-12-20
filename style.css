@@ -43,3 +43,10 @@ input.num{width:100%;font:inherit;padding:14px;border:2px solid var(--line);bord
 .src{font-size:15px}.src a{color:var(--accent)}
 a{color:var(--accent)}
 .chip{display:inline-block;background:var(--accent2);color:var(--accent);border-radius:12px;padding:2px 10px;font-size:13px;font-weight:600;margin:0 4px 4px 0}
+
+.bar.thin{height:3px;margin-bottom:12px}.bar.mini{height:4px;margin:6px 0 0}
+.lbl{display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}.lbl b{color:var(--accent)}
+.over{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0}
+.over .ot{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.over .ot span{color:var(--mute);font-size:14px}.over .bar{height:10px;margin:8px 0 0}
+.cur{background:var(--accent2);border-radius:14px;padding:12px 14px;margin:10px 0}.cur b{display:block}.cur .s{color:var(--mute);font-size:14px}.cur .bar{margin:6px 0 0}.cur .btn{margin:12px 0 0}
+.row.now{background:var(--accent2);border-radius:10px}

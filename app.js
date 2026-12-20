@@ -9,6 +9,32 @@ const cache = {};
 const get = async (url) => cache[url] || (cache[url] = await (await fetch(url)).json());
 const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
+// Lesson position (separate key, so old saved results stay as they are): { courseId: { partId: {m: furthest slide index, n: slides} } }
+const POS = 'learn:v1:pos';
+const loadPos = () => { try { return JSON.parse(localStorage.getItem(POS)) || {}; } catch (e) { return {}; } };
+const savePos = (cid, pid, m, n) => { try { const d = loadPos(); d[cid] = d[cid] || {}; const o = d[cid][pid]; if (o && o.m >= m && o.n === n) return; d[cid][pid] = { m: Math.max(m, o ? o.m : 0), n }; localStorage.setItem(POS, JSON.stringify(d)); } catch (e) {} };
+// How much of one part is done, 0 to 1. A finished test = 1. Otherwise the share of slides seen.
+const partFrac = (cid, pid, st, pos) => { if ((st[cid] || {})[pid]) return 1; const p = (pos[cid] || {})[pid]; return p ? Math.min(0.99, (p.m + 1) / p.n) : 0; };
+const pct = (f) => Math.round(f * 100) + '%';
+const barHTML = (f, cls) => `<div class="bar ${cls || ''}"><i style="width:${f * 100}%"></i></div>`;
+
+// Read what the learner typed. Returns a number, or null. "0,25" = 0.25. "1,000" = 1000. "25%" -> {v:25, pct:true}.
+function parseNum(raw) {
+  let t = String(raw).trim().replace(/\s+/g, '').replace(/[−–]/g, '-'), isPct = false;
+  if (t.endsWith('%')) { isPct = true; t = t.slice(0, -1); }
+  if (/^-?\d{1,3}(,\d{3})+(\.\d+)?$/.test(t)) t = t.replace(/,/g, ''); else t = t.replace(',', '.');
+  if (!/^-?(\d+\.?\d*|\.\d+)$/.test(t)) return null;
+  return { v: parseFloat(t), pct: isPct };
+}
+// Is the typed value right? Small rounding is fine (1% of the answer, or the question's own `tol`).
+// If the answer is a percent (unit has %), "25", "25%" and "0.25" all count.
+function numOk(q, typed) {
+  const tol = Math.max(q.tol || 0, Math.abs(q.answer) * 0.01, 0.01), near = (x) => Math.abs(x - q.answer) <= tol + 1e-9;
+  if (!/%/.test(q.unit || '')) return near(typed.v);
+  return typed.pct ? near(typed.v) : near(typed.v) || near(typed.v * 100);
+}
+const fmt = (n) => String(Math.round(n * 1e6) / 1e6);
+
 let cleanup = null;
 async function route() {
   if (cleanup) { cleanup(); cleanup = null; }
@@ -32,21 +58,26 @@ async function home() {
   $crumb.textContent = '';
   const list = await get('courses/index.json'), st = load();
   $app.innerHTML = '<h1>What do you want to learn?</h1><p class="mute">Short slides, a summary, then a small test. Your progress stays on this device.</p><div class="list">' +
-    list.map(c => { const n = Object.keys((st[c.id] || {})).length;
-      return `<a class="row" href="#/${c.id}"><div class="t"><b>${esc(c.title)}</b><span class="s">${esc(c.subtitle)}${n ? ' · ' + n + ' parts done' : ''}</span></div>›</a>`; }).join('') + '</div>';
+    list.map(c => { const n = Object.keys((st[c.id] || {})).length, tot = (c.subtitle.match(/in (\d+)/) || [])[1];
+      return `<a class="row" href="#/${c.id}"><div class="t"><b>${esc(c.title)}</b><span class="s">${esc(c.subtitle)}${n ? ' · ' + n + ' parts done' : ''}</span>${n && tot ? barHTML(Math.min(1, n / tot), 'mini') : ''}</div>›</a>`; }).join('') + '</div>';
 }
 
 function coursePage(c) {
   $crumb.textContent = c.title;
-  const st = (load()[c.id] || {}), done = c.parts.filter(p => st[p.id]).length;
+  const stAll = load(), st = (stAll[c.id] || {}), pos = loadPos(), N = c.parts.length;
+  const done = c.parts.filter(p => st[p.id]).length;
   const next = c.parts.find(p => !st[p.id]);
+  const overall = c.parts.reduce((a, p) => a + partFrac(c.id, p.id, stAll, pos), 0) / N;
+  const cur = next ? c.parts.indexOf(next) : -1, cf = next ? partFrac(c.id, next.id, stAll, pos) : 1;
   $app.innerHTML = `<h1>${esc(c.title)}</h1><p>${esc(c.description)}</p>
-  <div class="bar"><i style="width:${done / c.parts.length * 100}%"></i></div><p class="mute">${done} of ${c.parts.length} parts done</p>
-  ${next ? `<a class="btn" href="#/${c.id}/${next.id}">${done ? 'Continue: ' : 'Start: '}${esc(next.title)}</a>` : '<p><b>All parts done. Well done!</b></p>'}
+  <div class="over"><div class="ot"><b>Whole course: ${pct(overall)}</b><span>${done} of ${N} parts done</span></div>${barHTML(overall)}</div>
+  ${next ? `<div class="cur"><span class="tag">Where you are now</span><b>Part ${cur + 1} of ${N}: ${esc(next.title)}</b>${cf ? `<span class="s">This part: ${pct(cf)} done</span>${barHTML(cf)}` : ''}
+  <a class="btn" href="#/${c.id}/${next.id}">${done || cf ? 'Continue' : 'Start'} part ${cur + 1}</a></div>` : '<p><b>All parts done. Well done!</b></p>'}
   ${done ? `<a class="btn alt" href="#/${c.id}/review">Quick review (5 questions from parts you did)</a>` : ''}
   ${c.questions ? `<a class="btn alt" href="#/${c.id}/perguntas">Perguntas e respostas</a>` : ''}
-  <div class="list">${c.parts.map((p, i) => { const r = st[p.id];
-    return `<a class="row ${r ? 'done' : ''}" href="#/${c.id}/${p.id}"><span class="n">${r ? '✓' : i + 1}</span><div class="t"><b>${esc(p.title)}</b><span class="s">${r ? 'Best score ' + r.score + '/' + r.total : esc(p.goal)}</span></div></a>`; }).join('')}</div>
+  <h2 style="margin-top:22px">All parts</h2>
+  <div class="list">${c.parts.map((p, i) => { const r = st[p.id], f = partFrac(c.id, p.id, stAll, pos);
+    return `<a class="row ${r ? 'done' : ''} ${p === next ? 'now' : ''}" href="#/${c.id}/${p.id}"><span class="n">${r ? '✓' : i + 1}</span><div class="t"><b>${esc(p.title)}</b><span class="s">${r ? 'Done · best score ' + r.score + '/' + r.total : f ? pct(f) + ' of this part seen' : esc(p.goal)}</span>${!r && f ? barHTML(f, 'mini') : ''}</div></a>`; }).join('')}</div>
   <h2 style="margin-top:28px">Sources</h2><div class="src">${c.sources.map(s => `<p><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></p>`).join('')}</div>
   <p class="mute">${esc(c.note || '')}</p>`;
 }
@@ -69,9 +100,14 @@ function slides(c, part, data) {
   $crumb.textContent = part.title;
   const all = data.slides.concat([{ t: 'summary', title: 'Summary of this part', items: data.summary }]);
   let i = 0;
-  const idx = c.parts.indexOf(part);
+  const idx = c.parts.indexOf(part), N = c.parts.length;
   function draw() {
-    $app.innerHTML = `<p class="mute">Part ${idx + 1} · slide ${i + 1} of ${all.length}</p><div class="bar"><i style="width:${(i + 1) / all.length * 100}%"></i></div>
+    savePos(c.id, part.id, i, all.length);
+    const stAll = load(), pos = loadPos(), f = partFrac(c.id, part.id, stAll, pos);
+    const overall = c.parts.reduce((a, p) => a + partFrac(c.id, p.id, stAll, pos), 0) / N;
+    $app.innerHTML = `<p class="mute">Part ${idx + 1} of ${N} · slide ${i + 1} of ${all.length}</p>
+    <div class="lbl"><span>This part</span><b>${pct(f)} done</b></div>${barHTML(f)}
+    <div class="lbl"><span>Whole course</span><b>${pct(overall)} done</b></div>${barHTML(overall, 'thin')}
     <div class="card" id="card">${slideHTML(all[i])}</div>
     <div class="nav"><button class="btn alt" id="prev" ${i ? '' : 'disabled'}>‹ Back</button>
     ${i < all.length - 1 ? '<button class="btn" id="next">Next ›</button>' : `<a class="btn" href="#/${c.id}/${part.id}/test">Start the test ›</a>`}</div>`;
@@ -108,7 +144,7 @@ function runTest(c, part, qs, title) {
     let body = '';
     if (q.type === 'mc') body = q.options.map((o, k) => `<button class="opt" data-k="${k}">${md(o)}</button>`).join('');
     if (q.type === 'tf') body = ['True', 'False'].map((o, k) => `<button class="opt" data-k="${k}">${o}</button>`).join('');
-    if (q.type === 'num') body = `<input class="num" id="num" inputmode="decimal" placeholder="Your number"><p class="mute">${esc(q.unit || '')}</p>`;
+    if (q.type === 'num') body = `<input class="num" id="num" inputmode="decimal" placeholder="Type your answer" autocomplete="off"><p class="mute">${/%/.test(q.unit || '') ? 'A percent. You can type 25, 25% or 0.25.' : esc(q.unit ? 'In ' + q.unit : '')}</p>`;
     if (q.type === 'recall') body = '<p class="mute">Say the answer in your head, or write it down. Then check.</p>';
     $app.innerHTML = `<p class="mute">${q.from ? 'From: ' + esc(q.from) + ' · ' : ''}${q.review ? 'Review from ' + esc(q.review) + ' · ' : ''}Question ${i + 1} of ${qs.length}</p><div class="bar"><i style="width:${i / qs.length * 100}%"></i></div>
     <h2>${md(q.q)}</h2>${body}<div id="fb"></div><button class="btn" id="go" ${q.type === 'mc' || q.type === 'tf' ? 'disabled' : ''}>${q.type === 'recall' ? 'Show the answer' : 'Check'}</button>`;
@@ -117,7 +153,13 @@ function runTest(c, part, qs, title) {
       $app.querySelectorAll('.opt').forEach(o => o.onclick = () => { if (checked) return; pick = +o.dataset.k; $app.querySelectorAll('.opt').forEach(x => x.classList.remove('sel')); o.classList.add('sel'); go.disabled = false; });
       go.onclick = () => { const right = q.type === 'tf' ? (q.answer ? 0 : 1) : q.answer; $app.querySelectorAll('.opt').forEach((o, k) => { if (k === right) o.classList.add('right'); else if (k === pick) o.classList.add('wrong'); }); check(pick === right, q); };
     } else if (q.type === 'num') {
-      go.onclick = () => { const v = parseFloat(document.getElementById('num').value.replace(',', '.')); if (isNaN(v)) return; const ok = Math.abs(v - q.answer) <= (q.tol || 0); check(ok, Object.assign({}, q, { why: `The answer is **${q.answer}${q.unit ? ' ' + q.unit : ''}**. ${q.why}` })); };
+      const inp = document.getElementById('num');
+      go.onclick = () => { const t = parseNum(inp.value); if (!t) { document.getElementById('fb').innerHTML = '<div class="fb no">Type a number first, for example 25 or 0.25.</div>'; return; }
+        const ok = numOk(q, t), isP = /%/.test(q.unit || ''), u = (q.unit || '').trim();
+        inp.disabled = true;
+        const right = isP ? `${fmt(q.answer)}% (also ${fmt(q.answer / 100)})` : `${fmt(q.answer)}${u ? ' ' + u : ''}`;
+        check(ok, Object.assign({}, q, { why: `${ok ? '' : `You typed **${inp.value.trim()}**. `}The answer is **${right}**. ${q.why || ''}` })); };
+      inp.onkeydown = (e) => { if (e.key === 'Enter') go.click(); };
     } else {
       go.onclick = () => { go.hidden = true; document.getElementById('fb').innerHTML = `<div class="box"><b>Answer:</b> ${md(q.model)}</div><p>Did you get it?</p><button class="btn" id="y">Yes, I got it</button><button class="btn alt" id="n">Not quite</button>`;
         const fin = (ok) => { if (ok) score++; i++; i < qs.length ? draw() : finish(); window.scrollTo(0, 0); };

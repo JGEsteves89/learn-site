@@ -38,7 +38,7 @@ Question types (field `type`; always `q` and `why`):
 |---|---|
 | `mc` | `options[]` (3 to 4), `answer` (index from 0), `why` |
 | `tf` | `answer` (true/false), `why` |
-| `num` | `answer`, `tol` (allowed error), `unit?`, `why` |
+| `num` | `answer`, `tol` (allowed error), `unit?`, `why`. The learner types the number, the site checks it, then shows the right answer and the `why`. Small rounding is accepted (1% of the answer, or `tol`). If `unit` contains `%`, write `answer` as the percent (25, not 0.25): the site accepts "25", "25%", "0.25" and "0,25". Comma decimals always work |
 | `recall` | `model` (model answer). The learner says it in their head, then marks "got it" or "not quite" |
 
 Add `"review":"Part 3"` to a question that comes from an earlier part (see spacing below).
@@ -76,7 +76,7 @@ Rules (cognitive load theory and Mayer's multimedia principles):
 5. **After every answer: show the right answer and a one-line why.** Feedback is what turns a test into learning (Butler and Roediger 2008). Write the `why` so it also corrects the wrong option.
 6. **Spaced review:** from part 3 on, put 1 question from an earlier part (mark it `review`). Spaced repetition makes memory last (Cepeda et al. 2006). The site also has a "Quick review" button.
 7. Mix difficulty: easy first, last question integrates. Questions must be answerable from the slides. Do not test what was not taught.
-8. Numbers: compute every number twice. Use round numbers. State the units.
+8. **Every question where the answer is a calculation must be `num`, never `mc`.** The learner does the sum, types it, then sees the answer. Put `%` in `unit` for percent answers. Numbers: compute every number twice. Use round numbers. State the units.
 9. Pass mark on the site is 70%. A part counts as done after the test is finished; the best score is kept.
 
 ## 6. Research and check facts
