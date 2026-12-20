@@ -111,3 +111,5 @@ Rules (cognitive load theory and Mayer's multimedia principles):
 - Butler and Roediger (2008). Feedback enhances the positive effects and reduces the negative effects of multiple-choice testing. Memory and Cognition. https://doi.org/10.3758/MC.36.3.604
 - Bjork and Bjork (2011). Making things hard on yourself, but in a good way: creating desirable difficulties. In Gernsbacher et al. (eds), Psychology and the Real World.
 - Jane Street, socratic-tutor skill (ask first, strict checking, spaced review, skill levels). https://github.com/janestreet/agent_skills
+
+To save a question and answer for a course: see `QUESTIONS-GUIDE.md`.
