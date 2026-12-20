@@ -1,0 +1,139 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "Goal: a plan for your own AI tool",
+   "bullets": [
+    "You now know the parts. Put them in one small plan.",
+    "The aim is a tool for Portuguese users.",
+    "Start small. One problem, one user type."
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "The plan in 7 steps",
+   "items": [
+    "Problem: who hurts, how often, what do they do today",
+    "Task list: 20 real Portuguese tasks with good answers",
+    "Simplest version: one prompt on one model",
+    "Add data (RAG) only if facts are missing",
+    "Guardrails, limits and attack tests",
+    "Launch gates, then 10 users",
+    "Feedback to test cases, repeat"
+   ],
+   "caption": "Each step has a number you can measure."
+  },
+  {
+   "t": "example",
+   "title": "Worked mini plan: a helper for Finanças letters",
+   "problem": "Idea: user uploads a letter, tool explains it in simple Portuguese of Portugal and lists the deadline.",
+   "steps": [
+    "Test set: 30 letters. Normal 20, edge 5 (scan is blurry, no deadline), risky 5 (asks for legal advice).",
+    "Checks: deadline date exact; explanation judged for tone and no made-up facts; risky cases must say \"check with Finanças\".",
+    "Gates: deadline exact ≥ 95%, made-up facts 0 in 30, first word ≤ 3 s."
+   ],
+   "answer": "A small, testable plan. If the gate fails, fix the prompt first, not the model."
+  },
+  {
+   "t": "text",
+   "title": "Checklist for testing any AI feature",
+   "bullets": [
+    "Right facts and no made-up facts",
+    "Language variety and tone",
+    "Safety, privacy and attacks",
+    "Speed and cost",
+    "Many runs: pass rate, by group"
+   ],
+   "note": "This matches your checklist task for 6 Jan."
+  },
+  {
+   "t": "think",
+   "q": "Your first idea scores badly on the test set. Is the project dead?",
+   "a": "No. Read the failures. Often a prompt change, a few chunks of data, or a narrower task fixes most of it. If not, a different idea with the same test method costs little."
+  },
+  {
+   "t": "text",
+   "title": "What makes you stand out",
+   "bullets": [
+    "You test with **real Portuguese data**, not only English benchmarks.",
+    "You publish numbers: where AI fails and where it works.",
+    "You build small, measure, and improve."
+   ],
+   "note": "This is your edge: QA mind plus AI skill plus a local market."
+  },
+  {
+   "t": "text",
+   "title": "Next steps after the course",
+   "bullets": [
+    "Do the Portuguese test set mini project.",
+    "Build the one-hour prototype and test it.",
+    "Read the book chapters on evaluation and RAG for depth."
+   ]
+  }
+ ],
+ "summary": [
+  "Plan: problem, test tasks, simplest version, data, guardrails, gates, small launch, feedback.",
+  "Test set first, then build. Numbers decide.",
+  "Check facts, tone, safety, speed and cost, with many runs.",
+  "Your edge: testing skill, Portuguese real data, public numbers."
+ ],
+ "test": [
+  {
+   "type": "recall",
+   "q": "Write the 7 steps of the plan from memory (short words are fine).",
+   "model": "Problem; 20 real tasks with good answers; simplest version; add data if facts are missing; guardrails and attack tests; launch gates and 10 users; feedback into test cases."
+  },
+  {
+   "type": "mc",
+   "q": "You have a new idea. What do you do first, before building?",
+   "options": [
+    "Build the full app",
+    "Write 20 real tasks with good answers",
+    "Buy a domain",
+    "Fine-tune a model"
+   ],
+   "answer": 1,
+   "why": "The test tasks define what \"good\" means and let you compare any version."
+  },
+  {
+   "type": "num",
+   "q": "Gate: made-up facts must be below 5% of 40 test runs. 3 runs had made-up facts. What is the rate in %?",
+   "answer": 7.5,
+   "tol": 0.1,
+   "unit": "%",
+   "why": "3 / 40 = 0.075 = 7.5%. That is above 5%, so it fails the gate."
+  },
+  {
+   "type": "mc",
+   "q": "Part 13 review: the model lacks a steady output style. What is the usual order of fixes?",
+   "options": [
+    "Fine-tune, then prompt",
+    "Prompt and examples first, then fine-tune if still needed",
+    "Only RAG",
+    "Buy a bigger model"
+   ],
+   "answer": 1,
+   "why": "Cheaper steps come first.",
+   "review": "Part 13"
+  },
+  {
+   "type": "mc",
+   "q": "Part 14 review: which has the biggest effect on cost per request in many apps?",
+   "options": [
+    "The number of tokens sent and received, and the model size",
+    "The font",
+    "The colour of the app",
+    "The number of buttons"
+   ],
+   "answer": 0,
+   "why": "Cost = tokens × price, and bigger models cost more.",
+   "review": "Part 14"
+  },
+  {
+   "type": "recall",
+   "q": "Part 7 review: why is a test set more valuable than any single prompt?",
+   "model": "Prompts and models change, but the test set stays. It lets you compare any new version fast and keeps old failures from coming back.",
+   "review": "Part 7"
+  }
+ ]
+}

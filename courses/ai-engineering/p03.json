@@ -1,0 +1,153 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "Hook: ask twice, get two answers",
+   "bullets": [
+    "Ask the same question twice. The words may differ.",
+    "That is not a bug. The model **picks** each next word with some chance.",
+    "Knowing this helps you test and tune."
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "How the model writes",
+   "items": [
+    "It reads the text so far",
+    "It gives a chance to every possible next token",
+    "One token is picked",
+    "Repeat until the answer ends"
+   ],
+   "caption": "It builds the answer one token at a time."
+  },
+  {
+   "t": "key",
+   "term": "Temperature",
+   "def": "A setting for randomness. Low = the most likely token almost always wins (steady). High = less likely tokens also get picked (creative, risky).",
+   "note": "Temperature 0 is the most steady choice, but not always exactly identical results."
+  },
+  {
+   "t": "bars",
+   "title": "Which setting for which job (a simple guide)",
+   "data": [
+    [
+     "Extract data from a form",
+     0
+    ],
+    [
+     "Answer a customer question",
+     20
+    ],
+    [
+     "Write a friendly email",
+     50
+    ],
+    [
+     "Brainstorm names",
+     90
+    ]
+   ],
+   "unit": "% of max temperature",
+   "caption": "The values are only a guide. Tasks that need exact answers want low randomness."
+  },
+  {
+   "t": "key",
+   "term": "Hallucination",
+   "def": "When the model gives an answer that sounds sure but is false or invented, like a fake law or a fake link.",
+   "note": "The model predicts likely text. It does not check facts by itself."
+  },
+  {
+   "t": "example",
+   "title": "Why a repeat test matters",
+   "problem": "A prompt gives the right answer in 8 of 10 runs. You test it once and it passes. How sure can you be?",
+   "steps": [
+    "8 of 10 right = 80% pass rate.",
+    "So 1 in 5 runs is wrong.",
+    "One run shows only one sample."
+   ],
+   "answer": "You are not sure. Run each test many times and report a pass rate, such as 80%."
+  },
+  {
+   "t": "think",
+   "q": "How can you reduce made-up facts in a Finanças helper?",
+   "a": "Give it the real documents to use (Part 10), tell it to say \"I do not know\" when the text has no answer, use low randomness, and test with questions that have no answer."
+  }
+ ],
+ "summary": [
+  "The model picks one token at a time using chances.",
+  "Temperature sets how random the pick is: low = steady, high = creative.",
+  "Hallucination = a sure-sounding false answer.",
+  "Because answers vary, run tests several times and use a pass rate.",
+  "Tell the model it may say \"I do not know\" and test for that."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "You build a tool that extracts a tax number from a letter. Which setting fits best?",
+   "options": [
+    "High temperature for variety",
+    "Low temperature for steady results",
+    "Temperature does not matter",
+    "Maximum temperature"
+   ],
+   "answer": 1,
+   "why": "Exact tasks need steady output. High randomness could change digits."
+  },
+  {
+   "type": "recall",
+   "q": "In your own words, what is a hallucination?",
+   "model": "A false or invented answer written in a confident way, because the model predicts likely text and does not verify facts."
+  },
+  {
+   "type": "num",
+   "q": "A test passes in 9 of 10 runs. What is the pass rate in %?",
+   "answer": 90,
+   "tol": 0,
+   "unit": "%",
+   "why": "9 / 10 = 0.9 = 90%."
+  },
+  {
+   "type": "mc",
+   "q": "Your test passed once. What is the best next step?",
+   "options": [
+    "Mark it as always passing",
+    "Run it many times and measure the pass rate",
+    "Raise the temperature",
+    "Delete the test"
+   ],
+   "answer": 1,
+   "why": "One run is one sample of a random process."
+  },
+  {
+   "type": "tf",
+   "q": "The model checks facts on the internet before each answer by default.",
+   "answer": false,
+   "why": "By default it writes likely text from what it learned. Search must be added by you (Part 10)."
+  },
+  {
+   "type": "mc",
+   "q": "Which test best finds hallucinations in a helper that answers from company rules?",
+   "options": [
+    "Only questions with clear answers",
+    "Questions that have no answer in the rules",
+    "Very short questions",
+    "Questions in capital letters"
+   ],
+   "answer": 1,
+   "why": "If there is no answer, a good system says so. A weak one invents something."
+  },
+  {
+   "type": "mc",
+   "q": "Part 2 review: what shares the context window?",
+   "options": [
+    "Only your question",
+    "Instructions, history, documents, question and the answer",
+    "Only the answer",
+    "Nothing"
+   ],
+   "answer": 1,
+   "why": "All of them use the same room, including the answer.",
+   "review": "Part 2"
+  }
+ ]
+}

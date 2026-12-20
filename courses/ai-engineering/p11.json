@@ -1,0 +1,18 @@
+{"slides":[
+{"t":"text","title":"Hook: the answer is only as good as what was found","bullets":["Teams often blame the model.","Most RAG failures are in the **search step**.","So test search on its own."]},
+{"t":"key","term":"Chunk","def":"One piece of a document that you store and search. For example, a few paragraphs.","note":"Too small: the meaning is cut. Too big: it is full of noise and uses room."},
+{"t":"flow","title":"Building the search","items":["Split documents into chunks (with a small overlap)","Make an embedding for each chunk","Save them with the source name and page","At question time, get the top few chunks"],"caption":"The \"top few\" number is called k. Try 3 to 5 and measure."},
+{"t":"key","term":"Recall at k","def":"Out of the questions, in how many does the right chunk appear in the top k results? A good first measure for search.","note":"Example: right chunk in the top 3 for 8 of 10 questions: recall at 3 = 80%."},
+{"t":"example","title":"Two measures","problem":"20 test questions. The right chunk is in the top 5 for 17 of them. The system returns 5 chunks each time and, over all questions, 40 of the 100 chunks are useful. Find both.","steps":["Recall at 5 = 17 / 20 = 85%.","Precision = useful / returned = 40 / 100 = 40%."],"answer":"Recall 85% (it usually finds the answer) and precision 40% (it also brings a lot of noise). Noise costs tokens and can confuse the model."},
+{"t":"think","q":"You have 85% recall but the final answers are often wrong. What do you look at next?","a":"The step after search: the prompt, the noise in the chunks, and whether the model follows \"use only these pieces\". Read the failures."},
+{"t":"text","title":"The test for each RAG question","bullets":["Was the right chunk **found**? (search test)","Did the answer **use it correctly**? (answer test)","If nothing is relevant, did it say so?"]}
+],
+"summary":["A chunk is a stored piece of a document. Size matters.","Recall at k = share of questions where the right chunk is in the top k.","Precision = share of returned chunks that are useful.","Test search and answer separately.","Test questions with no answer in the documents."],
+"test":[
+{"type":"num","q":"The right chunk is in the top 3 for 12 of 15 questions. What is recall at 3 in %?","answer":80,"tol":0.5,"unit":"%","why":"12 / 15 = 0.8."},
+{"type":"num","q":"A system returns 50 chunks in total over many questions, and 10 of them are useful. What is the precision in %?","answer":20,"tol":0.5,"unit":"%","why":"10 / 50 = 0.2."},
+{"type":"mc","q":"Chunks are one single sentence each, and answers keep missing context. What is the likely issue?","options":["Chunks too small","Chunks too big","k is zero","The font"],"answer":0,"why":"Tiny chunks cut the meaning. Try bigger chunks with overlap."},
+{"type":"recall","q":"Why test the search step separately from the final answer?","model":"If the right chunk is not found, the model cannot answer well, and fixing the prompt will not help. Testing search alone shows where the real problem is."},
+{"type":"mc","q":"The test question has no answer in the documents. Which result is correct?","options":["A confident guess","A clear \"I could not find this in the documents\"","The closest unrelated text","An empty reply"],"answer":1,"why":"Saying it does not know is the safe, testable behaviour."},
+{"type":"mc","q":"Part 8 review: what is the best way to improve a prompt?","options":["Change many things and hope","Run the test set, read failures, change one thing, rerun","Make it longer","Use capital letters"],"answer":1,"why":"A loop with measurement shows what works.","review":"Part 8"}
+]}

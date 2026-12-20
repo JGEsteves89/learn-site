@@ -1,0 +1,18 @@
+{"slides":[
+{"t":"text","title":"Hook: the same text, a different price","bullets":["AI services charge by the **token**, not by the word.","The same message can cost more in one language than in another.","To plan cost and size, you need to know what a token is."]},
+{"t":"key","term":"Token","def":"A small piece of text the model reads: a whole short word, part of a long word, or a mark.","note":"In English, 1 token is about 4 letters, or about 3/4 of a word. This is a rough rule."},
+{"t":"example","title":"Estimate tokens","problem":"An English email has 600 words. About how many tokens?","steps":["1 word is about 4/3 tokens (3 words = 4 tokens).","600 × 4 / 3 = 800."],"answer":"About 800 tokens. It is only an estimate. Use the provider's counter for the real number."},
+{"t":"key","term":"Context window","def":"The most text (in tokens) the model can look at in one go: your instructions, the chat so far, any documents, and its own answer.","note":"If the text is too long, the start is cut or the call fails."},
+{"t":"flow","title":"What fills the context window","items":["Your instructions (system prompt)","Documents and chat history","Your new question","The model's answer (also counts)"],"caption":"All four share the same space. A long document leaves less room for the answer."},
+{"t":"think","q":"A model has a 8,000-token window. Your instructions use 500, the document 7,000. How long can the answer be?","a":"8,000 − 500 − 7,000 = 500 tokens, and your question also needs room. So only a short answer fits."},
+{"t":"text","title":"Common mistakes","bullets":["Wrong: \"a bigger window means it uses all of it well.\" Models can miss facts buried in the middle of very long text.","Wrong: \"the model remembers old chats.\" It only sees what you send each time.","Test with long inputs, not only short ones."]}
+],
+"summary":["A token is a piece of text. About 4 letters in English.","Price and limits are counted in tokens.","The context window is the total room for input and output together.","Long inputs can hide facts from the model. Test with long inputs.","The model does not remember by itself. You send the history every time."],
+"test":[
+{"type":"num","q":"An English text has 300 words. Using 3 words = 4 tokens, how many tokens is it about?","answer":400,"tol":10,"unit":"tokens","why":"300 × 4 / 3 = 400."},
+{"type":"mc","q":"What counts inside the context window?","options":["Only the user's question","Only the model's answer","Instructions, history, documents, question and the answer","Only documents"],"answer":2,"why":"Everything shares the same space, including the answer the model writes."},
+{"type":"num","q":"Window is 10,000 tokens. Instructions use 1,000 and a document uses 8,000. How many tokens are left for question and answer together?","answer":1000,"tol":0,"unit":"tokens","why":"10,000 − 1,000 − 8,000 = 1,000."},
+{"type":"mc","q":"A chatbot \"forgets\" what the user said 20 messages ago. What is the most likely cause?","options":["The model is broken","The old messages were not sent again, or were cut to fit the window","The user typed too fast","Tokens expired"],"answer":1,"why":"The model has no memory of its own. The app must send the history, and may have to cut it."},
+{"type":"recall","q":"Explain \"context window\" to a colleague in your own words.","model":"The maximum amount of text (in tokens) the model can read in one call, covering instructions, history, documents, the question and its own answer."},
+{"type":"tf","q":"A model with a very large window always finds every fact in a very long document.","answer":false,"why":"Large windows help, but facts in the middle can be missed. You must test it."}
+]}

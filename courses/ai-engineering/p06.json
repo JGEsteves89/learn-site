@@ -1,0 +1,18 @@
+{"slides":[
+{"t":"text","title":"Hook: too many answers to read by hand","bullets":["You have 500 test answers. Reading all takes days.","Idea: ask a strong model to grade them.","It works well, if you know where it fails."]},
+{"t":"key","term":"AI as a judge","def":"Using one model to score another model's answer, by a clear list of criteria that you write.","note":"Studies show strong judges often agree with people about as much as people agree with each other (Zheng et al. 2023)."},
+{"t":"flow","title":"A good judge prompt","items":["Give the task and the answer","Give 3 to 5 clear criteria with a scale (for example 1 to 5)","Give a short example of each score","Ask for a short reason, then the score"],"caption":"Vague words like \"good\" give vague scores."},
+{"t":"text","title":"Known weak spots of a judge","bullets":["**Likes long answers** even if they say little.","**Likes its own style** (its own model family).","**Position:** in A-versus-B tests it may prefer the first one."],"note":"Fix: swap the order and run both, shorten, and use another judge model."},
+{"t":"example","title":"Check the judge against people","problem":"You and the judge both score 20 answers as pass or fail. You agree on 17. How good is the judge?","steps":["Agreement = 17 / 20.","17 / 20 = 0.85 = 85%."],"answer":"85% agreement. If your own repeat score agrees about that well with yourself, the judge is useful. If it is 60%, fix the judge prompt."},
+{"t":"think","q":"Why must a person still read some answers, even with a judge?","a":"The judge has its own mistakes and bias. A sample read by a person (especially failures and borderline cases) shows if the judge can be trusted, and finds new problems."},
+{"t":"text","title":"Simple routine","bullets":["Judge scores all answers.","A person reads about 20, spread across scores.","Compare. Fix the judge prompt. Repeat."]}
+],
+"summary":["A model can grade other answers if you give clear criteria.","Judges have bias: long answers, own style, first position.","Always measure the judge against your own marks (agreement %).","People still review a sample, especially failures."],
+"test":[
+{"type":"num","q":"You and the judge agree on 18 of 24 answers. What is the agreement in %?","answer":75,"tol":0.5,"unit":"%","why":"18 / 24 = 0.75."},
+{"type":"mc","q":"In an A-versus-B comparison, the judge picks A 80% of the time, even when you swap the order. What is the best explanation to check first?","options":["A is always better","The judge may prefer the first position","The test is too short","Tokens ran out"],"answer":1,"why":"If swapping the order changes the winner, position bias is likely. Run both orders."},
+{"type":"recall","q":"Name two weak spots of an AI judge and one fix.","model":"For example: it prefers long answers and its own style. Fix: use clear criteria, test the judge against human marks, use another judge model, or swap the order."},
+{"type":"mc","q":"Which judge instruction is best?","options":["Say if the answer is good","Score 1 to 5 for: correct facts, uses Portugal Portuguese, short; explain first","Make it better","Be strict"],"answer":1,"why":"Clear criteria with a scale make scores steadier. \"Good\" or \"strict\" can mean anything."},
+{"type":"tf","q":"With a good judge model you no longer need people to read any answers.","answer":false,"why":"A person must check a sample to see if the judge is right."},
+{"type":"mc","q":"Part 4 review: what is a good way to test if a model works for Portugal users?","options":["Trust the English score","Run real Portuguese tasks and count failure types","Ask the model if it speaks Portuguese","Count its tokens"],"answer":1,"why":"Only your own tasks show real quality for your users.","review":"Part 4"}
+]}

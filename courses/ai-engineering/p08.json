@@ -1,0 +1,18 @@
+{"slides":[
+{"t":"text","title":"Hook: the same model, two prompts, two results","bullets":["A small change in the instructions can change the score by a lot.","Prompt writing is the cheapest way to improve an AI feature.","And with a test set, you can prove which prompt is better."]},
+{"t":"key","term":"Prompt","def":"The text you send the model: instructions, data and examples. The **system prompt** holds the standing rules; the **user prompt** holds the request.","note":"Think of it as a very clear work order for a new colleague."},
+{"t":"text","title":"What makes a good prompt","bullets":["**Role and goal:** who it is and what for.","**Context:** what it needs to know.","**Rules:** length, tone, language (\"Portuguese of Portugal\"), what to do if unsure.","**Format:** for example, JSON with fixed fields."]},
+{"t":"key","term":"Few-shot examples","def":"Two or three examples of input and the exact output you want, put inside the prompt, so the model copies the pattern.","note":"Zero-shot = no examples."},
+{"t":"flow","title":"A prompt improvement loop","items":["Run the test set with prompt A","Read the failures","Change one thing in the prompt","Run again and compare the scores"],"caption":"Change one thing at a time. Keep every version."},
+{"t":"example","title":"Compare two prompts","problem":"Prompt A passes 32 of 50 tests. Prompt B passes 41 of 50. Which is better, and by how much?","steps":["A: 32/50 = 64%.","B: 41/50 = 82%.","Gain: 82 − 64 = 18 points."],"answer":"B, by 18 percentage points. With 50 tests, small gaps (1 or 2 points) can be luck."},
+{"t":"think","q":"The model keeps answering in Brazilian Portuguese. What do you add to the prompt?","a":"A clear rule (\"Write in Portuguese of Portugal, use words like autocarro, telemóvel\") and one or two examples. Then rerun the test set."}
+],
+"summary":["A prompt has role, context, rules and format.","Few-shot examples show the exact pattern you want.","Improve prompts in a loop: run, read failures, change one thing, rerun.","Use the test set to compare prompts. Small gaps may be luck.","Tell the model what to do when it is unsure."],
+"test":[
+{"type":"num","q":"Prompt A passes 18 of 25 tests. What is the pass rate in %?","answer":72,"tol":0.5,"unit":"%","why":"18 / 25 = 0.72."},
+{"type":"mc","q":"You change the role, the format and the examples together, and the score rises. What is the weakness?","options":["No weakness","You do not know which change helped","Scores can never rise","The prompt is too short"],"answer":1,"why":"Change one thing at a time to learn what works."},
+{"type":"recall","q":"What is a few-shot example, and why use it?","model":"A short input and the exact output you want, placed in the prompt. The model copies the pattern, so the format and style become steadier."},
+{"type":"mc","q":"Which instruction best fixes invented facts in a helper that answers from a letter?","options":["Be accurate","Use only the letter. If the answer is not in it, say \"Não está na carta.\"","Think harder","Answer fast"],"answer":1,"why":"A concrete rule with a fixed fallback answer is testable. \"Be accurate\" is not."},
+{"type":"tf","q":"Two prompts that differ by 1 point on 50 tests prove one is better.","answer":false,"why":"With a small test set a 1-point gap can be random. Rerun or add more tests."},
+{"type":"mc","q":"Part 6 review: what should you measure about an AI judge?","options":["Its colour","How often it agrees with your own marks","How many tokens it has","Nothing"],"answer":1,"why":"Agreement with human marks tells you if you can trust its scores.","review":"Part 6"}
+]}

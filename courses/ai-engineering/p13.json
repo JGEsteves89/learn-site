@@ -1,0 +1,18 @@
+{"slides":[
+{"t":"text","title":"Hook: \"Let's train our own model!\"","bullets":["Many teams say this too early.","Training more costs money, data and time.","Often a better prompt or RAG solves the problem for much less."]},
+{"t":"key","term":"Fine-tuning","def":"Training a ready-made model a bit more on your own examples, so it changes how it behaves: style, format or a narrow skill.","note":"A common cheap method is **LoRA** (Hu et al. 2021): train only a small add-on, not the whole model."},
+{"t":"flow","title":"Try in this order","items":["1. Better prompt and examples","2. Add RAG if it lacks knowledge","3. Fine-tune if it lacks a **behaviour** or style, or you need a smaller, cheaper model"],"caption":"Each step costs more than the one before. Stop when your test set says it is good enough."},
+{"t":"text","title":"What each one fixes","bullets":["**Missing facts** (your documents, new news) → RAG.","**Wrong format or tone, every time** → prompt first, then fine-tune.","**Too slow or costly** → a smaller model, fine-tuned for the task."]},
+{"t":"example","title":"A data check","problem":"You want to fine-tune. You have 300 examples. 60 of them have wrong answers inside. How good is your data?","steps":["Wrong = 60 / 300 = 20%.","The model will learn those mistakes."],"answer":"20% wrong is too much. Clean the data first. Quality of examples matters more than the number."},
+{"t":"think","q":"After fine-tuning, the model gets better on your tasks but worse on others. Is that a bug?","a":"It can happen: it forgets some general skill. So test both your own tasks and a few general ones, before and after."},
+{"t":"text","title":"Rules for fine-tuning","bullets":["Keep a test set **separate** from the training examples.","Compare with the best prompt version, not with a weak one.","Plan to redo it when the base model changes."]}
+],
+"summary":["Fine-tuning trains a model more on your examples to change behaviour or style.","Order: prompt, then RAG, then fine-tune.","RAG is for missing knowledge. Fine-tuning is for behaviour, style or a cheaper model.","Clean data matters more than lots of data.","Keep test data apart and compare with your best prompt."],
+"test":[
+{"type":"mc","q":"The model does not know your company's new price list. What is the best first fix?","options":["Fine-tune on the list","RAG over the price list","Higher temperature","A bigger window only"],"answer":1,"why":"This is missing knowledge that changes. RAG is cheaper and easy to update."},
+{"type":"mc","q":"The model knows the facts but never keeps your strict JSON format, even with a good prompt. What next?","options":["Fine-tune with examples of the right format","Ignore it","Use RAG","Lower the price"],"answer":0,"why":"This is a behaviour problem. Examples in training can fix it, after prompt attempts fail."},
+{"type":"num","q":"You have 400 training examples. 20 are wrong. What % is wrong?","answer":5,"tol":0.1,"unit":"%","why":"20 / 400 = 0.05."},
+{"type":"recall","q":"Why try prompting and RAG before fine-tuning?","model":"They are cheaper, faster and easy to change. Fine-tuning costs data, money and time, and must be repeated when the base model changes."},
+{"type":"tf","q":"After fine-tuning you only need to test the new task.","answer":false,"why":"The model may get worse on other skills. Test those too."},
+{"type":"mc","q":"Part 10 review: what is RAG in one line?","options":["Searching your documents and giving the best pieces to the model","Making the model smaller","A type of attack","A price plan"],"answer":0,"why":"Retrieve first, then generate.","review":"Part 10"}
+]}

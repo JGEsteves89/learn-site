@@ -1,0 +1,37 @@
+{
+ "id": "ai-engineering",
+ "title": "AI Engineering",
+ "description": "How AI apps are built and tested, in 16 short parts: how models work, how to evaluate them, prompts, search with AI (RAG), agents, fine-tuning, cost and speed, and how to build a real product. With a tester's point of view.",
+ "note": "Based on the topics of the book \"AI Engineering\" by Chip Huyen (O'Reilly, 2025), written in my own words. This is a learning course, not the book. Tools and prices change fast: check the current docs before you build.",
+ "parts": [
+  {"id":"p01","title":"What AI engineering is","goal":"Why building with ready-made models is a new job"},
+  {"id":"p02","title":"Tokens and the context window","goal":"What a model reads, and how much it can hold"},
+  {"id":"p03","title":"How a model picks its words","goal":"Temperature, randomness and made-up facts"},
+  {"id":"p04","title":"Languages, bias and Portuguese","goal":"Why the same text costs and works differently by language"},
+  {"id":"p05","title":"Why testing AI is hard","goal":"Open answers, and the first kinds of checks"},
+  {"id":"p06","title":"AI as a judge, and human checks","goal":"Use a model to grade a model, and know its limits"},
+  {"id":"p07","title":"Build your own test set","goal":"Real tasks, clear rules, a score you can trust"},
+  {"id":"p08","title":"Prompt engineering","goal":"Write instructions that give steady results"},
+  {"id":"p09","title":"Attacks and safety","goal":"Prompt injection and how to defend"},
+  {"id":"p10","title":"Embeddings and RAG","goal":"Let the AI search your documents before it answers"},
+  {"id":"p11","title":"RAG in practice","goal":"Chunks, retrieval quality and how to test it"},
+  {"id":"p12","title":"Agents and tools","goal":"AI that takes steps and uses tools, and what can go wrong"},
+  {"id":"p13","title":"Fine-tuning and its choices","goal":"When to train a model more, and when not to"},
+  {"id":"p14","title":"Cost and speed","goal":"What an answer costs and how long it takes"},
+  {"id":"p15","title":"Building the product","goal":"Layers, guardrails, monitoring and user feedback"},
+  {"id":"p16","title":"Your own AI tool: plan and test","goal":"Put it all together for a Portuguese tool"}
+ ],
+ "sources": [
+  {"title":"Chip Huyen: Books page (AI Engineering, O'Reilly 2025)","url":"https://huyenchip.com/books/"},
+  {"title":"Vaswani et al. (2017), Attention Is All You Need","url":"https://arxiv.org/abs/1706.03762"},
+  {"title":"Holtzman et al. (2019), The Curious Case of Neural Text Degeneration (sampling)","url":"https://arxiv.org/abs/1904.09751"},
+  {"title":"Petrov et al. (2023), Language Model Tokenizers Introduce Unfairness Between Languages","url":"https://arxiv.org/abs/2305.15425"},
+  {"title":"Zheng et al. (2023), Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena","url":"https://arxiv.org/abs/2306.05685"},
+  {"title":"Anthropic: Prompt engineering overview","url":"https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"},
+  {"title":"OWASP Top 10 for Large Language Model Applications","url":"https://owasp.org/www-project-top-10-for-large-language-model-applications/"},
+  {"title":"Lewis et al. (2020), Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks","url":"https://arxiv.org/abs/2005.11401"},
+  {"title":"Yao et al. (2022), ReAct: Synergizing Reasoning and Acting in Language Models","url":"https://arxiv.org/abs/2210.03629"},
+  {"title":"Anthropic: Building effective agents","url":"https://www.anthropic.com/engineering/building-effective-agents"},
+  {"title":"Hu et al. (2021), LoRA: Low-Rank Adaptation of Large Language Models","url":"https://arxiv.org/abs/2106.09685"}
+ ]
+}
