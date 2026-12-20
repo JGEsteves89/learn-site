@@ -1,0 +1,32 @@
+{
+ "title": "Perguntas",
+ "intro": "Perguntas reais, respondidas com os métodos do livro \"Don't Shoot the Dog\", de Karen Pryor. Resumo nas minhas palavras. Não substitui um profissional.",
+ "entries": [
+  {
+   "date": "2026-12-20",
+   "q": "Uma criança pequena puxa a toalha da mesa. \"Reforçar o oposto\" é reforçar tudo menos puxar. Como se faz?",
+   "methods": ["Comportamento incompatível", "Moldar a ausência", "Mudar a motivação"],
+   "a": [
+    "Pryor tem oito métodos para acabar com um comportamento. Aqui servem três, em conjunto.",
+    "**1. Comportamento incompatível (método 5).** Escolha **uma coisa concreta** que não se pode fazer ao mesmo tempo que puxar a toalha: mãos no prato, segurar a própria colher ou um brinquedo. Reforce logo, e muitas vezes no início (elogio, atenção, sorriso).",
+    "**2. Moldar a ausência (método 7).** Reforce períodos curtos **sem puxar**. Depois aumente o tempo, pouco a pouco: 10 segundos, 30, a refeição toda.",
+    "**3. Mudar a motivação (método 8).** Tire a toalha durante algumas semanas. Dê à criança algo que ela **pode** puxar (um pano, uma caixa de lenços).",
+    "Quando ela puxar, reaja o mínimo (extinção): sem drama, sem grande atenção. Atenção é um reforço forte, por isso um grande susto pode ensinar a puxar mais."
+   ],
+   "example": "À refeição, a criança pega na sua colher e a mão fica no prato. Você diz \"muito bem, estás a comer sozinha!\" logo a seguir. Na semana seguinte, elogia também quando passa um bom bocado sem tocar na toalha. A toalha volta à mesa só quando isto já é fácil."
+  },
+  {
+   "date": "2026-12-20",
+   "q": "A filha mais velha conta coisas que não aconteceram. O que fazer?",
+   "methods": ["Não punir a verdade", "Atenção como reforço", "Pôr o comportamento sob estímulo (cue)", "Reforçar o comportamento melhor"],
+   "a": [
+    "**Nunca puna a verdade.** Se ela admite algo e leva castigo, aprende a esconder. Agradeça: \"Obrigado por me contares a verdade.\"",
+    "**Sem perguntas-armadilha.** Se já sabe a resposta, não pergunte \"Foste tu?\". Diga o que vê: \"Vejo que o copo partiu. Vamos limpar.\" Assim não há mentira para reforçar.",
+    "**Histórias inventadas para ganhar atenção** recebem pouca atenção (extinção). Pryor avisa: a atenção que damos sem pensar também é um reforço.",
+    "**Ou ponha as histórias sob estímulo (método 6):** faça um jogo \"inventado ou verdade?\". Elogie quando ela diz qual é qual. Assim a fantasia tem o seu lugar, e a verdade é recompensada.",
+    "Nesta idade, misturar fantasia e realidade é normal."
+   ],
+   "example": "Ela diz: \"Hoje um cão falou comigo na escola!\" Você sorri e pergunta: \"Inventado ou verdade?\" Ela responde: \"Inventado!\" Você diz: \"Boa! Gosto de histórias inventadas. E gosto ainda mais que saibas dizer qual é qual.\""
+  }
+ ]
+}

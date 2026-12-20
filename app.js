@@ -18,6 +18,7 @@ async function route() {
     if (!cid) return home();
     const course = await get(`courses/${cid}/course.json`);
     if (!pid) return coursePage(course);
+    if (pid === 'perguntas') return perguntas(course, await get(`courses/${cid}/perguntas.json`));
     if (pid === 'review') return runTest(course, null, await reviewQuestions(course), 'Quick review');
     const part = course.parts.find(p => p.id === pid);
     const data = await get(`courses/${cid}/${pid}.json`);
@@ -43,6 +44,7 @@ function coursePage(c) {
   <div class="bar"><i style="width:${done / c.parts.length * 100}%"></i></div><p class="mute">${done} of ${c.parts.length} parts done</p>
   ${next ? `<a class="btn" href="#/${c.id}/${next.id}">${done ? 'Continue: ' : 'Start: '}${esc(next.title)}</a>` : '<p><b>All parts done. Well done!</b></p>'}
   ${done ? `<a class="btn alt" href="#/${c.id}/review">Quick review (5 questions from parts you did)</a>` : ''}
+  ${c.questions ? `<a class="btn alt" href="#/${c.id}/perguntas">Perguntas e respostas</a>` : ''}
   <div class="list">${c.parts.map((p, i) => { const r = st[p.id];
     return `<a class="row ${r ? 'done' : ''}" href="#/${c.id}/${p.id}"><span class="n">${r ? '✓' : i + 1}</span><div class="t"><b>${esc(p.title)}</b><span class="s">${r ? 'Best score ' + r.score + '/' + r.total : esc(p.goal)}</span></div></a>`; }).join('')}</div>
   <h2 style="margin-top:28px">Sources</h2><div class="src">${c.sources.map(s => `<p><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></p>`).join('')}</div>
@@ -134,4 +136,16 @@ function runTest(c, part, qs, title) {
   }
   if (!qs.length) { $app.innerHTML = '<p>No questions yet.</p>'; return; }
   draw();
+}
+
+// Perguntas page: Q&A saved for a course (see QUESTIONS-GUIDE.md). Newest first.
+function perguntas(c, d) {
+  $crumb.textContent = d.title;
+  $app.innerHTML = `<h1>${esc(d.title)}</h1><p class="mute">${esc(d.intro || '')}</p>` +
+    d.entries.slice().reverse().map(e => `<div class="card qa" style="min-height:0;margin:14px 0">
+      <div class="tag">Pergunta</div><h2>${esc(e.q)}</h2>
+      <p>${(e.methods || []).map(m => `<span class="chip">${esc(m)}</span>`).join(' ')}</p>
+      ${e.a.map(x => `<p>${md(x)}</p>`).join('')}
+      <div class="box"><b>Exemplo:</b> ${md(e.example)}</div></div>`).join('') +
+    `<a class="btn alt" href="#/${c.id}">Voltar ao curso</a>`;
 }
