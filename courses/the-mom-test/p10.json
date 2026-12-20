@@ -1,0 +1,130 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A hook",
+   "bullets": [
+    "You have no customers and no network. How do you get 10 talks this month?"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Warm path",
+   "def": "Reach people through someone you already know.",
+   "note": "Friends, parents at school, old colleagues."
+  },
+  {
+   "t": "key",
+   "term": "Cold path",
+   "def": "Reach strangers with a short, honest message.",
+   "note": "Email, LinkedIn, a visit to a shop."
+  },
+  {
+   "t": "text",
+   "title": "Make it easy to say yes",
+   "bullets": [
+    "Say who you are and what you are learning.",
+    "Ask for 15 minutes of advice.",
+    "Do not sell. Say it is not a sales call."
+   ]
+  },
+  {
+   "t": "example",
+   "title": "A short message",
+   "problem": "Writing to a small shop owner in Portugal.",
+   "steps": [
+    "Say who you are in one line.",
+    "Say the problem you are studying.",
+    "Ask for 15 minutes."
+   ],
+   "answer": "'Hi, I study how small shops handle customer messages. Could I ask you 3 questions for 15 minutes? It is not a sales call.'"
+  },
+  {
+   "t": "flow",
+   "title": "Ways to meet people",
+   "items": [
+    "Friends of friends",
+    "Places where they gather",
+    "Events and groups",
+    "Offer help first"
+   ],
+   "caption": "Be where your customers already are."
+  },
+  {
+   "t": "think",
+   "q": "Why does 'I need advice' work better than 'I have a product'?",
+   "a": "People like to help with advice. A product asks them to buy."
+  },
+  {
+   "t": "text",
+   "title": "Common mistake",
+   "bullets": [
+    "'I need an expert introduction first.'",
+    "Start with anyone close. Ask for one more intro at the end."
+   ]
+  }
+ ],
+ "summary": [
+  "Use warm paths first.",
+  "Cold messages: short, honest and not a sales call.",
+  "Ask for 15 minutes of advice.",
+  "Ask each person for one more intro."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Which message is best?",
+   "options": [
+    "Buy my AI tool",
+    "Can I ask 3 questions for 15 minutes? It is not a sales call.",
+    "Please share my idea",
+    "I will call you tomorrow"
+   ],
+   "answer": 1,
+   "why": "Clear, small and honest."
+  },
+  {
+   "type": "tf",
+   "q": "You need famous contacts before you start.",
+   "answer": false,
+   "why": "Start with people close to you and ask for intros."
+  },
+  {
+   "type": "recall",
+   "q": "Name two ways to find people to talk to.",
+   "model": "Ask friends and old colleagues for intros. Go to places or groups where customers are.",
+   "why": "Ask friends and old colleagues for intros. Go to places or groups where customers are."
+  },
+  {
+   "type": "mc",
+   "q": "What is a warm path?",
+   "options": [
+    "Through someone you know",
+    "Through a paid ad",
+    "By a cold email",
+    "By a survey"
+   ],
+   "answer": 0,
+   "why": "A mutual friend gives you trust."
+  },
+  {
+   "type": "mc",
+   "q": "At the end of a talk, what is a good next ask?",
+   "options": [
+    "Praise me",
+    "Who else should I talk to?",
+    "Sign here",
+    "Wait"
+   ],
+   "answer": 1,
+   "why": "It leads to new talks.",
+   "review": "Part 9"
+  },
+  {
+   "type": "recall",
+   "q": "Why say 'this is not a sales call'?",
+   "model": "It lowers the fear that you will sell, so the person relaxes and agrees to talk.",
+   "why": "It lowers the fear that you will sell, so the person relaxes and agrees to talk."
+  }
+ ]
+}

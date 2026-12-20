@@ -1,0 +1,87 @@
+{
+ "id": "the-mom-test",
+ "title": "The Mom Test",
+ "description": "A course based on the book by Rob Fitzpatrick, in 13 short parts: how to talk to customers, avoid polite lies, ask good questions, and find out if a business idea is worth building.",
+ "note": "This is a summary in my own words, made for learning. Read the book for the full story. It is not business or legal advice.",
+ "parts": [
+  {
+   "id": "p01",
+   "title": "Why your mom lies to you",
+   "goal": "Why people say nice things that hurt your business"
+  },
+  {
+   "id": "p02",
+   "title": "The three rules",
+   "goal": "Three simple rules for every customer talk"
+  },
+  {
+   "id": "p03",
+   "title": "Bad data 1: compliments",
+   "goal": "Do not take praise as a result"
+  },
+  {
+   "id": "p04",
+   "title": "Bad data 2: fluff",
+   "goal": "Spot guesses and promises that mean nothing"
+  },
+  {
+   "id": "p05",
+   "title": "Bad data 3: ideas and feature requests",
+   "goal": "Dig under what people ask for"
+  },
+  {
+   "id": "p06",
+   "title": "Good questions",
+   "goal": "Questions that reveal real life"
+  },
+  {
+   "id": "p07",
+   "title": "Ask the important questions",
+   "goal": "Prepare what you must learn"
+  },
+  {
+   "id": "p08",
+   "title": "Keep it casual",
+   "goal": "Do not pitch and do not interrogate"
+  },
+  {
+   "id": "p09",
+   "title": "Commitment and advancement",
+   "goal": "Real signals: time, reputation, money"
+  },
+  {
+   "id": "p10",
+   "title": "Find people to talk to",
+   "goal": "How to get your first conversations"
+  },
+  {
+   "id": "p11",
+   "title": "Choose who to talk to",
+   "goal": "Find a narrow group with a real problem"
+  },
+  {
+   "id": "p12",
+   "title": "Take notes and learn as a team",
+   "goal": "Turn talks into a clear next step"
+  },
+  {
+   "id": "p13",
+   "title": "Put it all together",
+   "goal": "A plan to talk to 10 small business owners in Portugal"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Rob Fitzpatrick: The Mom Test (book, 2013), official site",
+   "url": "https://www.momtestbook.com/"
+  },
+  {
+   "title": "Wikipedia: Customer development",
+   "url": "https://en.wikipedia.org/wiki/Customer_development"
+  },
+  {
+   "title": "Wikipedia: Lean startup",
+   "url": "https://en.wikipedia.org/wiki/Lean_startup"
+  }
+ ]
+}

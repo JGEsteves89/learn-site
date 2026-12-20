@@ -1,0 +1,139 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A hook",
+   "bullets": [
+    "Your goal: find one AI tool for Portuguese people that people will pay for.",
+    "You have no product. You have talks."
+   ]
+  },
+  {
+   "t": "text",
+   "title": "Step 1: the big question",
+   "bullets": [
+    "Pick the biggest risk: do small businesses have a painful problem with Portuguese text?",
+    "Write your top 3 questions."
+   ]
+  },
+  {
+   "t": "text",
+   "title": "Step 2: choose the slice",
+   "bullets": [
+    "Pick one narrow group you can reach: shops, clinics or a school group.",
+    "Make a list of 10 people."
+   ]
+  },
+  {
+   "t": "example",
+   "title": "Your question list",
+   "problem": "Group: small clinics.",
+   "steps": [
+    "Talk me through the last time a patient missed an appointment.",
+    "What did you do and what did it cost?",
+    "What have you tried so far?"
+   ],
+   "answer": "Three questions, all past, specific and about their life."
+  },
+  {
+   "t": "flow",
+   "title": "The loop",
+   "items": [
+    "Message 10 people",
+    "Talk 15 minutes each",
+    "Write notes at once",
+    "Ask for a next step"
+   ],
+   "caption": "After 10 talks, decide: stop, change group, or build a small test."
+  },
+  {
+   "t": "text",
+   "title": "Do not forget",
+   "bullets": [
+    "Keep it casual and do not pitch.",
+    "Deflect praise.",
+    "Look for time, intro or money, not kind words."
+   ]
+  },
+  {
+   "t": "think",
+   "q": "After ten talks, 8 said 'nice idea' and 1 offered to pay for a trial. What do you do?",
+   "a": "Follow the one who gave a real step. Learn from them. The 8 polite answers are not proof."
+  },
+  {
+   "t": "text",
+   "title": "Common mistake",
+   "bullets": [
+    "Starting to build before talking to ten people.",
+    "Talk first. Build the smallest thing the facts support."
+   ]
+  }
+ ],
+ "summary": [
+  "Pick the biggest risk and your top 3 questions.",
+  "Choose a narrow group you can reach.",
+  "Talk casually about their past; do not pitch.",
+  "Look for steps that cost them; decide after ten talks."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Which is the best first step?",
+   "options": [
+    "Build the app",
+    "List 10 people in one narrow group",
+    "Do a survey",
+    "Make a logo"
+   ],
+   "answer": 1,
+   "why": "Talk first to the right group."
+  },
+  {
+   "type": "mc",
+   "q": "Eight say 'love it'; one books a trial. Who counts?",
+   "options": [
+    "The eight",
+    "The one who took the step",
+    "None",
+    "All equal"
+   ],
+   "answer": 1,
+   "why": "A step is proof; praise is not.",
+   "review": "Part 9"
+  },
+  {
+   "type": "recall",
+   "q": "Write one good question for a shop owner about customer messages.",
+   "model": "Talk me through the last time you missed a customer message. What happened and what did it cost?",
+   "why": "Talk me through the last time you missed a customer message. What happened and what did it cost?",
+   "review": "Part 6"
+  },
+  {
+   "type": "tf",
+   "q": "You should pitch your tool at the start so they understand.",
+   "answer": false,
+   "why": "Pitching starts compliments. Keep it casual.",
+   "review": "Part 8"
+  },
+  {
+   "type": "mc",
+   "q": "After 10 talks, nobody has a painful problem. What do you do?",
+   "options": [
+    "Build anyway",
+    "Change the slice or the problem",
+    "Ask more friends",
+    "Stop forever"
+   ],
+   "answer": 1,
+   "why": "That is useful data. Change the group or idea.",
+   "review": "Part 11"
+  },
+  {
+   "type": "recall",
+   "q": "Summarise the three rules of the Mom Test.",
+   "model": "Talk about their life, not your idea. Ask about specific past events, not opinions about the future. Talk less and listen more.",
+   "why": "Talk about their life, not your idea. Ask about specific past events, not opinions about the future. Talk less and listen more.",
+   "review": "Part 2"
+  }
+ ]
+}

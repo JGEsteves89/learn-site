@@ -1,0 +1,134 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A hook",
+   "bullets": [
+    "After ten talks, you remember three. Which ones? The pleasant ones."
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Learning cycle",
+   "def": "Plan, talk, write notes, review, decide.",
+   "note": "Each cycle makes the next one sharper."
+  },
+  {
+   "t": "text",
+   "title": "Write it down",
+   "bullets": [
+    "Write facts, quotes and numbers.",
+    "Mark strong feelings.",
+    "Note the commitments or steps.",
+    "Do it right after, while it is fresh."
+   ]
+  },
+  {
+   "t": "text",
+   "title": "Review after each talk",
+   "bullets": [
+    "What did we learn?",
+    "What surprised us?",
+    "What should we change in the next talk?"
+   ]
+  },
+  {
+   "t": "example",
+   "title": "Quick notes",
+   "problem": "After a clinic talk.",
+   "steps": [
+    "Fact: 3 hours lost on reminders last month.",
+    "Quote: 'The English tool was useless.'",
+    "Step: she agreed to see a draft Tuesday."
+   ],
+   "answer": "Three lines show the problem, the cost and a real next step."
+  },
+  {
+   "t": "flow",
+   "title": "The learning cycle",
+   "items": [
+    "Pick the big question",
+    "Talk with a few people",
+    "Write and review",
+    "Decide the next step"
+   ],
+   "caption": "Repeat until the answer is clear."
+  },
+  {
+   "t": "think",
+   "q": "Why review with another person?",
+   "a": "Others notice what you missed and stop you from hearing only what you hoped for."
+  },
+  {
+   "t": "text",
+   "title": "Common mistake",
+   "bullets": [
+    "'I will remember it.'",
+    "You will forget the facts and keep the feelings."
+   ]
+  }
+ ],
+ "summary": [
+  "Write notes right after each talk.",
+  "Separate facts, quotes and next steps.",
+  "Review what you learned and decide.",
+  "Use a learning cycle."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "When should you write notes?",
+   "options": [
+    "Next month",
+    "Right after the talk",
+    "Never",
+    "Only at the end of the project"
+   ],
+   "answer": 1,
+   "why": "Memory fades fast."
+  },
+  {
+   "type": "tf",
+   "q": "You can trust your memory after ten talks.",
+   "answer": false,
+   "why": "You keep the pleasant ones. Write them down."
+  },
+  {
+   "type": "recall",
+   "q": "What do you note after a talk?",
+   "model": "Facts and numbers, strong quotes, and the next steps or commitments.",
+   "why": "Facts and numbers, strong quotes, and the next steps or commitments."
+  },
+  {
+   "type": "mc",
+   "q": "Which note is most useful?",
+   "options": [
+    "He liked it",
+    "He lost 3 hours last month and tried two tools",
+    "She was nice",
+    "Good meeting"
+   ],
+   "answer": 1,
+   "why": "Specific, past and costly."
+  },
+  {
+   "type": "mc",
+   "q": "A person says 'keep me posted'. How should you note it?",
+   "options": [
+    "Strong lead",
+    "Zombie lead with no step",
+    "Sale",
+    "Good feedback"
+   ],
+   "answer": 1,
+   "why": "No step means no commitment.",
+   "review": "Part 9"
+  },
+  {
+   "type": "recall",
+   "q": "Why repeat the cycle?",
+   "model": "Each round teaches you which question to ask next and reduces the risk before you build.",
+   "why": "Each round teaches you which question to ask next and reduces the risk before you build."
+  }
+ ]
+}

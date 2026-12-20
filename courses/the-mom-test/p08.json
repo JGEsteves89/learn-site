@@ -1,0 +1,133 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A hook",
+   "bullets": [
+    "Which is easier to say yes to: 'Can I interview you for 1 hour?' or 'Can I ask your advice over a coffee?'"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Casual",
+   "def": "A normal chat, not a formal interview.",
+   "note": "People relax and tell the truth."
+  },
+  {
+   "t": "text",
+   "title": "Why not formal",
+   "bullets": [
+    "A fixed 'customer meeting' brings out polite answers.",
+    "Surveys and long forms hide the story.",
+    "A short chat can happen anywhere: a coffee, a break, a phone call."
+   ]
+  },
+  {
+   "t": "text",
+   "title": "Do not pitch",
+   "bullets": [
+    "When you pitch, they judge your idea.",
+    "When you listen, they tell you about their life.",
+    "Pitch late, if at all."
+   ]
+  },
+  {
+   "t": "example",
+   "title": "Stop yourself from pitching",
+   "problem": "A shop owner asks: 'So what are you building?'",
+   "steps": [
+    "Give one short sentence.",
+    "Turn it back with a question.",
+    "Return to their life."
+   ],
+   "answer": "'A tool for shop messages. But first, how do you answer customers today?'"
+  },
+  {
+   "t": "flow",
+   "title": "A casual talk",
+   "items": [
+    "Short intro",
+    "Their last real event",
+    "Dig on pain",
+    "Thank and ask for the next step"
+   ],
+   "caption": "Keep it light. It is a chat, not a test."
+  },
+  {
+   "t": "think",
+   "q": "Why is a long list of questions a risk?",
+   "a": "It feels like an exam. The person gives short, safe answers. A chat gives stories."
+  },
+  {
+   "t": "text",
+   "title": "Common mistake",
+   "bullets": [
+    "'I will first explain my idea so they understand.'",
+    "Explaining first starts the compliments."
+   ]
+  }
+ ],
+ "summary": [
+  "Keep talks casual and short.",
+  "Do not pitch. Listen.",
+  "If asked, give one sentence, then ask a question.",
+  "Stories come from chats, not exams."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "A person asks what you are building. Best?",
+   "options": [
+    "Give a 5-minute pitch",
+    "One sentence, then a question about them",
+    "Say it is secret",
+    "Show a demo"
+   ],
+   "answer": 1,
+   "why": "Short answer, then back to their life."
+  },
+  {
+   "type": "tf",
+   "q": "A formal one-hour interview gets the most honest answers.",
+   "answer": false,
+   "why": "Formal makes people polite and careful. Casual brings out stories."
+  },
+  {
+   "type": "recall",
+   "q": "Why avoid pitching early?",
+   "model": "They start judging the idea and give compliments instead of facts about their life.",
+   "why": "They start judging the idea and give compliments instead of facts about their life."
+  },
+  {
+   "type": "mc",
+   "q": "Where can a good customer chat happen?",
+   "options": [
+    "Only in a meeting room",
+    "At a coffee or phone call",
+    "Only by survey",
+    "Only at launch"
+   ],
+   "answer": 1,
+   "why": "Easy settings give honest talk."
+  },
+  {
+   "type": "mc",
+   "q": "Which is NOT a bad-data type?",
+   "options": [
+    "Compliment",
+    "Fluff",
+    "A story about the last time they had the problem",
+    "Idea request"
+   ],
+   "answer": 2,
+   "why": "A real past story is good data.",
+   "review": "Part 5"
+  },
+  {
+   "type": "recall",
+   "q": "Give one way to answer 'What are you building?' without pitching.",
+   "model": "One short sentence and then a question: 'But first, how do you do this today?'",
+   "why": "One short sentence and then a question: 'But first, how do you do this today?'"
+  }
+ ]
+}

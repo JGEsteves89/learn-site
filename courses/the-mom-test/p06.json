@@ -1,0 +1,127 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A hook",
+   "bullets": [
+    "One good question can replace ten bad ones.",
+    "'Talk me through the last time that happened.'"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Past and specific",
+   "def": "A good question is about a real moment that already happened.",
+   "note": "Who, when, what they did, what happened next."
+  },
+  {
+   "t": "text",
+   "title": "Five good questions",
+   "bullets": [
+    "Talk me through the last time that happened.",
+    "What else have you tried?",
+    "Why was that hard?",
+    "What did you do about it?",
+    "How much did it cost you?"
+   ]
+  },
+  {
+   "t": "example",
+   "title": "A short talk",
+   "problem": "You ask a clinic owner about booking.",
+   "steps": [
+    "Ask: 'Talk me through the last time a patient missed an appointment.'",
+    "Ask: 'What did you do after?'",
+    "Ask: 'Have you tried anything to stop it?'"
+   ],
+   "answer": "She says: 'I called all of them by hand and lost 3 hours. I tried an SMS tool, but it was in English.' Real problem, real cost, real gap."
+  },
+  {
+   "t": "flow",
+   "title": "How a good talk goes",
+   "items": [
+    "Open question about the past",
+    "Listen",
+    "Dig on a detail",
+    "Ask what they tried"
+   ],
+   "caption": "Follow the energy: ask more when they show pain or emotion."
+  },
+  {
+   "t": "think",
+   "q": "What do you ask when someone says 'It is a nightmare'?",
+   "a": "'Why? What happened last time?' Strong words point to the real problem. Dig there."
+  },
+  {
+   "t": "text",
+   "title": "Common mistake",
+   "bullets": [
+    "Asking a list of questions and ticking boxes.",
+    "Better: follow what they say and dig deeper."
+   ]
+  }
+ ],
+ "summary": [
+  "Good questions ask about a real past moment.",
+  "'Talk me through the last time' is a strong start.",
+  "Ask what they tried and what it cost.",
+  "Follow strong words and emotions."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Which is the best opening?",
+   "options": [
+    "Do you like our idea?",
+    "Talk me through the last time it happened.",
+    "Would you pay for it?",
+    "Do you usually have the problem?"
+   ],
+   "answer": 1,
+   "why": "Real, past, specific."
+  },
+  {
+   "type": "recall",
+   "q": "List three good questions to find a real problem.",
+   "model": "Talk me through the last time. What else have you tried? How much did it cost you?",
+   "why": "Talk me through the last time. What else have you tried? How much did it cost you?"
+  },
+  {
+   "type": "mc",
+   "q": "The person says 'It was a nightmare.' What next?",
+   "options": [
+    "Move on",
+    "Ask why and what happened",
+    "Offer your tool",
+    "Agree"
+   ],
+   "answer": 1,
+   "why": "Strong words show where the pain is."
+  },
+  {
+   "type": "tf",
+   "q": "You should read your list of questions in strict order.",
+   "answer": false,
+   "why": "Follow what you hear and dig deeper."
+  },
+  {
+   "type": "mc",
+   "q": "'Always' in an answer should make you...",
+   "options": [
+    "Believe it",
+    "Ask for the last real time",
+    "Stop the talk",
+    "Add it to the pitch"
+   ],
+   "answer": 1,
+   "why": "It is a generic. Get a real example.",
+   "review": "Part 4"
+  },
+  {
+   "type": "recall",
+   "q": "Why ask 'What else have you tried?'",
+   "model": "It shows if they really look for a solution. People with real pain try things, even bad ones. No attempts means weak pain.",
+   "why": "It shows if they really look for a solution. People with real pain try things, even bad ones. No attempts means weak pain."
+  }
+ ]
+}

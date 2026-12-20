@@ -1,0 +1,131 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A hook",
+   "bullets": [
+    "'My customers are everyone who writes emails.'",
+    "Can you reach everyone?"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Customer segment",
+   "def": "A group of people who share the same problem and the same way of buying.",
+   "note": "The smaller and clearer, the better."
+  },
+  {
+   "t": "key",
+   "term": "Slicing",
+   "def": "Splitting a big group into smaller ones until you can name a place to find them.",
+   "note": "Wide to narrow."
+  },
+  {
+   "t": "flow",
+   "title": "Example of slicing",
+   "items": [
+    "Small business owners",
+    "Shop owners in Portugal",
+    "Shop owners who get messages from customers",
+    "Owners of small clothes shops in Porto"
+   ],
+   "caption": "Pick one slice you can reach this week."
+  },
+  {
+   "t": "example",
+   "title": "Choose the best slice",
+   "problem": "Three slices: schools, small clinics, shops.",
+   "steps": [
+    "Who has the problem often?",
+    "Who pays today?",
+    "Whom can I reach in 2 weeks?"
+   ],
+   "answer": "Choose the slice that wins on all three, like clinics you know through friends."
+  },
+  {
+   "t": "text",
+   "title": "Check each slice",
+   "bullets": [
+    "Do they have the problem?",
+    "Do they know it?",
+    "Do they spend time or money on it already?"
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Why is 'everyone' a bad customer?",
+   "a": "You cannot find them, ask the same question, or make a product that fits all."
+  },
+  {
+   "t": "text",
+   "title": "Common mistake",
+   "bullets": [
+    "'More types of customers means more chances.'",
+    "Many types blur the learning."
+   ]
+  }
+ ],
+ "summary": [
+  "Slice a big market into small groups.",
+  "A good slice has a clear problem and a place to find them.",
+  "Check: have problem, know it, spend on it.",
+  "Start with one narrow group."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Which is the best slice?",
+   "options": [
+    "Everyone online",
+    "Small clinics in Porto with many missed calls",
+    "Large banks",
+    "Kids"
+   ],
+   "answer": 1,
+   "why": "Narrow, reachable, with a clear problem."
+  },
+  {
+   "type": "tf",
+   "q": "A bigger group means better learning.",
+   "answer": false,
+   "why": "Wide groups mix needs and blur answers."
+  },
+  {
+   "type": "recall",
+   "q": "What do you check in a customer slice?",
+   "model": "Do they have the problem, do they know it, and do they already spend time or money on it?",
+   "why": "Do they have the problem, do they know it, and do they already spend time or money on it?"
+  },
+  {
+   "type": "mc",
+   "q": "A slice has no place where you can reach them. What now?",
+   "options": [
+    "Keep it",
+    "Slice again to find a reachable group",
+    "Ignore",
+    "Pitch loudly"
+   ],
+   "answer": 1,
+   "why": "If you cannot find them, you cannot talk."
+  },
+  {
+   "type": "mc",
+   "q": "A person in your group says they have no such problem. What is the best reaction?",
+   "options": [
+    "Keep pitching",
+    "Thank them and treat it as real data",
+    "Argue with them",
+    "Offer a discount"
+   ],
+   "answer": 1,
+   "why": "A 'no problem' answer is real data. It tells you to change the slice.",
+   "review": "Part 7"
+  },
+  {
+   "type": "recall",
+   "q": "Why is slicing useful?",
+   "model": "It brings the market down to people you can reach and talk to now, which gives clearer answers.",
+   "why": "It brings the market down to people you can reach and talk to now, which gives clearer answers."
+  }
+ ]
+}

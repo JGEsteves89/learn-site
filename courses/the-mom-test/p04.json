@@ -1,0 +1,131 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A hook",
+   "bullets": [
+    "'I would definitely use that.'",
+    "'I usually spend hours on it.'",
+    "'I will call you next week.'",
+    "Which of these is solid?"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Fluff",
+   "def": "Answers that sound useful but are guesses or generic.",
+   "note": "Three kinds: generics, hypotheticals, future promises."
+  },
+  {
+   "t": "key",
+   "term": "Generic",
+   "def": "'I usually', 'I always', 'I never'.",
+   "note": "It is a summary, not a real event. Fix: ask for the last time."
+  },
+  {
+   "t": "key",
+   "term": "Hypothetical",
+   "def": "'I would', 'I might', 'I could'.",
+   "note": "It is a guess about a future they cannot know. Fix: ask what they did so far."
+  },
+  {
+   "t": "key",
+   "term": "Future promise",
+   "def": "'I will buy it', 'I will test it'.",
+   "note": "Easy to say, free to break. Fix: ask for a small step now."
+  },
+  {
+   "t": "example",
+   "title": "Turn fluff into a fact",
+   "problem": "Rui says: 'I would pay for a tool that fixes my Portuguese texts.'",
+   "steps": [
+    "It is a hypothetical: 'would'.",
+    "Ask what he did the last time.",
+    "Ask if he paid for any fix before."
+   ],
+   "answer": "'Last month I used a free tool and then fixed it by hand.' That is a real fact."
+  },
+  {
+   "t": "think",
+   "q": "What word in an answer warns you of fluff?",
+   "a": "Words like 'would', 'might', 'usually', 'always', 'will' are a warning. Ask for a real example."
+  },
+  {
+   "t": "text",
+   "title": "Common mistake",
+   "bullets": [
+    "'The person said yes, so they will do it.'",
+    "Without a step now, a promise is just a nice word."
+   ]
+  }
+ ],
+ "summary": [
+  "Fluff = generics, hypotheticals and future promises.",
+  "Warning words: usually, always, would, might, will.",
+  "Ask for the last real time instead.",
+  "Ask for a small step now, not a promise."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "'I always lose time on invoices.' What type of fluff is it?",
+   "options": [
+    "Generic",
+    "Hypothetical",
+    "Future promise",
+    "Compliment"
+   ],
+   "answer": 0,
+   "why": "'Always' summarises. Ask for the last time it happened."
+  },
+  {
+   "type": "mc",
+   "q": "'I would definitely buy this.' Type?",
+   "options": [
+    "Generic",
+    "Hypothetical",
+    "Future promise",
+    "Fact"
+   ],
+   "answer": 1,
+   "why": "'Would' is a guess about a future they cannot know."
+  },
+  {
+   "type": "tf",
+   "q": "'I will try it next week' is strong proof.",
+   "answer": false,
+   "why": "It costs nothing to say. Ask for a step now, like time or an intro."
+  },
+  {
+   "type": "recall",
+   "q": "How do you turn a generic into a fact?",
+   "model": "Ask for the last time: 'Tell me about the last time that happened. What did you do?'",
+   "why": "Ask for the last time: 'Tell me about the last time that happened. What did you do?'"
+  },
+  {
+   "type": "mc",
+   "q": "Which follow-up works best for a hypothetical?",
+   "options": [
+    "Why not?",
+    "What have you done about it so far?",
+    "Are you sure?",
+    "Will you tell a friend?"
+   ],
+   "answer": 1,
+   "why": "Past action beats a guess.",
+   "review": "Part 2"
+  },
+  {
+   "type": "mc",
+   "q": "Which is NOT fluff?",
+   "options": [
+    "I usually forget",
+    "I might use it",
+    "Yesterday I paid 20 euros for a tool to fix it",
+    "I will definitely call"
+   ],
+   "answer": 2,
+   "why": "It is specific, past, and costs money."
+  }
+ ]
+}

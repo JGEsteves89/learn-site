@@ -1,0 +1,127 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A hook",
+   "bullets": [
+    "You can ask 'Would you buy this?' in 5 seconds.",
+    "Or you can ask 'How do you do this today?' and learn for 15 minutes.",
+    "Which gives truth?"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Rule 1",
+   "def": "Talk about their life, not about your idea.",
+   "note": "Learn how they live, work and feel about the problem."
+  },
+  {
+   "t": "key",
+   "term": "Rule 2",
+   "def": "Ask about specifics in the past, not opinions about the future.",
+   "note": "'Tell me about the last time' beats 'Would you ever'."
+  },
+  {
+   "t": "key",
+   "term": "Rule 3",
+   "def": "Talk less and listen more.",
+   "note": "Keep your pitch short. The other person should talk most of the time."
+  },
+  {
+   "t": "example",
+   "title": "Fix a bad question",
+   "problem": "Bad: 'Do you think a tool that writes your tax letters would be useful?'",
+   "steps": [
+    "Rule 1: ask about their life, not about your tool.",
+    "Rule 2: ask about a real past event.",
+    "Rewrite it."
+   ],
+   "answer": "Better: 'Tell me about the last time you got a letter from the tax office. What did you do?'"
+  },
+  {
+   "t": "flow",
+   "title": "A quick check before you ask",
+   "items": [
+    "Is it about their life?",
+    "Is it about a real past event?",
+    "Will they talk more than me?"
+   ],
+   "caption": "If the answer to any is no, change the question."
+  },
+  {
+   "t": "think",
+   "q": "Which rule does 'Would you pay 10 euros a month for this?' break?",
+   "a": "Rule 2. It asks about a future guess. People are bad at guessing what they will do."
+  },
+  {
+   "t": "text",
+   "title": "A common mistake",
+   "bullets": [
+    "'Specifics' does not mean more detail about your idea.",
+    "It means detail about their real past events."
+   ]
+  }
+ ],
+ "summary": [
+  "Rule 1: talk about their life, not your idea.",
+  "Rule 2: ask about specific past events, not future guesses.",
+  "Rule 3: talk less, listen more.",
+  "Check your question against the rules before you ask."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Which question follows the rules best?",
+   "options": [
+    "Would you use my app?",
+    "Do you like this idea?",
+    "When did you last have this problem? What happened?",
+    "How much would you pay?"
+   ],
+   "answer": 2,
+   "why": "It is about their life, and a real past event."
+  },
+  {
+   "type": "tf",
+   "q": "Rule 2 says opinions about the future are the best data.",
+   "answer": false,
+   "why": "The rule says the opposite. People guess badly about the future. Past facts are safer."
+  },
+  {
+   "type": "mc",
+   "q": "A founder talks for 25 of 30 minutes. Which rule did they break?",
+   "options": [
+    "Rule 1",
+    "Rule 2",
+    "Rule 3",
+    "None"
+   ],
+   "answer": 2,
+   "why": "Rule 3: talk less and listen more. The learning comes from their words."
+  },
+  {
+   "type": "recall",
+   "q": "Name the three rules.",
+   "model": "Talk about their life, not your idea. Ask about specifics in the past, not opinions about the future. Talk less and listen more.",
+   "why": "Talk about their life, not your idea. Ask about specifics in the past, not opinions about the future. Talk less and listen more."
+  },
+  {
+   "type": "mc",
+   "q": "Fix this: 'Would you buy a tool that helps with school emails?'",
+   "options": [
+    "Would you tell friends about it?",
+    "Tell me about the last school email you wrote.",
+    "Do you love school emails?",
+    "Will you buy it at launch?"
+   ],
+   "answer": 1,
+   "why": "It asks about a real past event in their life."
+  },
+  {
+   "type": "recall",
+   "q": "Why are future guesses weak data?",
+   "model": "People do not know how they will act. They want to be nice. A past event shows what they really did.",
+   "why": "People do not know how they will act. They want to be nice. A past event shows what they really did."
+  }
+ ]
+}

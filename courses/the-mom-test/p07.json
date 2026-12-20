@@ -1,0 +1,123 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A hook",
+   "bullets": [
+    "You have a 15-minute talk with a business owner.",
+    "What is the one thing you must learn?"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Learning goal",
+   "def": "The one or two big unknowns that decide if your business can work.",
+   "note": "Example: do shops spend money to fix this?"
+  },
+  {
+   "t": "text",
+   "title": "Ask yourself",
+   "bullets": [
+    "What would kill my business?",
+    "What do I not know that matters most?",
+    "Which assumption am I most scared to test?"
+   ]
+  },
+  {
+   "t": "text",
+   "title": "Prepare 3 big questions",
+   "bullets": [
+    "Before each talk, write your top 3.",
+    "Keep them about the person's life.",
+    "Learn the first one well. Skip the rest if needed."
+   ]
+  },
+  {
+   "t": "example",
+   "title": "Pick the key question",
+   "problem": "Idea: AI helps small shops answer customers in Portuguese.",
+   "steps": [
+    "Big risk: shops do not care about slow replies.",
+    "Question: 'Tell me about the last customer message you missed.'",
+    "Next: 'What did that cost you?'"
+   ],
+   "answer": "The risk (do they care?) is tested in the first two questions."
+  },
+  {
+   "t": "think",
+   "q": "What happens if you only ask safe questions?",
+   "a": "You feel good, but the big risk is still there. Fear of a bad answer keeps you from the truth."
+  },
+  {
+   "t": "text",
+   "title": "Common mistake",
+   "bullets": [
+    "'I will learn the important things later, once I build.'",
+    "Learning is cheaper before you build."
+   ]
+  }
+ ],
+ "summary": [
+  "Find what could kill your business.",
+  "Prepare your top 3 questions for each talk.",
+  "Ask the scary question first.",
+  "Test big risks before you build."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What should you prepare before a customer talk?",
+   "options": [
+    "A long pitch",
+    "Your top 3 questions",
+    "A price list",
+    "A contract"
+   ],
+   "answer": 1,
+   "why": "Know what you must learn. A short list keeps you focused."
+  },
+  {
+   "type": "tf",
+   "q": "Ask safe questions first, so you stay comfortable.",
+   "answer": false,
+   "why": "The big risk needs to be tested. Fear should not lead the talk."
+  },
+  {
+   "type": "recall",
+   "q": "What is a learning goal?",
+   "model": "It is the biggest unknown that decides whether your business can work, such as whether customers pay to fix the problem.",
+   "why": "It is the biggest unknown that decides whether your business can work, such as whether customers pay to fix the problem."
+  },
+  {
+   "type": "mc",
+   "q": "Which question tests the risk 'Shops do not care about slow replies'?",
+   "options": [
+    "Do you like AI?",
+    "Tell me about the last customer message you missed",
+    "Would you pay 10 euros?",
+    "Is Portuguese hard?"
+   ],
+   "answer": 1,
+   "why": "It shows if the pain is real and recent."
+  },
+  {
+   "type": "mc",
+   "q": "A founder avoids the scary question. What is the cost?",
+   "options": [
+    "None",
+    "The big risk stays hidden and shows up after building",
+    "The talk gets longer",
+    "The person gets angry"
+   ],
+   "answer": 1,
+   "why": "Truth found late costs more.",
+   "review": "Part 1"
+  },
+  {
+   "type": "recall",
+   "q": "Why test the biggest risk before you build?",
+   "model": "It is cheaper to learn it in a talk than after months of work, and the answer may change your plan.",
+   "why": "It is cheaper to learn it in a talk than after months of work, and the answer may change your plan."
+  }
+ ]
+}

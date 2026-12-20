@@ -1,0 +1,128 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A hook",
+   "bullets": [
+    "A person says 'Sounds great, keep me posted'.",
+    "One month later, they never answer.",
+    "What went wrong?"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Zombie lead",
+   "def": "A person who seems interested but never takes any step.",
+   "note": "Full of kind words, nothing happens."
+  },
+  {
+   "t": "key",
+   "term": "Commitment",
+   "def": "The person gives up something valuable to them.",
+   "note": "Their time, their reputation or their money."
+  },
+  {
+   "t": "key",
+   "term": "Advancement",
+   "def": "A real step forward toward a sale or a next talk.",
+   "note": "Examples: a trial, an intro, a signed order."
+  },
+  {
+   "t": "flow",
+   "title": "Three kinds of currency",
+   "items": [
+    "Time: a longer meeting, a trial",
+    "Reputation: an intro to a boss or a friend",
+    "Money: a pre-order or a deposit"
+   ],
+   "caption": "Praise is cheap. These cost the person something."
+  },
+  {
+   "t": "example",
+   "title": "Ask for a step",
+   "problem": "Talk with a pharmacy owner went well.",
+   "steps": [
+    "Ask: 'Could I show you a draft next week?' (time)",
+    "Ask: 'Who else has this problem? Could you introduce me?' (reputation)",
+    "Ask: 'Would you pre-order at a first price?' (money)"
+   ],
+   "answer": "If she says yes to one, you have real progress. If only 'keep me posted', it is a zombie lead."
+  },
+  {
+   "t": "think",
+   "q": "What is the worst way to end a good talk?",
+   "a": "'Great, I will get back to you.' It leaves everything open. Ask for a next step before you leave."
+  },
+  {
+   "t": "text",
+   "title": "Common mistake",
+   "bullets": [
+    "'A good talk means a good lead.'",
+    "Only a step that costs them something counts."
+   ]
+  }
+ ],
+ "summary": [
+  "Praise is cheap. Steps cost something.",
+  "Time, reputation and money are real currency.",
+  "Zombie leads give kind words but no step.",
+  "End each talk by asking for the next step."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Which shows the strongest interest?",
+   "options": [
+    "Great idea!",
+    "Keep me posted",
+    "A pre-order with a deposit",
+    "I like it"
+   ],
+   "answer": 2,
+   "why": "Money is the strongest commitment."
+  },
+  {
+   "type": "tf",
+   "q": "A kind person who says 'send me details' has advanced.",
+   "answer": false,
+   "why": "It costs them nothing. It may be a zombie lead."
+  },
+  {
+   "type": "recall",
+   "q": "Name the three kinds of currency.",
+   "model": "Time, reputation and money.",
+   "why": "Time, reputation and money."
+  },
+  {
+   "type": "mc",
+   "q": "A person introduces you to their boss. What kind of commitment?",
+   "options": [
+    "Time",
+    "Reputation",
+    "Money",
+    "None"
+   ],
+   "answer": 1,
+   "why": "They risk their name."
+  },
+  {
+   "type": "mc",
+   "q": "Which is best to ask at the end of a talk?",
+   "options": [
+    "Did you like it?",
+    "Can I show you a draft next Tuesday?",
+    "Is this too expensive?",
+    "Will you remember me?"
+   ],
+   "answer": 1,
+   "why": "A clear, small, costly step.",
+   "review": "Part 3"
+  },
+  {
+   "type": "recall",
+   "q": "What is a zombie lead and how do you avoid it?",
+   "model": "A person with kind words and no step. Avoid by asking each time for a real step: time, intro or money.",
+   "why": "A person with kind words and no step. Avoid by asking each time for a real step: time, intro or money."
+  }
+ ]
+}

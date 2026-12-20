@@ -1,0 +1,126 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A hook",
+   "bullets": [
+    "A user says: 'You should add a button that sends it to my accountant.'",
+    "Do you just build the button?"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Idea or feature request",
+   "def": "A solution that the customer suggests.",
+   "note": "It may hide a real problem."
+  },
+  {
+   "t": "flow",
+   "title": "Dig beneath the request",
+   "items": [
+    "They suggest a feature",
+    "Ask why they want it",
+    "Find the real problem",
+    "Think of your own solution"
+   ],
+   "caption": "The problem is gold. The suggested solution is only a hint."
+  },
+  {
+   "t": "example",
+   "title": "Dig, step by step",
+   "problem": "'I want a button to send it to my accountant.'",
+   "steps": [
+    "Ask: 'Why do you want that?'",
+    "Ask: 'How are you doing it now?'",
+    "Ask: 'What does that cost you?'"
+   ],
+   "answer": "Real problem: she wastes 2 hours a month copying files by hand. A button is one possible fix."
+  },
+  {
+   "t": "text",
+   "title": "Good dig questions",
+   "bullets": [
+    "Why do you want that?",
+    "What would that let you do?",
+    "How are you coping without it?",
+    "How much does the problem cost you?"
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Why not just build everything people ask for?",
+   "a": "You build a messy product. And people often ask for things they would never use."
+  },
+  {
+   "t": "text",
+   "title": "Common mistake",
+   "bullets": [
+    "'More feature requests means a better product.'",
+    "Without the problem and the cost, you cannot tell which request matters."
+   ]
+  }
+ ],
+ "summary": [
+  "Feature requests are solutions, not problems.",
+  "Ask why they want it.",
+  "Find the real problem, how they cope and the cost.",
+  "Then choose your own solution."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "A customer asks for a new report page. What first?",
+   "options": [
+    "Build it",
+    "Ask why they want it and how they cope today",
+    "Say it is on the plan",
+    "Refuse"
+   ],
+   "answer": 1,
+   "why": "Find the problem under the idea."
+  },
+  {
+   "type": "tf",
+   "q": "A request is the best description of the real problem.",
+   "answer": false,
+   "why": "It is a guess at a solution. The problem is under it."
+  },
+  {
+   "type": "recall",
+   "q": "Give three questions that dig beneath a request.",
+   "model": "Why do you want that? How do you cope today? What does the problem cost you?",
+   "why": "Why do you want that? How do you cope today? What does the problem cost you?"
+  },
+  {
+   "type": "mc",
+   "q": "Which fact makes a request worth acting on?",
+   "options": [
+    "It was said politely",
+    "Many asked",
+    "It costs her 2 hours a month and she tried two tools",
+    "It sounds clever"
+   ],
+   "answer": 2,
+   "why": "Cost and past attempts show a real, painful problem."
+  },
+  {
+   "type": "mc",
+   "q": "Which is a compliment, not a fluff or an idea?",
+   "options": [
+    "I would like a blue button",
+    "I usually have no time",
+    "Your site is great",
+    "I will use it"
+   ],
+   "answer": 2,
+   "why": "Praise with no facts.",
+   "review": "Part 3"
+  },
+  {
+   "type": "recall",
+   "q": "Why is the problem more useful than the idea?",
+   "model": "The problem tells you what to solve and how much it matters. You can then find better solutions than the one they guessed.",
+   "why": "The problem tells you what to solve and how much it matters. You can then find better solutions than the one they guessed."
+  }
+ ]
+}

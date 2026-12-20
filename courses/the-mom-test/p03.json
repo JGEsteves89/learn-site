@@ -1,0 +1,125 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A hook",
+   "bullets": [
+    "After your talk, someone says: 'Wow, this is really cool. Let me know when it is ready!'",
+    "You leave happy. Should you?"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Compliment",
+   "def": "A kind opinion about you or your idea, with no fact and no action behind it.",
+   "note": "'Great idea.' 'I love it.' 'Very smart.'"
+  },
+  {
+   "t": "text",
+   "title": "Why they happen",
+   "bullets": [
+    "They are a polite way to end a talk.",
+    "Often they show up when you pitch.",
+    "So the real cause is often you: you pitched."
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "What to do with praise",
+   "items": [
+    "Notice the compliment",
+    "Do not celebrate",
+    "Deflect it",
+    "Return to their real life"
+   ],
+   "caption": "Praise is a signal to change the talk, not a win."
+  },
+  {
+   "t": "example",
+   "title": "Deflect a compliment",
+   "problem": "Ana says: 'That sounds amazing, I would love that.'",
+   "steps": [
+    "Thank her briefly.",
+    "Do not explain more about your idea.",
+    "Ask about her life."
+   ],
+   "answer": "Say: 'Thanks. Tell me, how do you handle this today?'"
+  },
+  {
+   "t": "think",
+   "q": "Is a compliment ever useful?",
+   "a": "Only as a mild signal that the person is friendly. It tells you nothing about their needs, budget or behaviour."
+  },
+  {
+   "t": "text",
+   "title": "Common mistake",
+   "bullets": [
+    "'They loved it, so it is validated.'",
+    "Validation needs facts: time, money, or a real past action."
+   ]
+  }
+ ],
+ "summary": [
+  "A compliment is praise with no fact behind it.",
+  "It is usually caused by pitching.",
+  "Do not celebrate it.",
+  "Deflect it and ask about their real life."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Someone says 'Brilliant, I love it!' What is the best reaction?",
+   "options": [
+    "Write it down as proof",
+    "Thank them and ask how they deal with it today",
+    "Ask for a testimonial",
+    "Raise your price"
+   ],
+   "answer": 1,
+   "why": "Deflect and go back to their life."
+  },
+  {
+   "type": "tf",
+   "q": "Compliments tell you the person will probably buy.",
+   "answer": false,
+   "why": "They tell you the person is polite. Not more."
+  },
+  {
+   "type": "mc",
+   "q": "What is the usual cause of compliments in a talk?",
+   "options": [
+    "The idea is perfect",
+    "The founder pitched too early",
+    "The other person is lazy",
+    "The room was noisy"
+   ],
+   "answer": 1,
+   "why": "Pitching invites a polite opinion. Listen first."
+  },
+  {
+   "type": "recall",
+   "q": "Give one compliment you might hear and how you would reply.",
+   "model": "'Great idea!' I reply: 'Thanks. How do you handle that today?'",
+   "why": "'Great idea!' I reply: 'Thanks. How do you handle that today?'"
+  },
+  {
+   "type": "mc",
+   "q": "Which is a fact, not a compliment?",
+   "options": [
+    "I think it is clever",
+    "I tried three tools last month and gave up",
+    "Love the design",
+    "It looks useful"
+   ],
+   "answer": 1,
+   "why": "A past action shows real need.",
+   "review": "Part 2"
+  },
+  {
+   "type": "recall",
+   "q": "Why is celebrating praise risky?",
+   "model": "It makes you stop looking for the truth and may send you to build something nobody pays for.",
+   "why": "It makes you stop looking for the truth and may send you to build something nobody pays for."
+  }
+ ]
+}

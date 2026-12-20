@@ -1,0 +1,131 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A hook",
+   "bullets": [
+    "You tell your mom about your business idea.",
+    "She says: 'That is great! I love it.'",
+    "Did you learn anything true?"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "The problem",
+   "def": "Most people are polite. They will say your idea is good, even if they would never use it or pay for it.",
+   "note": "Mom loves you, so she lies to protect you."
+  },
+  {
+   "t": "text",
+   "title": "It is not only mom",
+   "bullets": [
+    "Friends, family and colleagues do it.",
+    "Even strangers do it. They want to be kind and end the talk.",
+    "Bad answers feel good. That is the danger."
+   ]
+  },
+  {
+   "t": "example",
+   "title": "A good feeling, a bad result",
+   "problem": "Maria tells 10 friends about her idea for an AI tool. All 10 say 'nice idea'. She builds it for 3 months.",
+   "steps": [
+    "10 friends said it is nice.",
+    "None was asked to pay or to use it.",
+    "She learned nothing about real need."
+   ],
+   "answer": "At launch, 0 people pay. The praise was not proof."
+  },
+  {
+   "t": "flow",
+   "title": "Where the lie comes from",
+   "items": [
+    "You pitch your idea",
+    "The person wants to be kind",
+    "They give praise",
+    "You feel good and learn nothing"
+   ],
+   "caption": "The mistake is in the question, not in the person."
+  },
+  {
+   "t": "key",
+   "term": "The Mom Test",
+   "def": "A way to ask questions so that even your mom cannot lie to you.",
+   "note": "It is a test for your question, not for the idea."
+  },
+  {
+   "t": "think",
+   "q": "Can you think of a time when someone praised your work, but it did not go anywhere?",
+   "a": "That is the normal case. Praise is cheap. We want facts about what people did, not what they felt."
+  },
+  {
+   "t": "text",
+   "title": "The mistake to avoid",
+   "bullets": [
+    "Wrong idea: 'I need to ask people if they like my idea.'",
+    "Better: 'I need to learn how they live and work today.'"
+   ]
+  }
+ ],
+ "summary": [
+  "People are polite and say nice things.",
+  "Praise is not proof that anyone will use or pay.",
+  "The Mom Test makes your questions safe from polite lies.",
+  "Bad questions are your fault, not the other person's."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Why does your mom say 'great idea'?",
+   "options": [
+    "She is an expert in your market",
+    "She wants to protect and support you",
+    "She tested the product",
+    "She will buy it"
+   ],
+   "answer": 1,
+   "why": "Kind people protect your feelings. That is why her praise tells you little."
+  },
+  {
+   "type": "tf",
+   "q": "If 10 friends say they like your idea, you have proof people will pay.",
+   "answer": false,
+   "why": "Praise costs nothing. Proof is someone paying, using, or giving time."
+  },
+  {
+   "type": "mc",
+   "q": "Maria asks, 'Would you use an AI tool for school emails?' Most say yes. What is best to do next?",
+   "options": [
+    "Build it now",
+    "Ask what they did the last time they wrote such an email",
+    "Ask more friends the same thing",
+    "Stop the idea"
+   ],
+   "answer": 1,
+   "why": "Past facts show real need. The same question to more people gives more polite yes answers."
+  },
+  {
+   "type": "recall",
+   "q": "What is the Mom Test, in your own words?",
+   "model": "It is a way to ask questions so that even someone who wants to be kind cannot lie to you, because you ask about their real life, not about your idea.",
+   "why": "It is a way to ask questions so that even someone who wants to be kind cannot lie to you, because you ask about their real life, not about your idea."
+  },
+  {
+   "type": "mc",
+   "q": "Who is to blame when you get a bad, polite answer?",
+   "options": [
+    "The person, who lied",
+    "Your question, which invited a polite answer",
+    "Bad luck",
+    "The market"
+   ],
+   "answer": 1,
+   "why": "A question like 'Do you like my idea?' makes a polite answer the easy one. Fix the question."
+  },
+  {
+   "type": "recall",
+   "q": "Why does praise feel good but teach little?",
+   "model": "It makes you feel safe, but it gives no facts about what the person does, spends or wants. It does not change your plan.",
+   "why": "It makes you feel safe, but it gives no facts about what the person does, spends or wants. It does not change your plan."
+  }
+ ]
+}
