@@ -22,16 +22,28 @@ const barHTML = (f, cls) => `<div class="bar ${cls || ''}"><i style="width:${f *
 function parseNum(raw) {
   let t = String(raw).trim().replace(/\s+/g, '').replace(/[−–]/g, '-'), isPct = false;
   if (t.endsWith('%')) { isPct = true; t = t.slice(0, -1); }
-  if (/^-?\d{1,3}(,\d{3})+(\.\d+)?$/.test(t)) t = t.replace(/,/g, ''); else t = t.replace(',', '.');
-  if (!/^-?(\d+\.?\d*|\.\d+)$/.test(t)) return null;
-  return { v: parseFloat(t), pct: isPct };
+  if (!/^-?[\d.,]+$/.test(t) || !/\d/.test(t)) return null;
+  const neg = t[0] === '-' ? -1 : 1; t = t.replace('-', '');
+  const lastD = t.lastIndexOf('.'), lastC = t.lastIndexOf(',');
+  let vals;
+  if (lastD >= 0 && lastC >= 0) { // both: the last one is the decimal mark, the other groups thousands
+    const dec = Math.max(lastD, lastC) === lastD ? '.' : ',', th = dec === '.' ? ',' : '.';
+    vals = [t.split(th).join('').replace(dec, '.')];
+  } else if (lastD >= 0 || lastC >= 0) {
+    const sep = lastD >= 0 ? '.' : ',', parts = t.split(sep);
+    if (parts.length > 2) vals = [parts.join('')]; // 1,000,000
+    else if (parts[0] !== '' && parts[0].length <= 3 && parts[1].length === 3) vals = [parts[0] + '.' + parts[1], parts.join('')]; // 1.500: 1.5 or 1500
+    else vals = [t.replace(sep, '.')];
+  } else vals = [t];
+  vals = vals.map(x => neg * parseFloat(x)).filter(x => !isNaN(x));
+  return vals.length ? { vals, v: vals[0], pct: isPct } : null;
 }
 // Is the typed value right? Small rounding is fine (1% of the answer, or the question's own `tol`).
 // If the answer is a percent (unit has %), "25", "25%" and "0.25" all count.
 function numOk(q, typed) {
   const tol = Math.max(q.tol || 0, Math.abs(q.answer) * 0.01, 0.01), near = (x) => Math.abs(x - q.answer) <= tol + 1e-9;
-  if (!/%/.test(q.unit || '')) return near(typed.v);
-  return typed.pct ? near(typed.v) : near(typed.v) || near(typed.v * 100);
+  const one = (v) => !/%/.test(q.unit || '') ? near(v) : typed.pct ? near(v) : near(v) || near(v * 100);
+  return typed.vals.some(one);
 }
 const fmt = (n) => String(Math.round(n * 1e6) / 1e6);
 
