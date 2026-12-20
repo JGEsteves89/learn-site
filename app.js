@@ -19,7 +19,7 @@ const pct = (f) => Math.round(f * 100) + '%';
 const barHTML = (f, cls) => `<div class="bar ${cls || ''}"><i style="width:${f * 100}%"></i></div>`;
 
 // Read what the learner typed. Returns a number, or null. "0,25" = 0.25. "1,000" = 1000. "25%" -> {v:25, pct:true}.
-function parseNum(raw) {
+function parsePlain(raw) {
   let t = String(raw).trim().replace(/\s+/g, '').replace(/[−–]/g, '-'), isPct = false;
   if (t.endsWith('%')) { isPct = true; t = t.slice(0, -1); }
   if (!/^-?[\d.,]+$/.test(t) || !/\d/.test(t)) return null;
@@ -38,6 +38,33 @@ function parseNum(raw) {
   vals = vals.map(x => neg * parseFloat(x)).filter(x => !isNaN(x));
   return vals.length ? { vals, v: vals[0], pct: isPct } : null;
 }
+// Small safe calculator (own parser, no eval). Numbers, + - * / ^ ( ) and %.
+function calc(src) {
+  const tk = src.match(/\d+\.?\d*|\.\d+|[-+*\/^()%]/g); if (!tk || tk.join('') !== src) return null;
+  let p = 0, bad = false;
+  const peek = () => tk[p], num = (x) => !isNaN(parseFloat(x));
+  function expr() { let v = term(); while (peek() === '+' || peek() === '-') { const o = tk[p++], r = term(); v = o === '+' ? v + r : v - r; } return v; }
+  function term() { let v = unary(); while (peek() === '*' || peek() === '/') { const o = tk[p++], r = unary(); if (o === '/' && r === 0) bad = true; v = o === '*' ? v * r : v / r; } return v; }
+  function unary() { if (peek() === '-') { p++; return -unary(); } if (peek() === '+') { p++; return unary(); } return pow(); }
+  function pow() { const b = post(); if (peek() === '^') { p++; return Math.pow(b, unary()); } return b; }
+  function post() { let v = prim(); while (peek() === '%') { p++; v = v / 100; } return v; }
+  function prim() { const t = tk[p++]; if (t === '(') { const v = expr(); if (tk[p++] !== ')') bad = true; return v; } if (t !== undefined && num(t)) return parseFloat(t); bad = true; return 0; }
+  const v = expr(); return bad || p !== tk.length || !isFinite(v) ? null : v;
+}
+// What the learner typed: a plain number, or a calculation. Returns { vals: [possible readings], pct, calc }.
+function parseNum(raw) {
+  let t = String(raw).trim().replace(/\s+/g, '').replace(/[−–]/g, '-').replace(/[×✕*]{1,2}/g, m => m === '**' ? '^' : '*').replace(/[÷:]/g, '/').replace(/(?<=[\d)])[xX](?=[\d(.,])/g, '*');
+  if (/^-?[\d.,]+%?$/.test(t)) return parsePlain(t);
+  if (!/[-+*\/^()%]/.test(t.replace(/^-/, '')) || /[^\d.,\-+*\/^()%]/.test(t)) return null;
+  // Two readings for numbers like 1.500: decimal, or thousands.
+  const read = (thousands) => calc(t.replace(/\d[\d.,]*/g, n => {
+    if (/^\d{1,3}([.,]\d{3})+$/.test(n) && (thousands || (n.match(/[.,]/g).length > 1))) return n.replace(/[.,]/g, '');
+    return n.replace(',', '.'); }));
+  let a = read(false), b = read(true);
+  const vals = [a, b].filter((x, i, arr) => x !== null && arr.indexOf(x) === i);
+  return vals.length ? { vals, v: vals[0], pct: false, calc: true } : null;
+}
+
 // Is the typed value right? Small rounding is fine (1% of the answer, or the question's own `tol`).
 // If the answer is a percent (unit has %), "25", "25%" and "0.25" all count.
 function numOk(q, typed) {
@@ -156,7 +183,7 @@ function runTest(c, part, qs, title) {
     let body = '';
     if (q.type === 'mc') body = q.options.map((o, k) => `<button class="opt" data-k="${k}">${md(o)}</button>`).join('');
     if (q.type === 'tf') body = ['True', 'False'].map((o, k) => `<button class="opt" data-k="${k}">${o}</button>`).join('');
-    if (q.type === 'num') body = `<input class="num" id="num" inputmode="decimal" placeholder="Type your answer" autocomplete="off"><p class="mute">${/%/.test(q.unit || '') ? 'A percent. You can type 25, 25% or 0.25.' : esc(q.unit ? 'In ' + q.unit : '')}</p>`;
+    if (q.type === 'num') body = `<input class="num" id="num" type="text" inputmode="text" enterkeyhint="done" autocapitalize="off" autocorrect="off" spellcheck="false" autocomplete="off" placeholder="Type your answer or a calculation"><div class="live mute" id="live"></div><p class="mute">${/%/.test(q.unit || '') ? 'A percent. You can type 25, 25% or 0.25. You can also type a calculation, like 3.2/80*100.' : esc(q.unit ? 'In ' + q.unit : '')}</p>`;
     if (q.type === 'recall') body = '<p class="mute">Say the answer in your head, or write it down. Then check.</p>';
     $app.innerHTML = `<p class="mute">${q.from ? 'From: ' + esc(q.from) + ' · ' : ''}${q.review ? 'Review from ' + esc(q.review) + ' · ' : ''}Question ${i + 1} of ${qs.length}</p><div class="bar"><i style="width:${i / qs.length * 100}%"></i></div>
     <h2>${md(q.q)}</h2>${body}<div id="fb"></div><button class="btn" id="go" ${q.type === 'mc' || q.type === 'tf' ? 'disabled' : ''}>${q.type === 'recall' ? 'Show the answer' : 'Check'}</button>`;
@@ -171,6 +198,7 @@ function runTest(c, part, qs, title) {
         inp.disabled = true;
         const right = isP ? `${fmt(q.answer)}% (also ${fmt(q.answer / 100)})` : `${fmt(q.answer)}${u ? ' ' + u : ''}`;
         check(ok, Object.assign({}, q, { why: `${ok ? '' : `You typed **${inp.value.trim()}**. `}The answer is **${right}**. ${q.why || ''}` })); };
+      inp.oninput = () => { const t = parseNum(inp.value), L = document.getElementById('live'); L.textContent = t && t.calc ? '= ' + fmt(t.vals[0]) + (t.vals.length > 1 ? ' (or ' + fmt(t.vals[1]) + ')' : '') : ''; };
       inp.onkeydown = (e) => { if (e.key === 'Enter') go.click(); };
     } else {
       go.onclick = () => { go.hidden = true; document.getElementById('fb').innerHTML = `<div class="box"><b>Answer:</b> ${md(q.model)}</div><p>Did you get it?</p><button class="btn" id="y">Yes, I got it</button><button class="btn alt" id="n">Not quite</button>`;
