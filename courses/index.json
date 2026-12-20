@@ -1,1 +1,27 @@
-[{"id": "money-basics", "title": "How money and investing work", "subtitle": "The basics, in 10 short parts"}, {"id": "dont-shoot-the-dog", "title": "Don't Shoot the Dog", "subtitle": "Reward-based training, in 15 short parts"}, {"id": "the-mom-test", "title": "The Mom Test", "subtitle": "How to talk to customers, in 13 short parts"}, {"id": "ai-engineering", "title": "AI Engineering", "subtitle": "How AI apps are built and tested, in 16 short parts"}]
+[
+ {
+  "id": "money-basics",
+  "title": "How money and investing work",
+  "subtitle": "The basics, in 10 short parts"
+ },
+ {
+  "id": "dont-shoot-the-dog",
+  "title": "Don't Shoot the Dog",
+  "subtitle": "Reward-based training, in 15 short parts"
+ },
+ {
+  "id": "the-mom-test",
+  "title": "The Mom Test",
+  "subtitle": "How to talk to customers, in 13 short parts"
+ },
+ {
+  "id": "ai-engineering",
+  "title": "AI Engineering",
+  "subtitle": "How AI apps are built and tested, in 16 short parts"
+ },
+ {
+  "id": "claude-code-tips",
+  "title": "Claude Code: tips from its creator",
+  "subtitle": "From the talk by its creator, in 12 short parts"
+ }
+]

@@ -1,0 +1,121 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A question first",
+   "bullets": [
+    "You open a new tool. What small things make it nicer to use before you start?",
+    "The talk gives five."
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "Setup steps from the talk",
+   "items": [
+    "Install it (needs Node.js)",
+    "Run the terminal setup command",
+    "Pick a theme: light or dark",
+    "Install the GitHub app",
+    "Choose which tools it may use without asking"
+   ],
+   "caption": "At the time of the talk the install was one npm command. Check the official docs for today's way."
+  },
+  {
+   "t": "key",
+   "term": "Terminal setup",
+   "def": "A one-time command. After it, Shift+Enter starts a new line, so you do not need backslashes.",
+   "note": "It only makes typing nicer."
+  },
+  {
+   "t": "key",
+   "term": "GitHub app",
+   "def": "After you install it, you can mention Claude on any GitHub issue or pull request (a request to merge code changes).",
+   "note": "It was announced on the day of the talk."
+  },
+  {
+   "t": "key",
+   "term": "Allowed tools",
+   "def": "A list of actions that Claude may do without asking you each time.",
+   "note": "Add the ones you accept all the time, so you are not asked again and again."
+  },
+  {
+   "t": "text",
+   "title": "A tip: speak your prompts",
+   "bullets": [
+    "On a Mac you can turn on dictation in the system settings.",
+    "Press the dictation key twice and talk.",
+    "Spoken prompts are often longer and more specific, and that helps."
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Why do you think the allowed-tools list saves so much time?",
+   "a": "If you approve the same safe action 50 times a day, the list lets it go through. You only stop for things that matter."
+  },
+  {
+   "t": "text",
+   "title": "A common mistake",
+   "bullets": [
+    "Allowing everything at once, without thought.",
+    "Add only actions you know are safe.",
+    "Add more later, one at a time."
+   ]
+  }
+ ],
+ "summary": [
+  "Install it, then run the terminal setup so Shift+Enter makes a new line.",
+  "Choose a theme and install the GitHub app if you use GitHub.",
+  "Customize allowed tools so you are not asked for the same safe action every time.",
+  "Speaking your prompt helps you be specific."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What does the terminal setup command give you?",
+   "options": [
+    "A faster computer",
+    "Shift+Enter for a new line",
+    "Free GitHub access",
+    "A dark theme only"
+   ],
+   "answer": 1,
+   "why": "It lets you use Shift+Enter instead of backslashes for new lines."
+  },
+  {
+   "type": "tf",
+   "q": "The allowed-tools list lets you skip the question for actions you chose.",
+   "answer": true,
+   "why": "That is the point: fewer repeated questions for actions you already trust."
+  },
+  {
+   "type": "recall",
+   "q": "Name three setup steps from this part.",
+   "model": "For example: terminal setup, choose a theme, install the GitHub app, customize allowed tools, turn on dictation.",
+   "why": "Compare with the model answer."
+  },
+  {
+   "type": "mc",
+   "q": "You approve the same test command 40 times a day. What is the best fix?",
+   "options": [
+    "Stop using tests",
+    "Add it to the allowed tools",
+    "Type it again by hand",
+    "Turn off the terminal"
+   ],
+   "answer": 1,
+   "why": "Putting a safe, repeated action in the allowed list removes the repeated question."
+  },
+  {
+   "type": "mc",
+   "q": "Why does the speaker like dictation?",
+   "options": [
+    "It is faster than the model",
+    "It helps you give longer, more specific prompts",
+    "It removes the need for a terminal",
+    "It makes the code safer"
+   ],
+   "answer": 1,
+   "why": "Talking makes it easy to be specific, and specific prompts work better."
+  }
+ ]
+}

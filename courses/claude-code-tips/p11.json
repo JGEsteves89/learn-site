@@ -1,0 +1,131 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A question first",
+   "bullets": [
+    "Claude works on one job. You wait. What could you do meanwhile?"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Parallel sessions",
+   "def": "Run several Claude sessions at the same time.",
+   "note": "Power users use SSH or Tmux (ways to keep a terminal alive), several checkouts of the same repo, or Git work trees."
+  },
+  {
+   "t": "key",
+   "term": "Git work tree",
+   "def": "A second working folder of the same repo, so jobs do not clash.",
+   "note": "The speaker says the team is working to make this easier."
+  },
+  {
+   "t": "text",
+   "title": "Q&A: how bash stays safe",
+   "bullets": [
+    "Bash can change a system in surprising ways.",
+    "Asking about every command is annoying.",
+    "So some commands are read-only, some are checked by static analysis, and there is a tiered allow and block list."
+   ]
+  },
+  {
+   "t": "text",
+   "title": "Q&A: why a terminal, not an IDE",
+   "bullets": [
+    "People at Anthropic use many editors, so a terminal works for all.",
+    "The models improve quickly, so they avoid heavy interface work.",
+    "The speaker guessed IDEs may matter less by the end of that year. That was an opinion, not a fact."
+   ]
+  },
+  {
+   "t": "example",
+   "title": "Use at Anthropic",
+   "problem": "About 80% of technical staff use it every day. In a team of 200 technical people, how many?",
+   "steps": [
+    "80% = 0.8.",
+    "0.8 \u00d7 200 = 160."
+   ],
+   "answer": "160 people."
+  },
+  {
+   "t": "think",
+   "q": "What is the risk of many sessions in one folder?",
+   "a": "They may edit the same files. Separate checkouts or work trees keep them apart."
+  },
+  {
+   "t": "text",
+   "title": "A common mistake",
+   "bullets": [
+    "Starting five sessions in the same folder.",
+    "Give each its own copy.",
+    "Then they cannot clash."
+   ]
+  }
+ ],
+ "summary": [
+  "Power users run many sessions at once.",
+  "Use separate checkouts or Git work trees.",
+  "Bash safety uses read-only rules, checks and tiered allow and block lists.",
+  "About 80% of technical Anthropic staff use it daily."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "How do power users avoid clashes between sessions?",
+   "options": [
+    "One folder for all",
+    "Separate checkouts or work trees",
+    "Turn off Git",
+    "Never run two"
+   ],
+   "answer": 1,
+   "why": "Each session gets its own copy."
+  },
+  {
+   "type": "num",
+   "q": "80% of 250 technical people use it daily. How many?",
+   "answer": 200,
+   "tol": 0,
+   "unit": "people",
+   "why": "0.8 \u00d7 250 = 200."
+  },
+  {
+   "type": "recall",
+   "q": "Why is bash safety hard?",
+   "model": "Bash can change the system in surprising ways, but asking about every command is too slow. So they mix safe read-only commands, checks and tiered allow and block lists.",
+   "why": "Compare with the model answer."
+  },
+  {
+   "type": "tf",
+   "q": "The speaker said IDEs will certainly disappear.",
+   "answer": false,
+   "why": "He said there was a good chance, as an opinion about the future."
+  },
+  {
+   "type": "mc",
+   "q": "From Part 10: what lets you script Claude?",
+   "options": [
+    "-p flag and the SDK",
+    "Shift+Tab",
+    "Dictation",
+    "A theme"
+   ],
+   "answer": 0,
+   "why": "It runs a prompt and returns the output.",
+   "review": "Part 10"
+  },
+  {
+   "type": "mc",
+   "q": "From Part 8: where do you start with shared setup?",
+   "options": [
+    "Project context",
+    "Nowhere",
+    "Personal notes",
+    "Hardware"
+   ],
+   "answer": 0,
+   "why": "Shared project context helps everybody.",
+   "review": "Part 8"
+  }
+ ]
+}

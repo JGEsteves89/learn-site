@@ -1,0 +1,130 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A question first",
+   "bullets": [
+    "You join a new team. The code is huge and nobody has time to explain it.",
+    "How do you learn it fast?"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Codebase Q&A",
+   "def": "Asking Claude Code questions about your own code, without changing anything.",
+   "note": "The talk says: do this before anything else."
+  },
+  {
+   "t": "text",
+   "title": "Good questions to ask",
+   "bullets": [
+    "How is this piece of code used?",
+    "How do I create this thing (instantiate this class)?",
+    "Why does this function have 15 arguments?"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Git history",
+   "def": "The saved record of every change in a project: who changed what, and why.",
+   "note": "Claude Code can read it to explain why code looks the way it does. You only need to say, look through the history."
+  },
+  {
+   "t": "bars",
+   "title": "Time to onboard a technical hire at Anthropic",
+   "data": [
+    [
+     "Before",
+     15
+    ],
+    [
+     "After",
+     3
+    ]
+   ],
+   "unit": "days",
+   "caption": "Talk: about 2 to 3 weeks before, about 2 to 3 days with Claude Code. The bars use the middle values (15 working days is about 3 weeks)."
+  },
+  {
+   "t": "text",
+   "title": "Why it is safe and quick",
+   "bullets": [
+    "No indexing step: you start it and use it at once.",
+    "Your code stays on your computer.",
+    "The talk says they do not train models on that code."
+   ]
+  },
+  {
+   "t": "example",
+   "title": "A Monday routine",
+   "problem": "The speaker asks one question each Monday. What?",
+   "steps": [
+    "Ask: what did I ship this week?",
+    "Claude Code reads the git log and knows the username.",
+    "It writes a nice list to paste in a document."
+   ],
+   "answer": "A weekly summary for the team meeting, with no manual work."
+  },
+  {
+   "t": "think",
+   "q": "Why start with questions and not with edits?",
+   "a": "Questions are low risk. You learn what Claude Code does well and where you need to guide it."
+  }
+ ],
+ "summary": [
+  "Start with questions about the code, not edits.",
+  "It can read git history to explain why code is as it is.",
+  "It needs no indexing and your code stays local.",
+  "Questions teach you what it can do on its own."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What does the talk recommend as the first use?",
+   "options": [
+    "Editing many files",
+    "Questions about the codebase",
+    "Writing a new app",
+    "Running it in a pipeline"
+   ],
+   "answer": 1,
+   "why": "Q&A first. It is safe and it teaches you how to prompt."
+  },
+  {
+   "type": "tf",
+   "q": "Claude Code needs a long indexing step before you can ask questions.",
+   "answer": false,
+   "why": "The talk says there is no indexing and no wait."
+  },
+  {
+   "type": "recall",
+   "q": "Name two kinds of question you can ask about code.",
+   "model": "For example: how is this code used, how do I create this class, why does this function have so many arguments (using git history), what did I ship this week.",
+   "why": "Compare with the model answer."
+  },
+  {
+   "type": "mc",
+   "q": "You want to know why a function got 15 arguments. What do you ask it to use?",
+   "options": [
+    "The internet",
+    "Git history",
+    "A new database",
+    "Your email"
+   ],
+   "answer": 1,
+   "why": "Git history shows who added each argument and why."
+  },
+  {
+   "type": "mc",
+   "q": "Onboarding at Anthropic went from about 2 to 3 weeks to about...",
+   "options": [
+    "2 to 3 days",
+    "1 hour",
+    "5 weeks",
+    "It did not change"
+   ],
+   "answer": 0,
+   "why": "The talk says about 2 to 3 days."
+  }
+ ]
+}

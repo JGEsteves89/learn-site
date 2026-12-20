@@ -1,0 +1,123 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A question first",
+   "bullets": [
+    "You type a half line of code and a tool finishes it.",
+    "Now you ask for a whole feature and it builds it.",
+    "These are two very different kinds of help."
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Claude Code",
+   "def": "An AI helper that works in your terminal (the text window where you type commands). It reads your code, runs commands and changes files to finish a whole task.",
+   "note": "Made by Anthropic. The talk is by Boris, who created it."
+  },
+  {
+   "t": "key",
+   "term": "Agentic",
+   "def": "The AI does not only answer. It takes steps by itself: it looks, decides, acts and checks.",
+   "note": "Autocomplete finishes one line. An agentic tool can fix a whole bug."
+  },
+  {
+   "t": "flow",
+   "title": "Two kinds of coding help",
+   "items": [
+    "Autocomplete: finishes a line or a few lines",
+    "Agentic: builds a feature, a file or a bug fix"
+   ],
+   "caption": "Claude Code is the second kind. You give it a goal, not a line."
+  },
+  {
+   "t": "text",
+   "title": "It fits your way of working",
+   "bullets": [
+    "It works with VS Code, Xcode and JetBrains tools, and with any terminal.",
+    "It works on your own computer or on a remote machine.",
+    "You do not have to change your tools first."
+   ]
+  },
+  {
+   "t": "example",
+   "title": "Which tool for which job?",
+   "problem": "You want to rename one variable in one line. You also want to fix a bug that touches six files. Which jobs suit Claude Code best?",
+   "steps": [
+    "Renaming one variable: a normal editor does it fast.",
+    "A bug across six files needs reading, deciding and editing: that is agentic work."
+   ],
+   "answer": "The six-file bug. Claude Code is for whole tasks."
+  },
+  {
+   "t": "think",
+   "q": "Claude Code shows only an empty prompt bar. Why do you think its makers did not add a fixed workflow?",
+   "a": "It is a power tool for many jobs. An engineer should use it the way they want, so it does not push one path."
+  },
+  {
+   "t": "text",
+   "title": "A common mistake",
+   "bullets": [
+    "People think it is only a chat that suggests code.",
+    "It can act: read files, run commands, edit.",
+    "That is why you should learn how to guide it."
+   ]
+  }
+ ],
+ "summary": [
+  "Claude Code is an agentic AI helper in the terminal.",
+  "Agentic means it takes steps by itself to finish a whole task.",
+  "Autocomplete finishes lines. Claude Code builds features and fixes bugs.",
+  "It works with any editor and any terminal, local or remote."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What does agentic mean here?",
+   "options": [
+    "It only suggests the next line",
+    "It takes steps by itself to finish a task",
+    "It only works inside one editor",
+    "It needs a person to approve every word"
+   ],
+   "answer": 1,
+   "why": "Agentic means it acts in steps: look, decide, edit, check."
+  },
+  {
+   "type": "tf",
+   "q": "Claude Code only works if you use one specific editor.",
+   "answer": false,
+   "why": "It works with every terminal and many editors, such as VS Code, Xcode and JetBrains."
+  },
+  {
+   "type": "recall",
+   "q": "In your own words: how is Claude Code different from line autocomplete?",
+   "model": "Autocomplete finishes a line or a few lines. Claude Code is agentic: it takes a whole task, like a feature or a bug fix, and works through it in steps.",
+   "why": "Compare with the model answer."
+  },
+  {
+   "type": "mc",
+   "q": "Which job suits Claude Code best?",
+   "options": [
+    "Finishing the word you are typing",
+    "Fixing a bug that touches many files",
+    "Changing the colour of a button label by hand",
+    "Checking spelling in one comment"
+   ],
+   "answer": 1,
+   "why": "Many files and many steps is where an agentic tool helps most."
+  },
+  {
+   "type": "mc",
+   "q": "The empty prompt bar can feel confusing. Why is it empty?",
+   "options": [
+    "The tool is not finished",
+    "Its makers do not want to force one workflow",
+    "It only accepts commands, not words",
+    "It needs a plugin first"
+   ],
+   "answer": 1,
+   "why": "It is a general power tool, so the user chooses the workflow."
+  }
+ ]
+}

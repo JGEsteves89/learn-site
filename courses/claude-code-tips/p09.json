@@ -1,0 +1,136 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A question first",
+   "bullets": [
+    "A terminal has no buttons. How do you find the controls?",
+    "The talk gives a quick reference sheet."
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Shift+Tab",
+   "def": "Switches to auto-accept for edits. Bash commands still need approval.",
+   "note": "Use it when Claude is on the right track, for example while it writes and re-runs tests. You can ask it to undo later."
+  },
+  {
+   "t": "key",
+   "term": "Escape",
+   "def": "Stops what Claude is doing. It is always safe: it does not break the session.",
+   "note": "Press it, say what to change, and go on."
+  },
+  {
+   "t": "text",
+   "title": "More keys",
+   "bullets": [
+    "**Escape twice** jumps back in history.",
+    "**Control+R** shows the full output that Claude sees.",
+    "**!** then a command runs bash right there, and Claude sees the result."
+   ]
+  },
+  {
+   "t": "text",
+   "title": "Remember and resume",
+   "bullets": [
+    "In the 2025 talk, a # then a note saved it to memory. Newer versions may differ: check /help.",
+    "Start with --resume to continue an old session, or --continue for the latest."
+   ]
+  },
+  {
+   "t": "example",
+   "title": "Fix 1 line of 20",
+   "problem": "Claude suggests a 20 line edit. 19 are good.",
+   "steps": [
+    "Press Escape.",
+    "Say which line to change.",
+    "Ask it to redo the edit."
+   ],
+   "answer": "You keep 19 good lines and fix 1."
+  },
+  {
+   "t": "think",
+   "q": "When would you use Shift+Tab?",
+   "a": "When Claude is on the right track and you trust the edits, for example while it iterates on tests."
+  },
+  {
+   "t": "text",
+   "title": "A common mistake",
+   "bullets": [
+    "Thinking Escape might break something.",
+    "It will not.",
+    "Use it freely."
+   ]
+  }
+ ],
+ "summary": [
+  "Shift+Tab: auto-accept edits. Bash still asks.",
+  "Escape stops safely. Escape twice goes back.",
+  "Control+R shows full output.",
+  "! runs a command, and --resume or --continue returns to a session."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What does Escape do?",
+   "options": [
+    "Breaks the session",
+    "Safely stops what Claude is doing",
+    "Deletes the code",
+    "Closes the terminal"
+   ],
+   "answer": 1,
+   "why": "It is always safe and does not corrupt the session."
+  },
+  {
+   "type": "tf",
+   "q": "In auto-accept mode, bash commands are accepted without asking too.",
+   "answer": false,
+   "why": "Edits are auto-accepted. Bash commands still need approval."
+  },
+  {
+   "type": "recall",
+   "q": "Which keys or flags continue an old session?",
+   "model": "The flags --resume (pick a session) and --continue (the latest one).",
+   "why": "Compare with the model answer."
+  },
+  {
+   "type": "mc",
+   "q": "You want to run a command and have Claude see its output. What do you type?",
+   "options": [
+    "# then the command",
+    "! then the command",
+    "/ then the command",
+    "Nothing"
+   ],
+   "answer": 1,
+   "why": "The exclamation mark drops to bash mode, and the output goes into context."
+  },
+  {
+   "type": "mc",
+   "q": "From Part 8: which level can a user not override?",
+   "options": [
+    "Company block",
+    "Personal note",
+    "Local file",
+    "Theme"
+   ],
+   "answer": 0,
+   "why": "Company-level blocks cannot be overridden.",
+   "review": "Part 8"
+  },
+  {
+   "type": "mc",
+   "q": "From Part 7: what should you keep CLAUDE.md?",
+   "options": [
+    "As short as possible",
+    "As long as possible",
+    "Empty",
+    "Secret"
+   ],
+   "answer": 0,
+   "why": "Long files waste context.",
+   "review": "Part 7"
+  }
+ ]
+}

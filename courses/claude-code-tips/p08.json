@@ -1,0 +1,136 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A question first",
+   "bullets": [
+    "One person sets up the tools well. How do the other nine get it for free?"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Slash command",
+   "def": "A saved prompt you run with a / name. Keep it in a commands folder, in your home folder or in the project.",
+   "note": "Anthropic uses one to label GitHub issues automatically."
+  },
+  {
+   "t": "flow",
+   "title": "Three levels of settings",
+   "items": [
+    "Enterprise: set for the whole company",
+    "Project: for one code folder",
+    "User: just for you"
+   ],
+   "caption": "The same idea works for slash commands, permissions and MCP servers."
+  },
+  {
+   "t": "key",
+   "term": "Permission rule",
+   "def": "A rule that allows or blocks an action.",
+   "note": "Allow a test command for everyone. Block a web address that must never be fetched. Employees cannot override the block."
+  },
+  {
+   "t": "text",
+   "title": "Share MCP servers",
+   "bullets": [
+    "Put an MCP file in the project.",
+    "Anyone who starts Claude there is asked to install them.",
+    "Anthropic shares a Puppeteer server this way for end-to-end tests."
+   ]
+  },
+  {
+   "t": "text",
+   "title": "Look at what is loaded",
+   "bullets": [
+    "Type /memory to see the memory files Claude reads.",
+    "You can edit them from there."
+   ]
+  },
+  {
+   "t": "example",
+   "title": "Where to start",
+   "problem": "You are not sure which level to use.",
+   "steps": [
+    "Pick shared project context.",
+    "Write it once.",
+    "Everyone on the team gains."
+   ],
+   "answer": "The talk: this gives a network effect. Each small effort helps everyone."
+  },
+  {
+   "t": "think",
+   "q": "Why block a URL at company level instead of asking each person?",
+   "a": "A company rule cannot be changed by one person, so it keeps the code safe."
+  }
+ ],
+ "summary": [
+  "Slash commands are saved prompts you can share.",
+  "Settings work at three levels: company, project, user.",
+  "Permission rules can allow or block, and a company block cannot be overridden.",
+  "Start with shared project context."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What is a slash command?",
+   "options": [
+    "A saved prompt run with a / name",
+    "A virus",
+    "A folder",
+    "A theme"
+   ],
+   "answer": 0,
+   "why": "It is a saved prompt, kept in a commands folder."
+  },
+  {
+   "type": "tf",
+   "q": "An employee can override a company-level block on a web address.",
+   "answer": false,
+   "why": "The talk says it cannot be overridden."
+  },
+  {
+   "type": "recall",
+   "q": "Name the three levels of settings.",
+   "model": "Enterprise (company), project (one code folder) and user (just you).",
+   "why": "Compare with the model answer."
+  },
+  {
+   "type": "mc",
+   "q": "Where do you start if you are unsure?",
+   "options": [
+    "Enterprise only",
+    "Shared project context",
+    "Personal notes only",
+    "Nowhere"
+   ],
+   "answer": 1,
+   "why": "Write once, share with all: the network effect."
+  },
+  {
+   "type": "mc",
+   "q": "From Part 7: which file is read at the start of every session?",
+   "options": [
+    "CLAUDE.md",
+    "A theme file",
+    "A log",
+    "A photo"
+   ],
+   "answer": 0,
+   "why": "CLAUDE.md goes into the first message.",
+   "review": "Part 7"
+  },
+  {
+   "type": "mc",
+   "q": "From Part 2: what does the allowed-tools list do?",
+   "options": [
+    "Skips repeated questions for chosen actions",
+    "Shuts Claude down",
+    "Deletes files",
+    "Picks a theme"
+   ],
+   "answer": 0,
+   "why": "Chosen actions run without asking.",
+   "review": "Part 2"
+  }
+ ]
+}

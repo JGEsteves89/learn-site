@@ -1,0 +1,142 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A question first",
+   "bullets": [
+    "You ask for a web page from a design picture. The first try is close but not right.",
+    "What happens if it can look at its own result and try again?"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Feedback loop",
+   "def": "Claude does the work, checks the result with a tool, and fixes what is wrong. It repeats this.",
+   "note": "The talk: two or three rounds often get it almost perfect."
+  },
+  {
+   "t": "flow",
+   "title": "The loop",
+   "items": [
+    "Build the page",
+    "Take a screenshot (or run the tests)",
+    "Compare with the goal",
+    "Fix and repeat"
+   ],
+   "caption": "Give Claude a way to see its result and it improves by itself."
+  },
+  {
+   "t": "text",
+   "title": "Tools that give feedback",
+   "bullets": [
+    "Unit tests (small automatic checks of code)",
+    "Screenshots with Puppeteer (a tool that controls a browser)",
+    "Screenshots of the iOS simulator"
+   ]
+  },
+  {
+   "t": "text",
+   "title": "Images work too",
+   "bullets": [
+    "Claude Code accepts images.",
+    "You can drag and drop one, give a file path or paste it.",
+    "The speaker gives a design mock and asks it to build it."
+   ]
+  },
+  {
+   "t": "example",
+   "title": "Design to page",
+   "problem": "You have a mock of a web page.",
+   "steps": [
+    "Drag the mock into Claude Code.",
+    "Ask it to build the page and to compare screenshots with the mock.",
+    "Let it repeat two or three times."
+   ],
+   "answer": "Much closer to the mock than a single try."
+  },
+  {
+   "t": "think",
+   "q": "Which is better: one big try, or three tries with a check each time?",
+   "a": "Three tries with checks. Each check shows the mistakes, so each try is better."
+  },
+  {
+   "t": "text",
+   "title": "A common mistake",
+   "bullets": [
+    "Reviewing every small step yourself.",
+    "First give it a way to check.",
+    "Then review the result."
+   ]
+  }
+ ],
+ "summary": [
+  "Give Claude a way to check its work: tests or screenshots.",
+  "With feedback it fixes itself and repeats.",
+  "Two or three rounds often reach a near perfect result.",
+  "It can read images: drag, path or paste."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What makes the result much better, according to the talk?",
+   "options": [
+    "A longer prompt",
+    "A way to check and repeat",
+    "A bigger screen",
+    "Fewer files"
+   ],
+   "answer": 1,
+   "why": "A feedback loop lets it find and fix its own mistakes."
+  },
+  {
+   "type": "tf",
+   "q": "Claude Code can only read text, not pictures.",
+   "answer": false,
+   "why": "It is fully multimodal: you can drag in an image, give a path or paste it."
+  },
+  {
+   "type": "recall",
+   "q": "Describe the feedback loop in four short steps.",
+   "model": "Build, check with a tool such as tests or a screenshot, compare with the goal, fix and repeat.",
+   "why": "Compare with the model answer."
+  },
+  {
+   "type": "mc",
+   "q": "You build a web page from a design. Which setup helps most?",
+   "options": [
+    "Only a text prompt",
+    "A mock plus a browser screenshot tool",
+    "No tools",
+    "A bigger mock"
+   ],
+   "answer": 1,
+   "why": "The screenshot lets Claude compare with the mock and iterate."
+  },
+  {
+   "type": "mc",
+   "q": "From Part 3: which kind of file shows why code changed over time?",
+   "options": [
+    "Git history",
+    "A screenshot",
+    "A theme",
+    "A setup file"
+   ],
+   "answer": 0,
+   "why": "Git history records who changed what and why.",
+   "review": "Part 3"
+  },
+  {
+   "type": "mc",
+   "q": "From Part 5: how do you teach Claude a new tool?",
+   "options": [
+    "Tell it, and let it read --help",
+    "Delete the tool",
+    "Send an email",
+    "Ignore it"
+   ],
+   "answer": 0,
+   "why": "Tell it about the tool and let it read the help text.",
+   "review": "Part 5"
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A question first",
+   "bullets": [
+    "What if you could call Claude from a script, like any other command?"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "SDK / -p flag",
+   "def": "If you start Claude with -p, you give it a prompt and get an answer, with no chat. The talk says this is the same SDK that Claude Code itself uses.",
+   "note": "SDK means a kit for building on top of a program."
+  },
+  {
+   "t": "text",
+   "title": "What you can set",
+   "bullets": [
+    "The prompt",
+    "Which tools it may use, including exact bash commands",
+    "The output format: plain text, JSON or streaming JSON"
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "A Unix style pipe",
+   "items": [
+    "Take data (git status, a log, a Sentry result)",
+    "Pipe it into Claude with a prompt",
+    "Use another tool such as jq to pick the answer"
+   ],
+   "caption": "It is like a super smart Unix tool: you can pipe into it and out of it."
+  },
+  {
+   "t": "text",
+   "title": "Real uses at Anthropic",
+   "bullets": [
+    "In CI (the automatic checks that run for each change).",
+    "In incident response.",
+    "In many other pipelines."
+   ]
+  },
+  {
+   "t": "example",
+   "title": "Read a big log",
+   "problem": "You have a giant log file in cloud storage.",
+   "steps": [
+    "Download it as text and pipe it in.",
+    "Ask: what is interesting in this log?",
+    "Use JSON output to read the answer in a script."
+   ],
+   "answer": "A summary of a log that nobody wants to read by hand."
+  },
+  {
+   "t": "think",
+   "q": "What is new about this compared with an old script?",
+   "a": "The tool can understand text, not only match patterns."
+  },
+  {
+   "t": "text",
+   "title": "A common mistake",
+   "bullets": [
+    "Using it only as a chat.",
+    "It can also be a part of automatic jobs.",
+    "The talk says we have barely scratched the surface."
+   ]
+  }
+ ],
+ "summary": [
+  "The -p flag turns Claude into a command with a prompt in and an answer out.",
+  "You can allow tools and pick the output format.",
+  "You can pipe data in and out.",
+  "It is used in CI and incident response."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What does the -p flag do?",
+   "options": [
+    "Prints the page",
+    "Runs Claude with one prompt and returns the answer",
+    "Pauses Claude",
+    "Plays a sound"
+   ],
+   "answer": 1,
+   "why": "It is the non-chat way, and the same SDK that Claude Code uses."
+  },
+  {
+   "type": "tf",
+   "q": "The talk says output can be JSON.",
+   "answer": true,
+   "why": "JSON and streaming JSON are named."
+  },
+  {
+   "type": "recall",
+   "q": "Give one example of piping data into Claude.",
+   "model": "For example: pipe git status, a large log, or data from the Sentry command line tool into Claude, then ask for what matters.",
+   "why": "Compare with the model answer."
+  },
+  {
+   "type": "mc",
+   "q": "Where does Anthropic use it?",
+   "options": [
+    "Only for chat",
+    "In CI and incident response",
+    "Only on phones",
+    "Nowhere"
+   ],
+   "answer": 1,
+   "why": "The talk names CI, incident response and other pipelines."
+  },
+  {
+   "type": "mc",
+   "q": "From Part 9: which key safely stops Claude?",
+   "options": [
+    "Escape",
+    "Delete",
+    "Tab",
+    "Home"
+   ],
+   "answer": 0,
+   "why": "Escape is always safe.",
+   "review": "Part 9"
+  },
+  {
+   "type": "mc",
+   "q": "From Part 5: what is MCP?",
+   "options": [
+    "A way to connect tools to the AI helper",
+    "A kind of keyboard",
+    "A theme",
+    "A virus"
+   ],
+   "answer": 0,
+   "why": "It connects extra tools and services.",
+   "review": "Part 5"
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A question first",
+   "bullets": [
+    "Your team has its own command line tool. Claude Code has never seen it.",
+    "How can it learn to use it?"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Command line tool",
+   "def": "A program you run by typing its name in the terminal.",
+   "note": "Example: a tool your team made to read test results."
+  },
+  {
+   "t": "text",
+   "title": "Way 1: tell it",
+   "bullets": [
+    "Say: use this tool to do the job.",
+    "Tell it to run the tool with --help to learn how it works.",
+    "This is simple and quick."
+   ]
+  },
+  {
+   "t": "key",
+   "term": "MCP",
+   "def": "A standard way to connect tools and services to an AI helper.",
+   "note": "In the talk: add the MCP tool, tell Claude how to use it, and it starts using it."
+  },
+  {
+   "t": "flow",
+   "title": "Make it last",
+   "items": [
+    "You teach a tool once",
+    "You write it in the CLAUDE.md file",
+    "Every future session remembers it"
+   ],
+   "caption": "CLAUDE.md is a notes file that Claude reads at the start. Part 7 covers it."
+  },
+  {
+   "t": "example",
+   "title": "Teach a new tool",
+   "problem": "Your team has a tool called report. Claude has never seen it.",
+   "steps": [
+    "Say: use the report tool to list failing tests. Run report --help first.",
+    "It reads the help text and learns the options.",
+    "If you use it often, add a note about it to CLAUDE.md."
+   ],
+   "answer": "Claude can now use your tool, in this and later sessions."
+  },
+  {
+   "t": "think",
+   "q": "Why give Claude all the tools your team already uses?",
+   "a": "Then it can do the same work as a team member: look things up, run checks and act for you."
+  },
+  {
+   "t": "text",
+   "title": "A common mistake",
+   "bullets": [
+    "Thinking it only knows built-in tools.",
+    "You can add your own.",
+    "This is where it starts to shine."
+   ]
+  }
+ ],
+ "summary": [
+  "Tell it about a command line tool and let it read --help.",
+  "MCP connects other tools and services.",
+  "Write common tools in CLAUDE.md so it remembers them.",
+  "Give it the tools your team already uses."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "How can Claude learn a new command line tool quickly?",
+   "options": [
+    "It cannot",
+    "Tell it to read the tool's --help",
+    "Reinstall it",
+    "Restart the computer"
+   ],
+   "answer": 1,
+   "why": "The talk suggests telling it to use --help to learn the tool."
+  },
+  {
+   "type": "tf",
+   "q": "MCP is a way to connect extra tools to Claude Code.",
+   "answer": true,
+   "why": "Yes. You add an MCP tool and tell Claude how to use it."
+  },
+  {
+   "type": "recall",
+   "q": "How do you make Claude remember a tool for future sessions?",
+   "model": "Write it in the CLAUDE.md file, because it is read at the start of every session.",
+   "why": "Compare with the model answer."
+  },
+  {
+   "type": "mc",
+   "q": "Your team uses a special tool every day. What is the best step?",
+   "options": [
+    "Do all that work by hand",
+    "Teach Claude the tool and note it in CLAUDE.md",
+    "Never use Claude Code",
+    "Ask for a plan only"
+   ],
+   "answer": 1,
+   "why": "Teaching and noting the tool lets Claude use it for you every time."
+  },
+  {
+   "type": "mc",
+   "q": "From Part 4: what should you ask before a large feature?",
+   "options": [
+    "For code at once",
+    "For a plan and approval",
+    "For a commit",
+    "For a screenshot"
+   ],
+   "answer": 1,
+   "why": "Plan first, then code.",
+   "review": "Part 4"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "claude-code-tips",
+ "title": "Claude Code: tips from its creator",
+ "description": "12 short parts from a talk by Boris, who created Claude Code at Anthropic: setup, questions, plans, tools, feedback, CLAUDE.md, team sharing, shortcuts, scripts and parallel work.",
+ "note": "Based on a 2025 talk (Code with Claude, Anthropic). Some commands and keys may have changed since, so check the official docs. Facts marked as from the talk are the speaker's own words.",
+ "parts": [
+  {
+   "id": "p01",
+   "title": "What Claude Code is",
+   "goal": "Why it is different from autocomplete tools"
+  },
+  {
+   "id": "p02",
+   "title": "First-day setup",
+   "goal": "The few steps to set up before you start"
+  },
+  {
+   "id": "p03",
+   "title": "Start with questions about your code",
+   "goal": "Why asking questions is the best first use"
+  },
+  {
+   "id": "p04",
+   "title": "Edit code: plan first",
+   "goal": "How to let it write code without surprises"
+  },
+  {
+   "id": "p05",
+   "title": "Plug in your own tools",
+   "goal": "How to teach it the tools your team uses"
+  },
+  {
+   "id": "p06",
+   "title": "Let it check its own work",
+   "goal": "Why feedback makes the result much better"
+  },
+  {
+   "id": "p07",
+   "title": "Give it context: CLAUDE.md",
+   "goal": "How a notes file makes Claude smarter"
+  },
+  {
+   "id": "p08",
+   "title": "Share setup with the team",
+   "goal": "Commands, settings and rules that everyone uses"
+  },
+  {
+   "id": "p09",
+   "title": "Keys and shortcuts",
+   "goal": "Small controls that save time"
+  },
+  {
+   "id": "p10",
+   "title": "Use it in scripts: the SDK",
+   "goal": "Run Claude Code as a tool inside other programs"
+  },
+  {
+   "id": "p11",
+   "title": "Parallel work and the Q&A",
+   "goal": "Many sessions at once, plus answers from the talk"
+  },
+  {
+   "id": "p12",
+   "title": "Put it all together",
+   "goal": "A first-week plan"
+  }
+ ],
+ "sources": [
+  {
+   "title": "The talk by Boris (X post)",
+   "url": "https://x.com/AnatoliKopadze/status/2122348438603825649"
+  },
+  {
+   "title": "Anthropic: Claude Code best practices",
+   "url": "https://www.anthropic.com/engineering/claude-code-best-practices"
+  },
+  {
+   "title": "Claude Code overview",
+   "url": "https://docs.claude.com/en/docs/claude-code/overview"
+  },
+  {
+   "title": "Claude Code memory (CLAUDE.md)",
+   "url": "https://docs.claude.com/en/docs/claude-code/memory"
+  },
+  {
+   "title": "Claude Code and MCP",
+   "url": "https://docs.claude.com/en/docs/claude-code/mcp"
+  },
+  {
+   "title": "Slash commands",
+   "url": "https://docs.claude.com/en/docs/claude-code/slash-commands"
+  },
+  {
+   "title": "CLI reference (flags such as -p, --resume, --continue)",
+   "url": "https://docs.claude.com/en/docs/claude-code/cli-reference"
+  },
+  {
+   "title": "Interactive mode (keys and shortcuts)",
+   "url": "https://docs.claude.com/en/docs/claude-code/interactive-mode"
+  },
+  {
+   "title": "Run Claude Code programmatically",
+   "url": "https://docs.claude.com/en/docs/claude-code/headless"
+  }
+ ]
+}

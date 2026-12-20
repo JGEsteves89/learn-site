@@ -1,0 +1,125 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A question first",
+   "bullets": [
+    "You ask for a huge feature. It builds something that is not what you wanted.",
+    "What could you do before it writes any code?"
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "Claude Code's small set of tools",
+   "items": [
+    "Search files",
+    "Run commands (bash)",
+    "Edit files"
+   ],
+   "caption": "With only a few tools it can explore, think and then edit. You do not need to say which tool to use."
+  },
+  {
+   "t": "key",
+   "term": "Plan first",
+   "def": "Ask it to brainstorm, make a plan and ask you before it writes code.",
+   "note": "You do not need a special mode. Just ask in plain words."
+  },
+  {
+   "t": "example",
+   "title": "Plan before a big task",
+   "problem": "You want a large feature of about 3,000 lines.",
+   "steps": [
+    "Say: make a plan first and ask me before you write code.",
+    "Read the plan and fix wrong ideas.",
+    "Then say: go."
+   ],
+   "answer": "A wrong idea costs one sentence now, not 3,000 lines later."
+  },
+  {
+   "t": "key",
+   "term": "Commit, push, PR",
+   "def": "One short prompt: it makes a commit, pushes a branch and opens a pull request.",
+   "note": "It reads the history to copy your commit style. The model knows this: nothing special is written in its system prompt."
+  },
+  {
+   "t": "think",
+   "q": "A 3,000 line result is wrong. Which was cheaper: fixing the plan or fixing the code?",
+   "a": "The plan. Wrong code needs many changes. A wrong plan needs one sentence."
+  },
+  {
+   "t": "text",
+   "title": "A common mistake",
+   "bullets": [
+    "Giving a huge task with no plan, and hoping.",
+    "Sometimes it works first time.",
+    "Often it builds the wrong thing."
+   ]
+  },
+  {
+   "t": "text",
+   "title": "Habit",
+   "bullets": [
+    "Ask for ideas and a plan first.",
+    "Approve it.",
+    "Then let it edit."
+   ]
+  }
+ ],
+ "summary": [
+  "It uses a few tools: search, run commands, edit.",
+  "For big tasks ask for a plan and approval before code.",
+  "You only need plain words, no special mode.",
+  "One short prompt can commit, push and open a pull request."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What is the best way to avoid the wrong result on a big task?",
+   "options": [
+    "Hope it is right",
+    "Ask for a plan and approval before code",
+    "Write all the code yourself",
+    "Use shorter files"
+   ],
+   "answer": 1,
+   "why": "A plan lets you fix the idea before any code exists."
+  },
+  {
+   "type": "tf",
+   "q": "You must use a special mode to ask for a plan.",
+   "answer": false,
+   "why": "The talk says you only ask in plain words, for example: before you write code, make a plan."
+  },
+  {
+   "type": "recall",
+   "q": "Name the three kinds of tool that Claude Code uses to work.",
+   "model": "Search files, run bash commands and edit files. It combines them by itself.",
+   "why": "Compare with the model answer."
+  },
+  {
+   "type": "mc",
+   "q": "What does the commit push PR prompt do?",
+   "options": [
+    "Deletes the branch",
+    "Commits, pushes and opens a pull request",
+    "Only shows the log",
+    "Only edits the file"
+   ],
+   "answer": 1,
+   "why": "It makes the commit, pushes a branch and opens a pull request for you."
+  },
+  {
+   "type": "mc",
+   "q": "From Part 3: what should you do first with a new tool?",
+   "options": [
+    "Ask questions about the code",
+    "Edit a big feature",
+    "Skip learning it",
+    "Build a pipeline"
+   ],
+   "answer": 0,
+   "why": "Questions teach you the limits before you give it edit work.",
+   "review": "Part 3"
+  }
+ ]
+}

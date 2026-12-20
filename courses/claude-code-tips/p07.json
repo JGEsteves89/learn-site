@@ -1,0 +1,132 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A question first",
+   "bullets": [
+    "You know your project well: the commands, the style, the key files.",
+    "Claude starts every session knowing none of it. How do you fix that?"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "CLAUDE.md",
+   "def": "A special notes file. Claude reads it at the start of every session.",
+   "note": "The first message of the session includes it."
+  },
+  {
+   "t": "text",
+   "title": "Where it can live",
+   "bullets": [
+    "In the project folder, where you start Claude: check it in, so the team shares it.",
+    "A local version, just for you: do not check it in.",
+    "In nested folders: pulled in when Claude works there."
+   ]
+  },
+  {
+   "t": "text",
+   "title": "What to put in it",
+   "bullets": [
+    "Common commands to run",
+    "Style rules",
+    "Important files and big design decisions"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Keep it short",
+   "def": "A long file uses up space in the context (the amount of text Claude can hold at once) and helps less.",
+   "note": "The talk: keep it as short as you can."
+  },
+  {
+   "t": "flow",
+   "title": "More context, better choices",
+   "items": [
+    "You give notes and tools",
+    "Claude knows your system",
+    "It makes smarter decisions"
+   ],
+   "caption": "You hold a lot of history in your head. Notes pass some of it on."
+  },
+  {
+   "t": "example",
+   "title": "Write a short CLAUDE.md",
+   "problem": "A new project. What goes in?",
+   "steps": [
+    "Command to run the tests.",
+    "Two style rules.",
+    "The three most important files."
+   ],
+   "answer": "About ten lines. Enough to help, short enough to read every time."
+  },
+  {
+   "t": "think",
+   "q": "Why share the project file but not the local one?",
+   "a": "The project one helps everyone, so write once and share. The local one holds personal choices."
+  }
+ ],
+ "summary": [
+  "CLAUDE.md is read at the start of every session.",
+  "Put it in the project to share, or locally for yourself.",
+  "Nested folders can have their own file.",
+  "Keep it short and useful."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "When is CLAUDE.md read?",
+   "options": [
+    "Only when you ask",
+    "At the start of every session",
+    "Once a year",
+    "Only on GitHub"
+   ],
+   "answer": 1,
+   "why": "It goes into the first message of each session."
+  },
+  {
+   "type": "tf",
+   "q": "A long CLAUDE.md is always better.",
+   "answer": false,
+   "why": "It uses a lot of context. Keep it short."
+  },
+  {
+   "type": "recall",
+   "q": "What kinds of things belong in CLAUDE.md?",
+   "model": "Common commands, style rules, important files and architecture decisions. Anything needed to work in the code.",
+   "why": "Compare with the model answer."
+  },
+  {
+   "type": "mc",
+   "q": "Which file do you not check into source control?",
+   "options": [
+    "Project CLAUDE.md",
+    "Local CLAUDE.md",
+    "Shared MCP file",
+    "Team commands"
+   ],
+   "answer": 1,
+   "why": "The local file is personal. The project file is shared."
+  },
+  {
+   "type": "mc",
+   "q": "From Part 6: what makes Claude fix its own mistakes?",
+   "options": [
+    "A feedback loop",
+    "A shorter file",
+    "A dark theme",
+    "Dictation"
+   ],
+   "answer": 0,
+   "why": "A check such as tests or a screenshot, repeated.",
+   "review": "Part 6"
+  },
+  {
+   "type": "recall",
+   "q": "From Part 4: why ask for a plan before a big feature?",
+   "model": "A wrong idea is cheap to fix in the plan, but expensive to fix after thousands of lines of code.",
+   "why": "Compare with the model answer.",
+   "review": "Part 4"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "A question first",
+   "bullets": [
+    "You have a new project and Claude Code. In what order do you use what you learned?"
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "A first-week path",
+   "items": [
+    "Day 1: set up, then ask questions about the code",
+    "Day 2: plans, then small edits",
+    "Day 3: add your tools and CLAUDE.md",
+    "Day 4: tests and screenshots as feedback",
+    "Day 5: share setup with the team"
+   ],
+   "caption": "Start safe, then add power."
+  },
+  {
+   "t": "text",
+   "title": "Habits that matter",
+   "bullets": [
+    "Questions before edits.",
+    "Plan before big code.",
+    "Give it a way to check."
+   ]
+  },
+  {
+   "t": "text",
+   "title": "Habits for the team",
+   "bullets": [
+    "Short CLAUDE.md.",
+    "Shared slash commands and MCP file.",
+    "Shared permission rules."
+   ]
+  },
+  {
+   "t": "example",
+   "title": "Pick the right tool",
+   "problem": "Task: weekly summary of what you shipped.",
+   "steps": [
+    "Use Part 3: ask it to read git history.",
+    "Use Part 10: save it as a script with -p.",
+    "Use Part 8: share as a slash command."
+   ],
+   "answer": "One idea, three ways to use it."
+  },
+  {
+   "t": "think",
+   "q": "Which single tip would help your own work most, and why?",
+   "a": "Your answer. A good one names the tip and the job where it would save time."
+  },
+  {
+   "t": "text",
+   "title": "What this course came from",
+   "bullets": [
+    "The talk by Boris at Anthropic's Code with Claude event, 2025.",
+    "Some details may have changed since then.",
+    "Check the official docs for the newest steps."
+   ]
+  },
+  {
+   "t": "text",
+   "title": "Next step",
+   "bullets": [
+    "Install Claude Code.",
+    "Start with questions about a project you know.",
+    "Then try one new habit each week."
+   ]
+  }
+ ],
+ "summary": [
+  "Questions first, then plans, then edits.",
+  "Give it tools, notes (CLAUDE.md) and a way to check.",
+  "Share setup with the team.",
+  "Check the official docs: details change."
+ ],
+ "test": [
+  {
+   "type": "recall",
+   "q": "In what order would you use these ideas in the first week?",
+   "model": "Set up, ask questions about the code, plan then edit, add your tools and CLAUDE.md, add feedback with tests or screenshots, then share setup with the team.",
+   "why": "Compare with the model answer."
+  },
+  {
+   "type": "mc",
+   "q": "Which habit prevents the wrong big result?",
+   "options": [
+    "Plan before code",
+    "Longer prompts only",
+    "No tools",
+    "Skipping tests"
+   ],
+   "answer": 0,
+   "why": "A plan lets you fix the idea before the code exists.",
+   "review": "Part 4"
+  },
+  {
+   "type": "mc",
+   "q": "Which makes Claude improve its own result?",
+   "options": [
+    "A feedback loop",
+    "A theme",
+    "Dictation",
+    "A shorter name"
+   ],
+   "answer": 0,
+   "why": "Tests or screenshots, repeated.",
+   "review": "Part 6"
+  },
+  {
+   "type": "tf",
+   "q": "A long CLAUDE.md is the best way to give context.",
+   "answer": false,
+   "why": "Keep it short.",
+   "review": "Part 7"
+  },
+  {
+   "type": "mc",
+   "q": "You want to run Claude in an automatic job. Use...",
+   "options": [
+    "The -p flag",
+    "Shift+Tab",
+    "Escape",
+    "A theme"
+   ],
+   "answer": 0,
+   "why": "The -p flag gives a prompt in and an answer out.",
+   "review": "Part 10"
+  },
+  {
+   "type": "recall",
+   "q": "Name one rule that a company can set that employees cannot change.",
+   "model": "A block on a web address that Claude must never fetch, set in the enterprise settings.",
+   "why": "Compare with the model answer.",
+   "review": "Part 8"
+  }
+ ]
+}
