@@ -51,7 +51,14 @@
   {
    "t": "think",
    "q": "What is the worst way to end a good talk?",
-   "a": "'Great, I will get back to you.' It leaves everything open. Ask for a next step before you leave."
+   "options": [
+    "\"Can we meet Tuesday to look at a draft?\"",
+    "\"Great, I will get back to you.\"",
+    "\"Who else should I talk to?\"",
+    "\"Would you join a paid trial?\""
+   ],
+   "answer": 1,
+   "why": "It leaves everything open. Ask for a next step before you leave."
   },
   {
    "t": "text",
@@ -82,16 +89,28 @@
    "why": "Money is the strongest commitment."
   },
   {
-   "type": "tf",
-   "q": "A kind person who says 'send me details' has advanced.",
-   "answer": false,
-   "why": "It costs them nothing. It may be a zombie lead."
+   "type": "mc",
+   "q": "A kind person says \"Send me details.\" Have they moved forward?",
+   "options": [
+    "Yes: asking for details is a purchase",
+    "Not really: it costs them nothing",
+    "Yes: kind people always follow through",
+    "Yes: it counts as money"
+   ],
+   "answer": 1,
+   "why": "It may be a zombie lead."
   },
   {
-   "type": "recall",
-   "q": "Name the three kinds of currency.",
-   "model": "Time, reputation and money.",
-   "why": "Time, reputation and money."
+   "type": "mc",
+   "q": "What are the three kinds of real commitment?",
+   "options": [
+    "Time, reputation and money",
+    "Likes, praise and smiles",
+    "Ideas, opinions and advice",
+    "Emails, names and logos"
+   ],
+   "answer": 0,
+   "why": "Each one costs the person something."
   },
   {
    "type": "mc",
@@ -119,10 +138,16 @@
    "review": "Part 3"
   },
   {
-   "type": "recall",
-   "q": "What is a zombie lead and how do you avoid it?",
-   "model": "A person with kind words and no step. Avoid by asking each time for a real step: time, intro or money.",
-   "why": "A person with kind words and no step. Avoid by asking each time for a real step: time, intro or money."
+   "type": "mc",
+   "q": "What is a zombie lead, and how do you avoid it?",
+   "options": [
+    "Someone with kind words but no step: ask each time for a real step",
+    "A customer who pays late: charge them up front",
+    "Someone who never answers: send more emails",
+    "A person who dislikes the idea: stop talking to them"
+   ],
+   "answer": 0,
+   "why": "A real step is time, an introduction or money."
   }
  ]
 }

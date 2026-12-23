@@ -57,7 +57,14 @@
   {
    "t": "think",
    "q": "Why review with another person?",
-   "a": "Others notice what you missed and stop you from hearing only what you hoped for."
+   "options": [
+    "They notice what you missed and what you only hoped to hear",
+    "They can promise the sale",
+    "They remove the need for notes",
+    "They will always agree with you"
+   ],
+   "answer": 0,
+   "why": "A second view corrects your bias."
   },
   {
    "t": "text",
@@ -88,16 +95,28 @@
    "why": "Memory fades fast."
   },
   {
-   "type": "tf",
-   "q": "You can trust your memory after ten talks.",
-   "answer": false,
-   "why": "You keep the pleasant ones. Write them down."
+   "type": "mc",
+   "q": "Can you trust your memory after ten talks?",
+   "options": [
+    "No: you tend to keep the pleasant parts, so write them down",
+    "Yes: after ten talks memory is sharper",
+    "Yes: the important things are never lost",
+    "No: record nothing and just build"
+   ],
+   "answer": 0,
+   "why": "Notes keep the unpleasant facts too."
   },
   {
-   "type": "recall",
-   "q": "What do you note after a talk?",
-   "model": "Facts and numbers, strong quotes, and the next steps or commitments.",
-   "why": "Facts and numbers, strong quotes, and the next steps or commitments."
+   "type": "mc",
+   "q": "What should your notes hold?",
+   "options": [
+    "Only the nice things they said",
+    "What you told them about your idea",
+    "Facts, strong quotes and next steps",
+    "How long the coffee took"
+   ],
+   "answer": 2,
+   "why": "Those are what you decide from."
   },
   {
    "type": "mc",
@@ -125,10 +144,16 @@
    "review": "Part 9"
   },
   {
-   "type": "recall",
-   "q": "Why repeat the cycle?",
-   "model": "Each round teaches you which question to ask next and reduces the risk before you build.",
-   "why": "Each round teaches you which question to ask next and reduces the risk before you build."
+   "type": "mc",
+   "q": "Why repeat the learning cycle?",
+   "options": [
+    "Each round shows what to ask next and lowers risk",
+    "It makes people like the idea more",
+    "It replaces the need to decide",
+    "It keeps the same questions forever"
+   ],
+   "answer": 0,
+   "why": "You learn before you build."
   }
  ]
 }

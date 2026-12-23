@@ -50,7 +50,14 @@
   {
    "t": "think",
    "q": "What do you ask when someone says 'It is a nightmare'?",
-   "a": "'Why? What happened last time?' Strong words point to the real problem. Dig there."
+   "options": [
+    "\"So would you pay to stop it?\"",
+    "\"Would my app help with that?\"",
+    "\"Why? What happened the last time?\"",
+    "\"Yes, that sounds awful. Next question.\""
+   ],
+   "answer": 2,
+   "why": "Strong words point to the real problem. Dig there."
   },
   {
    "t": "text",
@@ -81,10 +88,16 @@
    "why": "Real, past, specific."
   },
   {
-   "type": "recall",
-   "q": "List three good questions to find a real problem.",
-   "model": "Talk me through the last time. What else have you tried? How much did it cost you?",
-   "why": "Talk me through the last time. What else have you tried? How much did it cost you?"
+   "type": "mc",
+   "q": "Which question helps find a real problem?",
+   "options": [
+    "\"Would you like it fixed?\"",
+    "\"Do you think it is annoying?\"",
+    "\"Would you buy a fix?\"",
+    "\"What else have you tried?\""
+   ],
+   "answer": 3,
+   "why": "It asks about real past action."
   },
   {
    "type": "mc",
@@ -99,10 +112,16 @@
    "why": "Strong words show where the pain is."
   },
   {
-   "type": "tf",
-   "q": "You should read your list of questions in strict order.",
-   "answer": false,
-   "why": "Follow what you hear and dig deeper."
+   "type": "mc",
+   "q": "How should you use your list of questions?",
+   "options": [
+    "Read every question in strict order",
+    "Stop after your first question",
+    "Skip anything that sounds emotional",
+    "Follow what you hear and dig deeper"
+   ],
+   "answer": 3,
+   "why": "The list is a guide, not a script."
   },
   {
    "type": "mc",
@@ -118,10 +137,16 @@
    "review": "Part 4"
   },
   {
-   "type": "recall",
-   "q": "Why ask 'What else have you tried?'",
-   "model": "It shows if they really look for a solution. People with real pain try things, even bad ones. No attempts means weak pain.",
-   "why": "It shows if they really look for a solution. People with real pain try things, even bad ones. No attempts means weak pain."
+   "type": "mc",
+   "q": "Why ask what else they have tried?",
+   "options": [
+    "People with real pain try things, even bad ones",
+    "It shows which rival to copy first",
+    "It proves they will buy from you",
+    "It keeps the talk from running long"
+   ],
+   "answer": 0,
+   "why": "No attempts usually means weak pain."
   }
  ]
 }

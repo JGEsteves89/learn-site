@@ -53,7 +53,14 @@
   {
    "t": "think",
    "q": "Why does 'I need advice' work better than 'I have a product'?",
-   "a": "People like to help with advice. A product asks them to buy."
+   "options": [
+    "Advice is always paid",
+    "People like giving advice; a product asks them to buy",
+    "People are obliged to answer requests for advice",
+    "It lets you skip the questions"
+   ],
+   "answer": 1,
+   "why": "Asking for advice feels safe."
   },
   {
    "t": "text",
@@ -84,16 +91,28 @@
    "why": "Clear, small and honest."
   },
   {
-   "type": "tf",
-   "q": "You need famous contacts before you start.",
-   "answer": false,
-   "why": "Start with people close to you and ask for intros."
+   "type": "mc",
+   "q": "Do you need famous contacts to start?",
+   "options": [
+    "No: start with people near you and ask for introductions",
+    "Yes: without fame nobody answers",
+    "Yes: buy a list of names first",
+    "No: you do not need to talk to anyone"
+   ],
+   "answer": 0,
+   "why": "Warm paths come first."
   },
   {
-   "type": "recall",
-   "q": "Name two ways to find people to talk to.",
-   "model": "Ask friends and old colleagues for intros. Go to places or groups where customers are.",
-   "why": "Ask friends and old colleagues for intros. Go to places or groups where customers are."
+   "type": "mc",
+   "q": "Which is a good way to find people to talk to?",
+   "options": [
+    "Ask friends for introductions, and go where customers are",
+    "Wait for customers to find you",
+    "Only post ads and count clicks",
+    "Ask your own team to pretend"
+   ],
+   "answer": 0,
+   "why": "Both put you in front of real people."
   },
   {
    "type": "mc",
@@ -121,10 +140,16 @@
    "review": "Part 9"
   },
   {
-   "type": "recall",
-   "q": "Why say 'this is not a sales call'?",
-   "model": "It lowers the fear that you will sell, so the person relaxes and agrees to talk.",
-   "why": "It lowers the fear that you will sell, so the person relaxes and agrees to talk."
+   "type": "mc",
+   "q": "Why say \"this is not a sales call\"?",
+   "options": [
+    "It lets you sell more later in the same talk",
+    "It lowers the fear of being sold to, so they relax",
+    "It is required before any phone call",
+    "It makes the talk count as money"
+   ],
+   "answer": 1,
+   "why": "People agree to talk more easily."
   }
  ]
 }

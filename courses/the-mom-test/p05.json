@@ -49,7 +49,14 @@
   {
    "t": "think",
    "q": "Why not just build everything people ask for?",
-   "a": "You build a messy product. And people often ask for things they would never use."
+   "options": [
+    "People stop asking for anything",
+    "Every request then costs nothing",
+    "You get a messy product with things nobody uses",
+    "The real problems solve themselves"
+   ],
+   "answer": 2,
+   "why": "People often ask for things they would never use."
   },
   {
    "t": "text",
@@ -80,16 +87,28 @@
    "why": "Find the problem under the idea."
   },
   {
-   "type": "tf",
-   "q": "A request is the best description of the real problem.",
-   "answer": false,
-   "why": "It is a guess at a solution. The problem is under it."
+   "type": "mc",
+   "q": "What is a feature request, really?",
+   "options": [
+    "The most exact picture of the problem",
+    "Always a waste of time",
+    "A guess at a solution, with the problem hiding under it",
+    "A firm promise to buy"
+   ],
+   "answer": 2,
+   "why": "Ask why they want it."
   },
   {
-   "type": "recall",
-   "q": "Give three questions that dig beneath a request.",
-   "model": "Why do you want that? How do you cope today? What does the problem cost you?",
-   "why": "Why do you want that? How do you cope today? What does the problem cost you?"
+   "type": "mc",
+   "q": "Which questions dig under a request?",
+   "options": [
+    "\"Do you like it? Will you use it? Will you tell friends?\"",
+    "\"Why do you want that? How do you cope today? What does it cost you?\"",
+    "\"What colour? Where on the screen? By when?\"",
+    "\"Is it a good idea? Would others agree? Are you sure?\""
+   ],
+   "answer": 1,
+   "why": "They move from the requested feature to the real problem."
   },
   {
    "type": "mc",
@@ -117,10 +136,16 @@
    "review": "Part 3"
   },
   {
-   "type": "recall",
-   "q": "Why is the problem more useful than the idea?",
-   "model": "The problem tells you what to solve and how much it matters. You can then find better solutions than the one they guessed.",
-   "why": "The problem tells you what to solve and how much it matters. You can then find better solutions than the one they guessed."
+   "type": "mc",
+   "q": "Why is the problem worth more than the requested idea?",
+   "options": [
+    "It removes the need to talk to more people",
+    "It shows what to solve and how much it matters",
+    "Customers never have useful ideas",
+    "It tells you which colour to use"
+   ],
+   "answer": 1,
+   "why": "You may find a better solution than the one they guessed."
   }
  ]
 }

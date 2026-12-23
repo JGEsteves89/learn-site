@@ -54,8 +54,15 @@
   },
   {
    "t": "think",
-   "q": "Can you think of a time when someone praised your work, but it did not go anywhere?",
-   "a": "That is the normal case. Praise is cheap. We want facts about what people did, not what they felt."
+   "q": "Someone praised your work warmly, but never used it. What is the best reading?",
+   "options": [
+    "The work was surely bad",
+    "The person had not understood any of it",
+    "Praise always takes years to turn into action",
+    "It was polite talk, with nothing behind it"
+   ],
+   "answer": 3,
+   "why": "Praise is cheap. Look at what people did, not what they said they felt."
   },
   {
    "t": "text",
@@ -86,10 +93,16 @@
    "why": "Kind people protect your feelings. That is why her praise tells you little."
   },
   {
-   "type": "tf",
-   "q": "If 10 friends say they like your idea, you have proof people will pay.",
-   "answer": false,
-   "why": "Praise costs nothing. Proof is someone paying, using, or giving time."
+   "type": "mc",
+   "q": "Ten friends say they love your idea. Is that proof people will pay?",
+   "options": [
+    "No: praise costs nothing",
+    "Yes, because ten is enough people",
+    "Yes, if they are close friends",
+    "Yes, if they sounded excited"
+   ],
+   "answer": 0,
+   "why": "Proof is someone paying, using or giving time."
   },
   {
    "type": "mc",
@@ -104,10 +117,16 @@
    "why": "Past facts show real need. The same question to more people gives more polite yes answers."
   },
   {
-   "type": "recall",
-   "q": "What is the Mom Test, in your own words?",
-   "model": "It is a way to ask questions so that even someone who wants to be kind cannot lie to you, because you ask about their real life, not about your idea.",
-   "why": "It is a way to ask questions so that even someone who wants to be kind cannot lie to you, because you ask about their real life, not about your idea."
+   "type": "mc",
+   "q": "What is the idea behind the Mom Test?",
+   "options": [
+    "Ask about their real life, so that even a kind person cannot mislead you",
+    "Test every idea on your mom first",
+    "Only talk to people who do not know you",
+    "Ask people to promise they will be honest"
+   ],
+   "answer": 0,
+   "why": "You ask about their life, not about your idea."
   },
   {
    "type": "mc",
@@ -122,10 +141,16 @@
    "why": "A question like 'Do you like my idea?' makes a polite answer the easy one. Fix the question."
   },
   {
-   "type": "recall",
-   "q": "Why does praise feel good but teach little?",
-   "model": "It makes you feel safe, but it gives no facts about what the person does, spends or wants. It does not change your plan.",
-   "why": "It makes you feel safe, but it gives no facts about what the person does, spends or wants. It does not change your plan."
+   "type": "mc",
+   "q": "Why does praise teach you so little?",
+   "options": [
+    "It always means the person is lying to hurt you",
+    "It makes people refuse to talk again",
+    "It gives no facts about what the person does or spends",
+    "It makes the product more expensive"
+   ],
+   "answer": 2,
+   "why": "Praise feels safe but does not change your plan."
   }
  ]
 }

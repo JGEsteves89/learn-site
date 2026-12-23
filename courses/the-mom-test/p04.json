@@ -47,8 +47,15 @@
   },
   {
    "t": "think",
-   "q": "What word in an answer warns you of fluff?",
-   "a": "Words like 'would', 'might', 'usually', 'always', 'will' are a warning. Ask for a real example."
+   "q": "Which words warn you that an answer is fluff?",
+   "options": [
+    "\"Would\", \"might\", \"usually\"",
+    "\"Yesterday\", \"paid\", \"tried\"",
+    "\"Last week\", \"called\", \"lost\"",
+    "\"Because\", \"then\", \"after\""
+   ],
+   "answer": 0,
+   "why": "These words warn you. Ask for a real example."
   },
   {
    "t": "text",
@@ -91,16 +98,28 @@
    "why": "'Would' is a guess about a future they cannot know."
   },
   {
-   "type": "tf",
-   "q": "'I will try it next week' is strong proof.",
-   "answer": false,
-   "why": "It costs nothing to say. Ask for a step now, like time or an intro."
+   "type": "mc",
+   "q": "Someone says \"I will try it next week.\" How strong is that?",
+   "options": [
+    "Strong: they named a date",
+    "Strong: they sounded sure",
+    "Weak: saying it costs nothing",
+    "Proof that they will pay"
+   ],
+   "answer": 2,
+   "why": "Ask for a step now, like time or an introduction."
   },
   {
-   "type": "recall",
-   "q": "How do you turn a generic into a fact?",
-   "model": "Ask for the last time: 'Tell me about the last time that happened. What did you do?'",
-   "why": "Ask for the last time: 'Tell me about the last time that happened. What did you do?'"
+   "type": "mc",
+   "q": "Someone says \"I always lose time on this.\" What do you ask?",
+   "options": [
+    "\"Tell me about the last time that happened.\"",
+    "\"Does it happen a lot?\"",
+    "\"Would you fix it if you could?\"",
+    "\"Is it usually a big problem?\""
+   ],
+   "answer": 0,
+   "why": "A real last time turns a general claim into facts."
   },
   {
    "type": "mc",

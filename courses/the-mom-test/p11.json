@@ -54,7 +54,14 @@
   {
    "t": "think",
    "q": "Why is 'everyone' a bad customer?",
-   "a": "You cannot find them, ask the same question, or make a product that fits all."
+   "options": [
+    "Everyone already owns the product",
+    "You cannot find them or make one product that fits all",
+    "Large groups refuse to talk",
+    "It costs nothing to serve them"
+   ],
+   "answer": 1,
+   "why": "Start with one narrow group."
   },
   {
    "t": "text",
@@ -85,16 +92,28 @@
    "why": "Narrow, reachable, with a clear problem."
   },
   {
-   "type": "tf",
-   "q": "A bigger group means better learning.",
-   "answer": false,
-   "why": "Wide groups mix needs and blur answers."
+   "type": "mc",
+   "q": "What do you get when your group is very wide?",
+   "options": [
+    "Blurry answers, because needs get mixed",
+    "Better learning, because there are more people",
+    "The same answers from everyone",
+    "Proof that everyone will buy"
+   ],
+   "answer": 0,
+   "why": "Narrow groups give clearer signals."
   },
   {
-   "type": "recall",
-   "q": "What do you check in a customer slice?",
-   "model": "Do they have the problem, do they know it, and do they already spend time or money on it?",
-   "why": "Do they have the problem, do they know it, and do they already spend time or money on it?"
+   "type": "mc",
+   "q": "Which check fits a good customer group?",
+   "options": [
+    "Are they rich, young and online?",
+    "Do they like you, your idea and your logo?",
+    "Do they have the problem, know it, and spend on it?",
+    "Are they many, far away and varied?"
+   ],
+   "answer": 2,
+   "why": "These three show the problem is real to them."
   },
   {
    "type": "mc",
@@ -122,10 +141,16 @@
    "review": "Part 7"
   },
   {
-   "type": "recall",
-   "q": "Why is slicing useful?",
-   "model": "It brings the market down to people you can reach and talk to now, which gives clearer answers.",
-   "why": "It brings the market down to people you can reach and talk to now, which gives clearer answers."
+   "type": "mc",
+   "q": "Why slice a big market into small groups?",
+   "options": [
+    "It makes the market bigger",
+    "It gives you people you can reach now, with clearer answers",
+    "It removes the need for talks",
+    "It guarantees they will pay"
+   ],
+   "answer": 1,
+   "why": "A narrow start is easier to learn from."
   }
  ]
 }

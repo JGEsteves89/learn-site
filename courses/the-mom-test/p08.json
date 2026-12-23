@@ -56,7 +56,14 @@
   {
    "t": "think",
    "q": "Why is a long list of questions a risk?",
-   "a": "It feels like an exam. The person gives short, safe answers. A chat gives stories."
+   "options": [
+    "People love exams and talk too much",
+    "It makes the talk too casual",
+    "It feels like an exam, so answers get short and safe",
+    "It stops you from writing notes"
+   ],
+   "answer": 2,
+   "why": "A chat gives stories."
   },
   {
    "t": "text",
@@ -87,16 +94,28 @@
    "why": "Short answer, then back to their life."
   },
   {
-   "type": "tf",
-   "q": "A formal one-hour interview gets the most honest answers.",
-   "answer": false,
-   "why": "Formal makes people polite and careful. Casual brings out stories."
+   "type": "mc",
+   "q": "Which setting tends to get the most honest answers?",
+   "options": [
+    "A formal one hour interview",
+    "A casual chat, which brings out stories",
+    "A long written exam",
+    "A full product demo"
+   ],
+   "answer": 1,
+   "why": "Formal makes people polite and careful."
   },
   {
-   "type": "recall",
+   "type": "mc",
    "q": "Why avoid pitching early?",
-   "model": "They start judging the idea and give compliments instead of facts about their life.",
-   "why": "They start judging the idea and give compliments instead of facts about their life."
+   "options": [
+    "They stop having the problem",
+    "They start judging the idea and give compliments",
+    "They forget who you are",
+    "It is against the law in most places"
+   ],
+   "answer": 1,
+   "why": "You want facts about their life instead."
   },
   {
    "type": "mc",
@@ -124,10 +143,16 @@
    "review": "Part 5"
   },
   {
-   "type": "recall",
-   "q": "Give one way to answer 'What are you building?' without pitching.",
-   "model": "One short sentence and then a question: 'But first, how do you do this today?'",
-   "why": "One short sentence and then a question: 'But first, how do you do this today?'"
+   "type": "mc",
+   "q": "Someone asks what you are building. Which answer avoids a pitch?",
+   "options": [
+    "\"Let me show you all the features.\"",
+    "\"I cannot tell you anything.\"",
+    "\"Something for shops. But first, how do you do this today?\"",
+    "\"Guess! What would you like it to be?\""
+   ],
+   "answer": 2,
+   "why": "One short sentence, then a question."
   }
  ]
 }

@@ -51,7 +51,14 @@
   {
    "t": "think",
    "q": "Which rule does 'Would you pay 10 euros a month for this?' break?",
-   "a": "Rule 2. It asks about a future guess. People are bad at guessing what they will do."
+   "options": [
+    "Rule 2: it asks for a future guess",
+    "Rule 1: it talks about their life",
+    "Rule 3: it makes you talk too little",
+    "None: it is a good question"
+   ],
+   "answer": 0,
+   "why": "People are bad at guessing what they will do."
   },
   {
    "t": "text",
@@ -82,10 +89,16 @@
    "why": "It is about their life, and a real past event."
   },
   {
-   "type": "tf",
-   "q": "Rule 2 says opinions about the future are the best data.",
-   "answer": false,
-   "why": "The rule says the opposite. People guess badly about the future. Past facts are safer."
+   "type": "mc",
+   "q": "Which kind of answer is the strongest data?",
+   "options": [
+    "What the person thinks they will do",
+    "How much they like your idea",
+    "What they guess other people want",
+    "What the person actually did in the past"
+   ],
+   "answer": 3,
+   "why": "People guess badly about their own future."
   },
   {
    "type": "mc",
@@ -100,10 +113,16 @@
    "why": "Rule 3: talk less and listen more. The learning comes from their words."
   },
   {
-   "type": "recall",
-   "q": "Name the three rules.",
-   "model": "Talk about their life, not your idea. Ask about specifics in the past, not opinions about the future. Talk less and listen more.",
-   "why": "Talk about their life, not your idea. Ask about specifics in the past, not opinions about the future. Talk less and listen more."
+   "type": "mc",
+   "q": "Which set matches the three rules?",
+   "options": [
+    "Their life, past specifics, and listen more than you talk",
+    "Your idea, future plans, and explain it in full",
+    "Their opinions, their guesses, and take turns equally",
+    "Your features, your price, and close the sale"
+   ],
+   "answer": 0,
+   "why": "Those are the three rules."
   },
   {
    "type": "mc",
@@ -118,10 +137,16 @@
    "why": "It asks about a real past event in their life."
   },
   {
-   "type": "recall",
-   "q": "Why are future guesses weak data?",
-   "model": "People do not know how they will act. They want to be nice. A past event shows what they really did.",
-   "why": "People do not know how they will act. They want to be nice. A past event shows what they really did."
+   "type": "mc",
+   "q": "Why are guesses about the future weak data?",
+   "options": [
+    "People always lie on purpose",
+    "The future cannot be talked about politely",
+    "People do not know how they will act, and want to be nice",
+    "Past events are easier to write down"
+   ],
+   "answer": 2,
+   "why": "A past event shows what they really did."
   }
  ]
 }

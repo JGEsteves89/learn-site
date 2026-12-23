@@ -58,7 +58,14 @@
   {
    "t": "think",
    "q": "After ten talks, 8 said 'nice idea' and 1 offered to pay for a trial. What do you do?",
-   "a": "Follow the one who gave a real step. Learn from them. The 8 polite answers are not proof."
+   "options": [
+    "Follow the one who gave a real step and learn from them",
+    "Build for the eight who said \"nice\"",
+    "Ask nine friends for their view",
+    "Count it as nine yes votes"
+   ],
+   "answer": 0,
+   "why": "Polite answers are not proof."
   },
   {
    "t": "text",
@@ -102,18 +109,30 @@
    "review": "Part 9"
   },
   {
-   "type": "recall",
-   "q": "Write one good question for a shop owner about customer messages.",
-   "model": "Talk me through the last time you missed a customer message. What happened and what did it cost?",
-   "why": "Talk me through the last time you missed a customer message. What happened and what did it cost?",
-   "review": "Part 6"
+   "review": "Part 6",
+   "type": "mc",
+   "q": "Which question is best for a shop owner?",
+   "options": [
+    "\"Would you like to never miss a message?\"",
+    "\"Talk me through the last time you missed a message. What did it cost?\"",
+    "\"Do you think replying fast matters?\"",
+    "\"Would you pay for a tool that replies for you?\""
+   ],
+   "answer": 1,
+   "why": "It asks about a real past event and its cost."
   },
   {
-   "type": "tf",
-   "q": "You should pitch your tool at the start so they understand.",
-   "answer": false,
-   "why": "Pitching starts compliments. Keep it casual.",
-   "review": "Part 8"
+   "review": "Part 8",
+   "type": "mc",
+   "q": "How should you open the talk?",
+   "options": [
+    "Keep it casual and ask about their past first",
+    "Pitch the tool in full at the start",
+    "Show the price first",
+    "Ask them to sign up before talking"
+   ],
+   "answer": 0,
+   "why": "Pitching starts compliments."
   },
   {
    "type": "mc",
@@ -129,11 +148,17 @@
    "review": "Part 11"
   },
   {
-   "type": "recall",
-   "q": "Summarise the three rules of the Mom Test.",
-   "model": "Talk about their life, not your idea. Ask about specific past events, not opinions about the future. Talk less and listen more.",
-   "why": "Talk about their life, not your idea. Ask about specific past events, not opinions about the future. Talk less and listen more.",
-   "review": "Part 2"
+   "review": "Part 2",
+   "type": "mc",
+   "q": "Which line sums up the Mom Test?",
+   "options": [
+    "Your idea, future guesses, and more talking",
+    "Your price, their opinions, and a close",
+    "Their praise, their promises, and a demo",
+    "Their life, specific past events, and more listening"
+   ],
+   "answer": 3,
+   "why": "The three rules of the Mom Test."
   }
  ]
 }

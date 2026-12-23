@@ -48,7 +48,14 @@
   {
    "t": "think",
    "q": "Is a compliment ever useful?",
-   "a": "Only as a mild signal that the person is friendly. It tells you nothing about their needs, budget or behaviour."
+   "options": [
+    "Yes, it proves the need is real",
+    "Only as a sign the person is friendly",
+    "Yes, it shows they have a budget",
+    "Yes, it tells you how they behave"
+   ],
+   "answer": 1,
+   "why": "It says nothing about needs, money or behaviour."
   },
   {
    "t": "text",
@@ -79,10 +86,16 @@
    "why": "Deflect and go back to their life."
   },
   {
-   "type": "tf",
-   "q": "Compliments tell you the person will probably buy.",
-   "answer": false,
-   "why": "They tell you the person is polite. Not more."
+   "type": "mc",
+   "q": "What does a compliment mostly tell you?",
+   "options": [
+    "That the person is being polite",
+    "That the person will probably buy",
+    "That the price is right",
+    "That the problem is urgent"
+   ],
+   "answer": 0,
+   "why": "A compliment tells you no more than that."
   },
   {
    "type": "mc",
@@ -97,10 +110,16 @@
    "why": "Pitching invites a polite opinion. Listen first."
   },
   {
-   "type": "recall",
-   "q": "Give one compliment you might hear and how you would reply.",
-   "model": "'Great idea!' I reply: 'Thanks. How do you handle that today?'",
-   "why": "'Great idea!' I reply: 'Thanks. How do you handle that today?'"
+   "type": "mc",
+   "q": "Someone says \"Great idea!\" Which reply gets you back to facts?",
+   "options": [
+    "\"I know! Let me show you more.\"",
+    "\"Thanks. How do you handle that today?\"",
+    "\"So you will buy it, right?\"",
+    "\"Why do you think it is so great?\""
+   ],
+   "answer": 1,
+   "why": "Deflect the praise and go back to their life."
   },
   {
    "type": "mc",
@@ -116,10 +135,16 @@
    "review": "Part 2"
   },
   {
-   "type": "recall",
-   "q": "Why is celebrating praise risky?",
-   "model": "It makes you stop looking for the truth and may send you to build something nobody pays for.",
-   "why": "It makes you stop looking for the truth and may send you to build something nobody pays for."
+   "type": "mc",
+   "q": "What is the risk of celebrating praise?",
+   "options": [
+    "The person may take the compliment back",
+    "You may stop looking and build what nobody pays for",
+    "It makes the other person pitch to you",
+    "It breaks the rule about short talks"
+   ],
+   "answer": 1,
+   "why": "Praise feels like proof but is not."
   }
  ]
 }

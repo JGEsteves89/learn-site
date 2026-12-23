@@ -46,7 +46,14 @@
   {
    "t": "think",
    "q": "What happens if you only ask safe questions?",
-   "a": "You feel good, but the big risk is still there. Fear of a bad answer keeps you from the truth."
+   "options": [
+    "The big risk goes away",
+    "You learn the risk faster",
+    "You feel good, but the big risk stays hidden",
+    "The person gives you money"
+   ],
+   "answer": 2,
+   "why": "Fear of a bad answer keeps you from the truth."
   },
   {
    "t": "text",
@@ -77,16 +84,28 @@
    "why": "Know what you must learn. A short list keeps you focused."
   },
   {
-   "type": "tf",
-   "q": "Ask safe questions first, so you stay comfortable.",
-   "answer": false,
-   "why": "The big risk needs to be tested. Fear should not lead the talk."
+   "type": "mc",
+   "q": "What should you make sure to ask early?",
+   "options": [
+    "The scary question, because it tests the big risk",
+    "Only safe questions, to keep it friendly",
+    "Questions about your logo",
+    "None until the product is built"
+   ],
+   "answer": 0,
+   "why": "Fear should not lead the talk."
   },
   {
-   "type": "recall",
+   "type": "mc",
    "q": "What is a learning goal?",
-   "model": "It is the biggest unknown that decides whether your business can work, such as whether customers pay to fix the problem.",
-   "why": "It is the biggest unknown that decides whether your business can work, such as whether customers pay to fix the problem."
+   "options": [
+    "A course you take about selling",
+    "The number of people you want to meet",
+    "The features you plan to build first",
+    "The biggest unknown that decides if the business can work"
+   ],
+   "answer": 3,
+   "why": "For example: will customers pay to fix this problem?"
   },
   {
    "type": "mc",
@@ -114,10 +133,16 @@
    "review": "Part 1"
   },
   {
-   "type": "recall",
-   "q": "Why test the biggest risk before you build?",
-   "model": "It is cheaper to learn it in a talk than after months of work, and the answer may change your plan.",
-   "why": "It is cheaper to learn it in a talk than after months of work, and the answer may change your plan."
+   "type": "mc",
+   "q": "Why test the biggest risk before building?",
+   "options": [
+    "Talks remove every risk",
+    "Building is not allowed before talks",
+    "Customers will build it for you",
+    "Learning it in a talk is far cheaper than after months of work"
+   ],
+   "answer": 3,
+   "why": "The answer may change your plan."
   }
  ]
 }
