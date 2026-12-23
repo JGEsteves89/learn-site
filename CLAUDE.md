@@ -10,6 +10,9 @@ Created by Aiai for a task.
 
 - Live site: https://jgesteves89.github.io/learn-site/ . Repo: https://github.com/JGEsteves89/learn-site (personal account JGEsteves89, never the work one; `gh auth switch --user JGEsteves89`). Branch `main`, GitHub Pages.
 - Static site: `index.html`, `app.js`, `style.css`. Courses are JSON in `courses/<id>/`. No build step.
-- When Jose says "learn <subject or book>": follow `COURSE-GUIDE.md` (split in 10-30 parts, slides, summary, test, sources). Add the course to `courses/index.json`. Push to `main`. Open the live link on a phone-size screen and check one part and one test.
+- When Jose says "learn <subject or book>": follow `COURSE-GUIDE.md` (split in 10-30 parts, slides, summary, test, sources; questions are multiple choice only, no simple math). Add the course to `courses/index.json`. Push to `main`. Open the live link on a phone-size screen and check one part and one test.
 - No children's faces and no personal data on the site. Plain simple English.
 - Example course: `courses/money-basics/`.
+
+## Lessons
+- Course questions are multiple choice only (3-4 options, short explanation after) testing understanding; never simple arithmetic questions and never open "judge yourself" questions, because Jose finds them boring and just clicks through.

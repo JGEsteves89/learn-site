@@ -28,18 +28,15 @@ Slide types (field `t`):
 | `example` | `title`, `problem`, `steps[]`, `answer` | a worked example with numbers |
 | `flow` | `title`, `items[]`, `caption` | a simple picture: boxes with arrows down |
 | `bars` | `title`, `data[[label,value]]`, `unit`, `caption` | a simple bar picture |
-| `think` | `q`, `a` | "stop and think": the learner answers in their head, then taps to see |
+| `think` | `q`, `options[]` (3 to 4), `answer` (index from 0), `why` | "stop and think": a multiple choice question inside the slides. The learner taps an option, then sees right or wrong and the `why` |
 
 Use `**bold**` for the key words. No HTML.
 
-Question types (field `type`; always `q` and `why`):
+**Questions: multiple choice only** (Jose, 23 Dec 2026). One type: `{"type":"mc","q","options[]","answer","why"}`, with 3 to 4 options, one right (`answer` = index from 0), and a short `why` shown after the answer.
 
-| type | fields |
-|---|---|
-| `mc` | `options[]` (3 to 4), `answer` (index from 0), `why` |
-| `tf` | `answer` (true/false), `why` |
-| `num` | `answer`, `tol` (allowed error), `unit?`, `why`. The learner types the number, the site checks it, then shows the right answer and the `why`. Small rounding is accepted (1% of the answer, or `tol`). If `unit` contains `%`, write `answer` as the percent (25, not 0.25): the site accepts "25", "25%", "0.25" and "0,25". Comma decimals always work |
-| `recall` | `model` (model answer). The learner says it in their head, then marks "got it" or "not quite" |
+- **No open questions.** Nothing where the learner answers in their head and judges themselves. No true/false, no typed answers.
+- **No simple math.** Never ask for arithmetic ("80% of 1000", multiply one number by another, plug numbers into a formula), not even as options. Ask what a number **means**, or what to do about it.
+- Test **understanding of the ideas**, not memory of numbers.
 
 Add `"review":"Part 3"` to a question that comes from an earlier part (see spacing below).
 
@@ -61,7 +58,7 @@ Rules (cognitive load theory and Mayer's multimedia principles):
 3. **Say it, then show it.** Add a picture slide (`flow`, `bars`) where a process, a comparison or a number is clearer as a picture (dual coding; multimedia principle).
 4. **Worked example before practice.** Show full steps with real numbers (`example`). Beginners learn more from studied examples than from solving blind (Sweller and Cooper 1985).
 5. **Define a term once, at the moment it is first needed** (`key`). Then use the same word every time.
-6. **Ask before telling.** Use a `think` slide once or twice per part: the learner predicts first, which makes the answer stick (the same idea as the Socratic tutor skill by Jane Street).
+6. **Ask before telling.** Use a `think` slide (multiple choice) once or twice per part: the learner predicts first, which makes the answer stick (the same idea as the Socratic tutor skill by Jane Street).
 7. **Start with a hook:** a real question, a surprising number or a small story.
 8. **Common mistakes:** add a slide on the wrong idea people usually hold, and correct it.
 9. Same order every part: goal → ideas → example → picture → think → summary. Predictable layout means less effort.
@@ -69,14 +66,14 @@ Rules (cognitive load theory and Mayer's multimedia principles):
 
 ## 5. Write good tests (5 to 8 questions per part)
 
-1. Test **recall and use**, not trivia. At least half of the questions must make the learner recall (`recall`), calculate (`num`) or apply an idea to a new case (scenario `mc`). Retrieval practice beats re-reading (Roediger and Karpicke 2006; Dunlosky et al. 2013).
+1. Test **understanding and use**, not trivia and not arithmetic. At least half of the questions apply an idea to a new case (a short scenario).
 2. One question per important idea in the summary. Cover the whole part.
 3. **Distractors from real misconceptions.** Wrong options should be what a confused learner would pick. Not silly. Not tricks. All options similar in length; the right answer is not the longest. Avoid "all of the above" and "none of the above" (Haladyna, Downing and Rodriguez 2002).
 4. Vary the position of the right answer.
 5. **After every answer: show the right answer and a one-line why.** Feedback is what turns a test into learning (Butler and Roediger 2008). Write the `why` so it also corrects the wrong option.
 6. **Spaced review:** from part 3 on, put 1 question from an earlier part (mark it `review`). Spaced repetition makes memory last (Cepeda et al. 2006). The site also has a "Quick review" button.
 7. Mix difficulty: easy first, last question integrates. Questions must be answerable from the slides. Do not test what was not taught.
-8. **Every question where the answer is a calculation must be `num`, never `mc`.** The learner does the sum, types it, then sees the answer. Put `%` in `unit` for percent answers. Numbers: compute every number twice. Use round numbers. State the units.
+8. Multiple choice only, no simple math (see section 2). The site shuffles the options, so never write "the first option" or "both of the above".
 9. Pass mark on the site is 70%. A part counts as done after the test is finished; the best score is kept.
 
 ## 6. Research and check facts
@@ -93,7 +90,7 @@ Rules (cognitive load theory and Mayer's multimedia principles):
 
 - [ ] 10 to 30 parts, each with slides, summary, 5 to 8 questions
 - [ ] Every part: one idea per slide, at least one worked example, one picture, one think slide
-- [ ] Test has recall/apply questions, why on each, review questions from part 3 on
+- [ ] Every question and think slide is multiple choice (3 to 4 options), no simple math, why on each, review questions from part 3 on
 - [ ] Numbers recomputed, sources listed and opened
 - [ ] JSON loads, no console errors, checked on a phone-size screen
 - [ ] Pushed to `main`, live link opened
