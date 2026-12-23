@@ -1,63 +1,135 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "t": "key",
+   "term": "Food energy",
+   "def": "The author's word for **calories**: information about fuel, like a price tag. You have a budget that depends on body, activity and **metabolism** (how fast you burn energy). It is needed because inner wisdom alone is often not enough: in early studies only about a third lost weight with it."
+  },
+  {
+   "title": "Flexible budget",
    "bullets": [
-    "The chapter title, plus The author's **own research program (MB-EAT)** that the book is built on. **The chapter text was not found.**"
+    "Needs vary a lot, roughly 10 to 15 calories per pound of body weight a day.",
+    "Days can differ. What counts is the average over several days.",
+    "A rough guide: about 100 calories per waking hour.",
+    "Very low fixed diets can leave people ravenous."
    ]
   },
   {
-   "t": "key",
-   "term": "Taste satiety",
-   "def": "The pleasure of a food **drops** as you keep eating it. Taste gets tired after a few bites."
+   "title": "The 500-Calorie Challenge",
+   "bullets": [
+    "Do not start from a fixed target. **Eat less than you eat now**.",
+    "Look for chances to remove up to 500 calories a day: smaller steak, less butter, half a dessert.",
+    "Those with less to lose can cut less.",
+    "Choose changes you could keep for good."
+   ]
   },
   {
-   "title": "So",
+   "title": "Healthy, without 'poison'",
    "bullets": [
-    "You can be **full and still not satisfied** if you did not taste it",
-    "Aim for **quality over quantity**",
-    "Why go on if you no longer enjoy it?"
+    "Think **eat more / eat less**, not good food / bad food.",
+    "Health conditions change what is right for you.",
+    "Extreme fear of 'unclean' foods can become a disorder called **orthorexia**."
+   ]
+  },
+  {
+   "title": "Movement",
+   "bullets": [
+    "Even brisk walking about 10 minutes a day helps health and mood.",
+    "Daily activity counts. Add steps by 10 to 20 percent a week.",
+    "Start slowly and avoid **compensation**: eating more because you exercised."
+   ]
+  },
+  {
+   "title": "The scale is only information",
+   "bullets": [
+    "Weight is not self-worth. It shifts 1 to 3 pounds a day for normal reasons.",
+    "Options: weigh weekly; weigh daily for a short time to learn the swings; or use a snug pair of pants.",
+    "Best of all, track behaviors, thoughts and feelings."
    ]
   },
   {
    "t": "think",
-   "q": "A favourite food starts to taste less good after some bites. What is that?",
+   "q": "A person's 'healthy' bowl of granola turns out to be three servings. What kind of wisdom found it?",
    "options": [
-    "A sign to eat faster",
-    "A sign the food has gone bad",
-    "A natural point to stop"
+    "Outer wisdom: checking the label and measuring",
+    "Taste satiety",
+    "Urge surfing"
    ],
-   "answer": 2,
-   "why": "Attention helps you notice it."
+   "answer": 0,
+   "why": "Knowledge showed hidden food energy."
   },
   {
    "title": "Try this",
    "bullets": [
-    "Eat something you like and note the bite where pleasure drops."
+    "Check the label of one food you eat often, and measure your usual portion.",
+    "Find one small cut you could keep forever.",
+    "Add a little movement and try a kind you might enjoy.",
+    "Pick one way to track progress and see the number as data."
    ]
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Have you ever finished something and not remembered tasting it?"
+    "Do calorie numbers make you anxious, obsessed or neutral?",
+    "The 'price tag' idea: does it help or not?",
+    "Which everyday movement do you do without counting it as exercise?"
    ]
   }
  ],
  "summary": [
-  "Pleasure **drops** with more bites",
-  "Attention gives **satisfaction**"
+  "Inner wisdom works better when joined with knowledge of food.",
+  "Calories are a flexible budget, averaged over days.",
+  "Eat less than now with small changes you can keep.",
+  "Movement and the scale are tools, not judges."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "Taste satiety is:",
+   "q": "Mia eats 2,000 calories one day and 1,400 the next. What does the chapter say?",
    "options": [
-    "A full stomach",
-    "Pleasure dropping as you keep eating",
-    "Liking salty food"
+    "She has failed her plan",
+    "She must make every day equal",
+    "Variation is fine if the average fits her goal",
+    "She should only count weekends"
+   ],
+   "answer": 2,
+   "why": "Like a money budget, spending differs by day."
+  },
+  {
+   "type": "mc",
+   "q": "What is the idea of the 500-Calorie Challenge?",
+   "options": [
+    "Eat only 500 calories a day",
+    "Find small daily savings compared with what you eat now",
+    "Burn 500 calories by running",
+    "Skip one full meal every day"
    ],
    "answer": 1,
-   "why": "It is about taste."
+   "why": "It starts from your current eating."
+  },
+  {
+   "type": "mc",
+   "q": "After a walk he calls 'exercise', Leo takes a bigger dessert. This is:",
+   "options": [
+    "Taste satiety",
+    "The compensation effect",
+    "Body satiety",
+    "Self-regulation"
+   ],
+   "answer": 1,
+   "why": "Exercise becomes a reason to eat more."
+  },
+  {
+   "type": "mc",
+   "q": "The scale is up 2 pounds overnight. What is the mindful view?",
+   "options": [
+    "The plan has stopped working",
+    "She should cut food sharply today",
+    "She should feel less worthy",
+    "Daily swings are normal; treat it as information"
+   ],
+   "answer": 3,
+   "why": "Water and other factors move weight day to day."
   }
  ]
 }

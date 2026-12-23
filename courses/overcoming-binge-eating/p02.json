@@ -1,76 +1,134 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "What makes a binge",
    "bullets": [
-    "An **NHS self-help workbook that is based on this book**. Not the book's own text. Details that are only in chapters 1 and 2 were not found."
+    "The word can mean a small indulgence or a serious problem",
+    "Two core features: the amount feels **excessive**, and there is **loss of control**",
+    "Technical definitions add that the amount is clearly larger than most people would eat"
    ]
   },
   {
    "t": "key",
-   "term": "A binge",
-   "def": "Two things together: an amount of food **clearly larger** than most people would eat in that time, **and** a feeling of **lost control**."
+   "term": "Objective and subjective binge",
+   "def": "**Objective binge**: loss of control with a truly large amount. **Subjective binge**: the same loss of control, but with an average or small amount that feels too much."
   },
   {
-   "title": "What goes with it",
+   "title": "What it is like",
    "bullets": [
-    "It is very personal: what feels like a binge to one person may not to another",
-    "Often followed by **guilt and shame**",
-    "Purging (vomiting, laxatives) happens in some people, **not all**"
+    "Pleasure at first, then often disgust",
+    "Fast, almost mechanical eating",
+    "Restlessness and a strong craving",
+    "A **trance-like** state",
+    "**Secrecy**, sometimes for years"
    ]
   },
   {
-   "title": "Weight is not the test",
+   "title": "What and how much",
    "bullets": [
-    "People of any weight can have binge eating",
-    "Not everyone with extra weight binges"
+    "Binges mostly contain the foods the person is **trying to avoid**",
+    "Binges are not especially high in carbohydrate; 'carb craving' is a myth",
+    "A typical binge has 1,000 to 2,000 calories, but size varies widely",
+    "They can cost a lot of money",
+    "One person may have several kinds of binge"
    ]
+  },
+  {
+   "title": "Common triggers",
+   "bullets": [
+    "**Undereating** and hunger",
+    "**Breaking a diet rule**",
+    "Alcohol, unpleasant moods, empty time, being alone",
+    "Feeling fat, any weight gain, premenstrual tension"
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "How a binge often ends",
+   "items": [
+    "Brief relief",
+    "Shame, disgust, guilt",
+    "Fear of weight gain",
+    "Extreme efforts to make up for it",
+    "More binges"
+   ],
+   "caption": "The efforts to undo a binge can feed the next one."
   },
   {
    "t": "think",
-   "q": "Someone ate a large meal at a party but felt fully in control. Is it a binge?",
+   "q": "A person on a strict diet eats three biscuits, feels unable to stop and is very upset. What is this?",
    "options": [
-    "No: a binge also needs loss of control",
-    "Yes: the amount is enough",
-    "Yes: any party meal counts"
+    "Not a binge of any kind, because it is small",
+    "An objective binge",
+    "A subjective binge"
    ],
-   "answer": 0,
-   "why": "The definition needs both."
+   "answer": 2,
+   "why": "There is loss of control and the amount feels excessive, but it is not objectively large."
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Is losing control or the amount the harder part?",
-    "Does the book's definition fit what people call \"a binge\" at home?"
+    "Why do you think loss of control, not just quantity, is what separates a binge from overeating?",
+    "How does secrecy help a binge problem to continue?",
+    "Why might avoided foods be the ones most often eaten in a binge?"
    ]
   }
  ],
  "summary": [
-  "Binge = **large amount + lost control**",
-  "Weight does not decide it"
+  "A binge has two core features: a sense of too much and a loss of control.",
+  "Binges can be objectively large or subjective (small but out of control).",
+  "They mostly contain foods the person is trying to avoid.",
+  "Common triggers include undereating, broken diet rules, moods and being alone.",
+  "Afterwards, shame and fear often drive behaviour that leads to more bingeing."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "What two things make a binge?",
+   "q": "Which feature separates binge eating from everyday overeating?",
    "options": [
-    "A large amount and loss of control",
-    "Sweet food and night time",
-    "Eating fast and alone"
+    "Eating sweet food",
+    "Eating at night",
+    "Eating alone",
+    "A sense of losing control"
    ],
-   "answer": 0,
-   "why": "Both are needed."
+   "answer": 3,
+   "why": "Loss of control is the key difference."
   },
   {
    "type": "mc",
-   "q": "Who can binge?",
+   "q": "Someone eats normally with friends and later eats a large amount alone in their room. Which typical feature is this?",
    "options": [
-    "Only people who are overweight",
-    "People of any weight",
-    "Only people who are dieting for the first time"
+    "Secretiveness",
+    "Carbohydrate craving",
+    "Flushing",
+    "Night eating syndrome"
+   ],
+   "answer": 0,
+   "why": "Binges usually happen in secret, often hidden by normal eating in company."
+  },
+  {
+   "type": "mc",
+   "q": "After a few drinks, a person drops their plan to eat only a salad and then binges. How did alcohol contribute?",
+   "options": [
+    "It made food less tasty",
+    "It weakened their ability to stick to diet rules",
+    "It removed all hunger",
+    "It only affects people who never diet"
    ],
    "answer": 1,
-   "why": "Weight does not decide it."
+   "why": "Alcohol lowers resistance to immediate desires."
+  },
+  {
+   "type": "mc",
+   "q": "What does the chapter say about the food in binges?",
+   "options": [
+    "It is mainly carbohydrate",
+    "It is mainly the food the person likes least",
+    "It is often food the person normally tries to avoid",
+    "It is the same for everyone"
+   ],
+   "answer": 2,
+   "why": "Forbidden or 'dangerous' foods dominate."
   }
  ]
 }

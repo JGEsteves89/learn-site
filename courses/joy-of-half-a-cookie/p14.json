@@ -1,74 +1,135 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Skills grow",
    "bullets": [
-    "The **book's Keep It Off Checklist**. The chapter text was not found."
+    "Like playing an instrument, practice gets easier and more enjoyable.",
+    "Even 10 to 15 minutes of meditation a day helps.",
+    "Not every meal will be mindful, and that is fine."
    ]
   },
   {
-   "title": "Do more (rate your week)",
+   "title": "Look back",
    "bullets": [
-    "Noticed real hunger",
-    "Stopped at comfortably full",
-    "Stopped when taste faded",
-    "Ate slowly",
-    "Skipped a food: \"I can have it another time\"",
-    "Savoured a meal"
+    "Redo the **Keep It Off Checklist** and the **Circle of Being**.",
+    "Celebrate small steps and drop what does not fit you.",
+    "One client saw that a weight worry mostly came from envy of one person."
    ]
   },
   {
-   "title": "Do less",
+   "t": "key",
+   "term": "Plateau",
+   "def": "A time when weight stops changing. It can be a moment to **settle new habits**, then choose whether to cut a little more, move more or stay as you are."
+  },
+  {
+   "title": "Small gains",
    "bullets": [
-    "Overate when upset",
-    "Kept going because \"I already blew it\""
+    "Some weight goes up and down, as at holidays.",
+    "Healthy maintainers treat a gain as a cue to look at what changed, not as failure.",
+    "No crash diet is needed."
    ]
   },
   {
-   "title": "Program's last session",
+   "t": "flow",
+   "title": "Forward thinking",
+   "items": [
+    "Name the next hard situations",
+    "Decide your choice in advance",
+    "Prepare a kind sentence",
+    "Practice, then reflect"
+   ],
+   "caption": "Family visits, parties, vacations and stressful weeks."
+  },
+  {
+   "title": "Make your own guidelines",
    "bullets": [
-    "Plan for **relapse**, keep practising, the tools are for life"
+    "Stay flexible and let guidelines change with life.",
+    "One client went from no cookies at home to a single guideline: eat them mindfully."
    ]
   },
   {
    "t": "think",
-   "q": "You review your last week and see several weak areas. What next?",
+   "q": "Before a holiday meal you decide a full, stuffed feeling is worth it this once. Is that allowed?",
    "options": [
-    "Pick one to improve next week",
-    "Change all of them at once",
-    "Stop checking, since it is not perfect"
+    "No, it breaks the program",
+    "Yes, as a conscious choice for a rare occasion",
+    "Only if you fast the day before"
    ],
-   "answer": 0,
-   "why": "Long habits take months."
+   "answer": 1,
+   "why": "Ask which you would regret more."
   },
   {
    "title": "Try this",
    "bullets": [
-    "Score your last 7 days on these."
+    "Compare your first and current checklist and circle.",
+    "List challenging events for next week, month and year.",
+    "Plan one graceful line, like asking to take food home.",
+    "Write one personal eating guideline."
    ]
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Which checklist line is easiest and hardest?"
+    "What has already changed for you since starting?",
+    "Which event this year will test you, and what is your plan?",
+    "Which strict rule of yours could become a flexible guideline?"
    ]
   }
  ],
  "summary": [
-  "**Check weekly**",
-  "Long habits take **months**"
+  "Lasting change comes from continued, flexible practice.",
+  "Review progress and praise small steps.",
+  "Plateaus and small gains are information, not failure.",
+  "Plan ahead and make guidelines that fit your life."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "\"I already blew it\" is something to do:",
+   "q": "Weight has stayed level for weeks after good progress. What does the chapter suggest?",
    "options": [
-    "More often",
-    "Daily",
-    "Less often"
+    "Start a 7-day crash diet",
+    "Value the new habits and later decide the next step",
+    "Give up",
+    "Weigh yourself hourly"
+   ],
+   "answer": 1,
+   "why": "A plateau can be a time to consolidate."
+  },
+  {
+   "type": "mc",
+   "q": "After holidays, Nina is up a few pounds. A healthy maintainer:",
+   "options": [
+    "Decides she has blown it",
+    "Bans all desserts for good",
+    "Uses it as a cue to check what changed",
+    "Stops checking entirely"
    ],
    "answer": 2,
-   "why": "It is on the less-often list."
+   "why": "Small gains motivate reflection."
+  },
+  {
+   "type": "mc",
+   "q": "How did Pam's cookie rule change over a year?",
+   "options": [
+    "From a total ban to eating any cookie mindfully",
+    "From a few cookies to a total ban",
+    "She stopped liking all food",
+    "She kept the ban"
+   ],
+   "answer": 0,
+   "why": "Confidence allowed more flexibility."
+  },
+  {
+   "type": "mc",
+   "q": "Why plan before visiting family?",
+   "options": [
+    "To avoid going",
+    "To make a strict meal plan no one can change",
+    "Because choices made in advance are never enjoyable",
+    "A choice made ahead helps you face old habits with confidence"
+   ],
+   "answer": 3,
+   "why": "Old patterns are strong where they began."
   }
  ]
 }

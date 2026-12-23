@@ -1,0 +1,135 @@
+{
+ "slides": [
+  {
+   "title": "Urges pass",
+   "bullets": [
+    "Urges rise to a **peak** and then fall",
+    "They do not grow for ever",
+    "The job is to get through the worst hour or so"
+   ]
+  },
+  {
+   "title": "Good activities",
+   "bullets": [
+    "**Active**: you do something",
+    "**Enjoyable**: not a chore",
+    "**Realistic**: you will really do it",
+    "For example a walk, calling a friend, a bath, a good film, uplifting music"
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "When an urge comes",
+   "items": [
+    "Spot it early",
+    "Write it down",
+    "Look at your list",
+    "Do an activity",
+    "Let time pass"
+   ],
+   "caption": "Practice makes urges fade faster."
+  },
+  {
+   "t": "key",
+   "term": "Urge surfing",
+   "def": "Staying with an urge without acting on it until it passes. It may reveal unpleasant feelings that bingeing used to hide; Step 4 helps with these."
+  },
+  {
+   "title": "Reading your weight",
+   "bullets": [
+    "Single readings are uncertain because of water",
+    "A trend needs at least 4 weeks or so",
+    "A ruler on the graph, or turning it sideways, can help",
+    "If it falls steadily to underweight, see a doctor",
+    "If it rises steadily, check whether you are now overweight or were low to begin with",
+    "Do **not** start a strict diet"
+   ]
+  },
+  {
+   "t": "think",
+   "q": "It is 7 pm, the person is tired, has no plans and wants to binge. What fits Step 3 best?",
+   "options": [
+    "Watch whatever is on television and hope",
+    "Phone a friend and go for a walk, keeping the planned evening snack",
+    "Cancel the evening snack to feel in control"
+   ],
+   "answer": 1,
+   "why": "Active, pleasant and realistic activities let the urge pass."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Make your own list of activities and keep it on a card or phone",
+    "Make a mood-lifting music playlist",
+    "Record urges in the notes column as they happen",
+    "At reviews, ask which activities worked and whether you acted early enough",
+    "A change day now includes using your list when urges come",
+    "Plot weekly weights on a graph"
+   ]
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Why should an alternative activity be active rather than passive?",
+    "How could knowing that urges peak and fall change the way someone faces one?",
+    "What makes a weight graph easier to read fairly?"
+   ]
+  }
+ ],
+ "summary": [
+  "Urges rise and then fade.",
+  "Prepare a list of active, enjoyable and realistic activities.",
+  "Spot urges early, record them and use the list.",
+  "Judge weight by the trend and never respond with strict dieting."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Which is the best alternative activity according to the three tests?",
+   "options": [
+    "A chore you dread",
+    "Sitting and thinking about food",
+    "A short walk you enjoy and will really take",
+    "A trip you cannot afford"
+   ],
+   "answer": 2,
+   "why": "It is active, enjoyable and realistic."
+  },
+  {
+   "type": "mc",
+   "q": "Why is it useful to spot urges early?",
+   "options": [
+    "They are easier to deal with then",
+    "Early urges are not real",
+    "It removes the need for meals",
+    "It stops them ever returning"
+   ],
+   "answer": 0,
+   "why": "Acting early is easier."
+  },
+  {
+   "type": "mc",
+   "q": "A person starts feeling upset once they stop bingeing on urges. What does the book say?",
+   "options": [
+    "The programme is harming them",
+    "This can be positive, as the feelings can now be tackled",
+    "They should go back to bingeing",
+    "They should fast"
+   ],
+   "answer": 1,
+   "why": "Bingeing may have hidden these feelings."
+  },
+  {
+   "type": "mc",
+   "q": "After one high weigh-in, what is the sensible reading?",
+   "options": [
+    "A trend is proven",
+    "A strict diet is needed",
+    "One reading cannot show a trend",
+    "The scale should be checked hourly"
+   ],
+   "answer": 2,
+   "why": "Several weeks are needed."
+  }
+ ]
+}

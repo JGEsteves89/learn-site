@@ -1,0 +1,131 @@
+{
+ "slides": [
+  {
+   "title": "When to take stock",
+   "bullets": [
+    "When binges have become occasional",
+    "Or after 6 to 8 weeks on Steps 2 to 4",
+    "Use your summary sheet"
+   ]
+  },
+  {
+   "title": "Three outcomes",
+   "bullets": [
+    "**Going well**: binges and purging clearly fewer, so continue",
+    "**Little change, programme not followed well**: check your commitment; restart or stop for now",
+    "**Little change despite real effort**: seek outside help"
+   ]
+  },
+  {
+   "title": "Possible barriers",
+   "bullets": [
+    "Clinical depression",
+    "Low self-esteem or lack of assertiveness",
+    "**Perfectionism** (standards so high nothing is good enough)",
+    "Difficult relationships or life circumstances"
+   ]
+  },
+  {
+   "title": "Dealing with barriers",
+   "bullets": [
+    "Mild difficulties need not block progress",
+    "If they do, tackle them yourself or get help, perhaps pausing the programme",
+    "Relationship problems can often be handled with Step 4 skills"
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "Planning what is next",
+   "items": [
+    "Does dieting feed my bingeing?",
+    "Do shape or weight worries feed it?",
+    "Pick the needed module or modules"
+   ],
+   "caption": "If both, start with the bigger one and add the other after 3 or 4 weeks."
+  },
+  {
+   "t": "think",
+   "q": "Both dieting and body worries seem to drive someone's binges, mainly dieting. What is the plan?",
+   "options": [
+    "Start the Dieting Module and add Body Image after 3 or 4 weeks",
+    "Start both modules on the same day",
+    "Skip both and stop monitoring"
+   ],
+   "answer": 0,
+   "why": "Starting both at once is too much."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Look at your summary sheet and decide which of the three outcomes fits",
+    "Reread 'Why Change?' if effort has slipped",
+    "Reread Chapter 4 and answer the two questions about dieting and body concerns",
+    "Keep practising Steps 1 to 4"
+   ]
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Why separate 'I did not follow it' from 'I followed it and nothing changed'?",
+    "How could perfectionism get in the way of a self-help programme?",
+    "What makes it hard to admit that more help is needed?"
+   ]
+  }
+ ],
+ "summary": [
+  "Stop and review progress after several weeks.",
+  "Continue if improving; rethink or get help if not.",
+  "Other difficulties may need attention first.",
+  "Choose the Dieting and Body Image modules according to what drives the binges."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Someone has had many change days, but binges are as frequent as before. What is suggested?",
+   "options": [
+    "Try stricter dieting",
+    "Seriously consider outside help",
+    "Stop keeping records and carry on",
+    "Wait a year without changes"
+   ],
+   "answer": 1,
+   "why": "Real effort without change means the programme is not enough."
+  },
+  {
+   "type": "mc",
+   "q": "Which question helps decide the next module?",
+   "options": [
+    "Does dieting contribute to my binges?",
+    "Which food is healthiest?",
+    "How much should I weigh?",
+    "How long is each snack?"
+   ],
+   "answer": 0,
+   "why": "Dieting and body concerns are the two processes to check."
+  },
+  {
+   "type": "mc",
+   "q": "A person knows they have not really followed the steps. What should they do first?",
+   "options": [
+    "Declare the method useless",
+    "Ask whether they truly want to change now",
+    "Jump to the last module",
+    "Weigh more often"
+   ],
+   "answer": 1,
+   "why": "Then restart, or stop and return later."
+  },
+  {
+   "type": "mc",
+   "q": "Which could block progress if severe?",
+   "options": [
+    "Enjoying a hobby",
+    "Having planned snacks",
+    "Very high perfectionism",
+    "Weighing weekly"
+   ],
+   "answer": 2,
+   "why": "Impossibly high standards interfere."
+  }
+ ]
+}

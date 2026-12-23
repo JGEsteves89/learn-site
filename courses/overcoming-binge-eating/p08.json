@@ -1,73 +1,121 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "The addiction model",
    "bullets": [
-    "A published **case study of a patient working through this book**, step by step, and the NHS workbook's list"
+    "Says certain foods are **toxic** to vulnerable people, who become addicted",
+    "So there is no cure, only lifelong avoidance",
+    "Some groups follow this, such as Overeaters Anonymous"
    ]
   },
   {
-   "t": "key",
-   "term": "Urges pass",
-   "def": "An urge to eat can be strong, but it **passes** if you wait it out."
-  },
-  {
-   "title": "Do something else",
+   "title": "Real similarities",
    "bullets": [
-    "Call or talk to someone",
-    "Go for a walk, or leave the house",
-    "Leave the kitchen",
-    "A hobby, music, puzzle, a shower or other soothing thing",
-    "Write down the urge instead of eating"
+    "Cravings and loss of control",
+    "Preoccupation and secrecy",
+    "Used to relieve tension",
+    "Persisting despite harm",
+    "But similar is **not the same**"
    ]
   },
   {
-   "title": "Also in this step",
+   "title": "Three key differences",
    "bullets": [
-    "How to understand normal **weight ups and downs**",
-    "How to read your weekly weight pattern"
+    "No particular class of food is involved; the problem is mainly the **amount**",
+    "Most people who binge are trying **not** to eat; dieting has no parallel in alcohol abuse",
+    "Fear about shape and weight drives restraint, which drives bingeing",
+    "Binge eating disorder overlaps somewhat more, as stress matters there"
+   ]
+  },
+  {
+   "title": "Is there a link with substance abuse?",
+   "bullets": [
+    "Rates are raised, but no more than with other psychiatric disorders",
+    "No evidence that treating one problem makes the other appear (**symptom substitution**)",
+    "In one study, heavy drinkers did as well in CBT-E, and drinking often fell"
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "Opposite treatment aims",
+   "items": [
+    "Addiction: strengthen restraint",
+    "Most binge problems: ease restraint"
+   ],
+   "caption": "Telling a strict dieter to restrict more can feed the cycle."
+  },
+  {
+   "title": "12-step versus CBT",
+   "bullets": [
+    "12-step: no cure; CBT: recovery is realistic",
+    "12-step: stop at once; CBT: stopping may take weeks or months",
+    "12-step: avoid trigger foods; CBT: reduce food avoidance",
+    "12-step: in or out of control; CBT: challenge black-and-white thinking",
+    "12-step offers long-term fellowship, but has not been properly evaluated for binge eating"
    ]
   },
   {
    "t": "think",
-   "q": "What makes a good list of other activities for urges?",
+   "q": "Why does the author reject treating most binge eating like an addiction?",
    "options": [
-    "Big projects for some future day",
-    "Things you can really do then, kept where you see it",
-    "A list of foods you may not eat"
+    "Because cravings never happen in binge eating",
+    "Because alcohol problems cannot be treated",
+    "Because it calls for more restraint, which tends to drive bingeing"
    ],
-   "answer": 1,
-   "why": "Urges rise and pass."
-  },
-  {
-   "title": "Try this",
-   "bullets": [
-    "Write your own list of 5 activities."
-   ]
+   "answer": 2,
+   "why": "Restraint is part of what keeps bingeing going."
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Which alternative actually works, and which only sounds good?",
-    "What did your list look like?"
+    "Why is the word 'addiction' so tempting for describing binge eating?",
+    "What might people value in a support group even if its theory is doubtful?",
+    "How does a 'lapse' differ from a 'relapse' in the way people react?"
    ]
   }
  ],
  "summary": [
-  "Have a **ready list**",
-  "Urges **rise and pass**"
+  "Binge eating shares some features with addiction but differs in key ways.",
+  "Most people who binge are already trying to restrain themselves.",
+  "The link with substance abuse appears non-specific.",
+  "The addiction approach conflicts with CBT, which reduces restraint and food avoidance."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "What is the list of alternatives for?",
+   "q": "Which is a key difference between binge eating and alcohol abuse?",
    "options": [
-    "Getting through an urge until it passes",
-    "Burning calories",
-    "Replacing meals"
+    "Only alcohol abuse involves cravings",
+    "Only binge eating harms health",
+    "Most people who binge are striving to restrict the very behaviour of eating",
+    "Only binge eating is kept secret"
+   ],
+   "answer": 2,
+   "why": "Dieting has no parallel in substance abuse."
+  },
+  {
+   "type": "mc",
+   "q": "Someone is told to ban sugar for life to stop bingeing. How would the CBT approach respond?",
+   "options": [
+    "Food avoidance should be reduced, as it makes bingeing more likely",
+    "Ban more foods for better results",
+    "Sugar is toxic for some, so agree",
+    "Ban sugar only on weekends"
    ],
    "answer": 0,
-   "why": "Meals stay as planned."
+   "why": "Trying to avoid foods raises vulnerability."
+  },
+  {
+   "type": "mc",
+   "q": "What did the alcohol data from CBT-E suggest?",
+   "options": [
+    "Treating the eating problem pushed people to drink",
+    "Heavy drinkers could not be treated",
+    "Alcohol had to be treated first",
+    "Heavy drinkers did about as well and drinking often fell"
+   ],
+   "answer": 3,
+   "why": "There was no sign of symptom substitution."
   }
  ]
 }

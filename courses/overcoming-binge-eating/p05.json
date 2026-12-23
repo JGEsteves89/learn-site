@@ -1,42 +1,144 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Three ways of dieting",
    "bullets": [
-    "Search results about the book. **The content of these two chapters was not found.** Ask the other reader."
+    "**Delaying** eating for as long as possible",
+    "**Restricting** the total amount",
+    "**Avoiding** certain 'forbidden' foods",
+    "Dieting is a response to bingeing **and** a cause of it"
    ]
   },
   {
-   "title": "What we do know",
+   "t": "key",
+   "term": "All-or-nothing thinking",
+   "def": "Seeing things in black and white: success or failure, good food or bad food. With **strict** dieting (exact rules), one small slip feels like total failure, and a binge follows."
+  },
+  {
+   "title": "Purging and other methods",
    "bullets": [
-    "Chapter 7 discusses the idea that binge eating is an **addiction**, like alcohol",
-    "**Fairburn's conclusion was not found**, so we do not guess it",
-    "Chapter 8 is about treatments. UK health guidance (NICE, not the book) starts with **guided self-help**: a book like this plus short support visits"
+    "**Vomiting** removes only about half the calories and encourages bigger binges",
+    "**Laxatives** and **diuretics** hardly affect or do not affect calories; they mainly remove water",
+    "Also diet pills, driven exercise and playing with fluid intake",
+    "Being underweight brings rigid thinking, low mood and social withdrawal"
+   ]
+  },
+  {
+   "title": "The core concern and how it shows",
+   "bullets": [
+    "**Overconcern**: judging self-worth mainly by shape and weight; it drives dieting and purging",
+    "In binge eating disorder it is more often dissatisfaction",
+    "**Body checking**: weighing often, mirrors, pinching, measuring, comparing",
+    "**Avoidance**: not weighing, not looking, hiding the body",
+    "Both keep the worries unchallenged",
+    "**Feeling fat** often mislabels low mood or body sensations"
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "The vicious circle",
+   "items": [
+    "Overconcern with shape and weight",
+    "Strict dieting",
+    "Broken rule",
+    "Binge",
+    "More concern, more dieting"
+   ],
+   "caption": "Each step feeds the next."
+  },
+  {
+   "t": "think",
+   "q": "A person says 'I ate one biscuit, the day is ruined, I may as well eat everything.' What is at work?",
+   "options": [
+    "Shape avoidance",
+    "Flushing",
+    "All-or-nothing thinking"
+   ],
+   "answer": 2,
+   "why": "One slip is treated as complete failure."
+  },
+  {
+   "title": "Wider effects",
+   "bullets": [
+    "Depression, anxiety, irritability, self-harm in some",
+    "Social events avoided; alcohol misuse in some",
+    "**Low self-esteem** and **perfectionism** are common",
+    "Much improves when eating improves. Lasting low mood or thoughts of death need professional help"
+   ]
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "**Mirror test**: stand back from a full-length mirror, have someone mark the top and bottom of your reflection, and measure it; it is about half your height",
+    "The lesson: mirrors are complex and what you 'see' is processed",
+    "Notice that close study of disliked body parts magnifies them",
+    "Notice that 'feeling fat' rises and falls while real shape stays stable"
    ]
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "What does Fairburn say: is binge eating an addiction? Why?",
-    "Which treatments does chapter 8 rate highest?"
+    "Why can dieting feel like the solution when it is part of the problem?",
+    "How are checking and avoiding two sides of the same worry?",
+    "Picture a pie chart of what people base their self-worth on. What makes a balanced one protective?"
    ]
   }
  ],
  "summary": [
-  "Chapter 7 and 8 content: **not found**",
-  "Guided self-help is a common **first step**"
+  "Strict dieting and all-or-nothing thinking feed binge eating.",
+  "Vomiting and laxatives work poorly and help keep bingeing going.",
+  "Overconcern with shape and weight is the engine of many eating disorders.",
+  "Checking, avoidance and feeling fat keep that concern alive.",
+  "Many mood and relationship problems ease when the eating problem does."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "What is a common first step for getting help with binge eating, according to this part?",
+   "q": "Why does vomiting tend to keep binge eating going?",
    "options": [
-    "Surgery",
-    "Guided self-help",
-    "A very strict diet"
+    "It removes all calories, so hunger returns at once",
+    "Belief that it 'works' weakens resistance and binges grow",
+    "It causes weight gain immediately",
+    "It makes people avoid food for weeks"
    ],
    "answer": 1,
-   "why": "Guided self-help is a common first step."
+   "why": "It takes away a brake on bingeing while removing only about half the calories."
+  },
+  {
+   "type": "mc",
+   "q": "A person weighs themselves many times a day and diets harder whether the number rises or stays the same. What is the problem?",
+   "options": [
+    "Daily changes mostly reflect water, and the habit keeps dieting going",
+    "They should weigh even more often for accuracy",
+    "Only avoiding the scales entirely is a problem",
+    "It is harmless if the weight is normal"
+   ],
+   "answer": 0,
+   "why": "Frequent weighing feeds worry over meaningless changes."
+  },
+  {
+   "type": "mc",
+   "q": "Which best describes 'overconcern' with shape and weight?",
+   "options": [
+    "Disliking one outfit",
+    "Wanting to be healthy",
+    "Judging one's worth largely by shape, weight and control of them",
+    "Exercising twice a week"
+   ],
+   "answer": 2,
+   "why": "Self-evaluation is narrowed to shape and weight."
+  },
+  {
+   "type": "mc",
+   "q": "Someone feels lonely and upset and then 'feels fat'. How does the chapter explain this?",
+   "options": [
+    "Their body changed within an hour",
+    "It is often a mislabelled emotion or body sensation",
+    "It only happens after large binges",
+    "It proves they are overweight"
+   ],
+   "answer": 1,
+   "why": "Unpleasant feelings get read as fatness."
   }
  ]
 }

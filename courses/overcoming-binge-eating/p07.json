@@ -1,90 +1,133 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "No single cause",
    "bullets": [
-    "A published **case study of a patient working through this book**, step by step, and the NHS workbook"
+    "Social, psychological and physical factors all play a part",
+    "There is more than one route in",
+    "Bulimia often starts with dieting; binge eating disorder often with long-term stress overeating",
+    "Course varies: short, recurring or lasting years"
    ]
   },
   {
    "t": "key",
-   "term": "Regular eating",
-   "def": "**3 meals and 2 or 3 snacks**, planned ahead."
+   "term": "Development and maintenance",
+   "def": "**Development** processes act before the problem starts. **Maintenance** processes keep it going afterwards. Prevention targets the first, treatment the second."
   },
   {
-   "title": "Why it works",
+   "title": "Social and personal risk",
    "bullets": [
-    "You do not get **over-hungry**",
-    "It stops grazing and picking",
-    "It gives the day a shape and steadies energy and mood"
+    "Pressure to be thin, as with fashion models and ballet",
+    "Being female, teenage or a young adult",
+    "Puberty, leaving home",
+    "Obesity in childhood or in parents"
    ]
   },
   {
-   "title": "How the patient did it",
+   "title": "Family and background",
    "bullets": [
-    "Planned **the evening before** when to eat",
-    "Set a phone reminder",
-    "After a binge, **still ate the next planned snack**"
+    "Eating disorders run in families: genes and environment may both matter",
+    "Family depression raises risk",
+    "Difficult childhood events raise risk of mental health problems in general",
+    "Common traits: **perfectionism** and **low self-esteem**",
+    "Dieting is a clear risk, though most dieters do not develop a disorder"
    ]
   },
   {
-   "title": "Also in this step",
+   "t": "flow",
+   "title": "What keeps it going",
+   "items": [
+    "Strict or extreme dieting",
+    "Binge eating",
+    "Purging that seems to 'undo' it",
+    "Concern about shape and weight",
+    "More dieting"
+   ],
+   "caption": "Moods and life events also feed the cycle."
+  },
+  {
+   "title": "Other influences",
    "bullets": [
-    "Advice on stopping vomiting and laxative use, for those who do that"
+    "Bingeing can **distract and calm**, so people rely on it for bad moods",
+    "Relationships can help or harm",
+    "The **desire to change** matters: deciding on a fresh start can be powerful"
    ]
   },
   {
    "t": "think",
-   "q": "You binged in the afternoon. What about the next planned time?",
+   "q": "To help someone who has binged for ten years, where should treatment mainly focus?",
    "options": [
-    "Skip it to make up for the binge",
-    "Keep it and eat as planned",
-    "Wait until the next day"
+    "On finding the one original cause",
+    "On the processes keeping the problem going now",
+    "On their parents' eating history"
    ],
    "answer": 1,
-   "why": "After a slip, go back to the plan."
-  },
-  {
-   "title": "Try this",
-   "bullets": [
-    "Write tomorrow's eating times now."
-   ]
+   "why": "Treatment targets maintenance."
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "What happens to your evening when you skip lunch?",
-    "Is it hard to eat the next snack after a binge? Why does the program ask it?"
+    "Why is it useful to separate causes from what keeps a problem going?",
+    "What might the Fiji example suggest about media and culture?",
+    "What could prompt someone to decide to change?"
    ]
   }
  ],
  "summary": [
-  "**3 meals + 2 or 3 snacks**",
-  "Plan the **day before**",
-  "After a slip, **go back to the plan**"
+  "Binge eating problems have many causes and several routes.",
+  "Starting factors differ from keeping-going factors.",
+  "Risk factors include pressure to diet, youth, family factors and certain traits.",
+  "Dieting, purging, moods, body concerns and relationships can maintain the problem.",
+  "Wanting to change is a key factor."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "After a binge, what should you do?",
+   "q": "What does the chapter conclude about causes?",
    "options": [
-    "Skip food until tomorrow",
-    "Eat the next planned meal or snack",
-    "Start a strict diet"
+    "One gene explains it",
+    "Dieting alone explains every case",
+    "There is no single cause",
+    "Childhood trauma is always the cause"
    ],
-   "answer": 1,
-   "why": "Skipping sets up the next binge."
+   "answer": 2,
+   "why": "Many factors combine."
   },
   {
    "type": "mc",
-   "q": "What is the main point of regular eating?",
+   "q": "A campaign tries to stop teenagers ever developing eating problems. Which processes should it target?",
    "options": [
-    "Eating as little as possible",
-    "Never eating snacks",
-    "Planned times, so hunger does not build up"
+    "Those that act before onset",
+    "Only those that keep existing problems going",
+    "Those linked to hospital care",
+    "Those that appear after years of illness"
    ],
-   "answer": 2,
-   "why": "Three meals and two or three snacks."
+   "answer": 0,
+   "why": "Prevention works on development factors."
+  },
+  {
+   "type": "mc",
+   "q": "A person binges after arguments because it blocks out the upset. Which maintaining process is this?",
+   "options": [
+    "Shape checking",
+    "Using bingeing to cope with bad moods",
+    "Genetic inheritance",
+    "Puberty"
+   ],
+   "answer": 1,
+   "why": "Bingeing distracts and calms, so it gets repeated."
+  },
+  {
+   "type": "mc",
+   "q": "What does research say about traumatic childhood events?",
+   "options": [
+    "They only lead to binge eating",
+    "They play no role in any disorder",
+    "They are unknown among patients",
+    "They raise risk of psychiatric disorder in general, not only eating disorders"
+   ],
+   "answer": 3,
+   "why": "The effect is not specific."
   }
  ]
 }

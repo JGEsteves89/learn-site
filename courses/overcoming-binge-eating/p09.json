@@ -1,76 +1,136 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Hospital is rarely needed",
    "bullets": [
-    "A published **case study of a patient working through this book**, step by step. **The book's exact problem-solving steps were not found**, so they are not listed here."
+    "Most people can be treated as outpatients",
+    "Bingeing may stop in hospital only because life there is different",
+    "Reasons to admit: suicide risk, physical health concerns, failed good outpatient care"
    ]
   },
   {
-   "title": "Why this step",
+   "title": "Medication",
    "bullets": [
-    "Many binges start with an **unpleasant event**, like an argument",
-    "If you solve problems early, fewer of them end in food"
+    "**Antidepressants** cut binge frequency by about 50 to 60% within weeks",
+    "The gain usually does not last, as dieting continues",
+    "They remain useful for clinical depression",
+    "No drug is accepted as a treatment for binge eating itself"
    ]
   },
   {
-   "title": "How to train it",
+   "t": "key",
+   "term": "CBT",
+   "def": "**Cognitive behaviour therapy**: a short therapy that works on thoughts and on actions. It has the strongest research support for binge eating problems, and effects tend to last."
+  },
+  {
+   "t": "flow",
+   "title": "Stages of CBT",
+   "items": [
+    "Map the problem, record eating, eat regularly, resist urges",
+    "Work on body concerns, avoided foods, dieting and triggers",
+    "Prevent relapse"
+   ],
+   "caption": "About 20 sessions over 20 weeks."
+  },
+  {
+   "title": "Other therapies",
    "bullets": [
-    "Practise on real problems, again and again",
-    "Afterwards, ask: **did my solution work?**",
-    "Aim to act **before** the problem grows"
+    "**IPT** (interpersonal psychotherapy) works on relationships",
+    "In bulimia it can match CBT but is much slower; CBT-E seems better",
+    "**Guided self-help**: a CBT programme with some support",
+    "Guided usually beats pure self-help and works very well for binge eating disorder"
    ]
   },
   {
-   "title": "A tool from the workbook: binge analysis",
+   "title": "Stepped care",
    "bullets": [
-    "Broke a food rule?",
-    "Lowered control (for example alcohol)?",
-    "Under-ate that day?",
-    "A bad event or mood?",
-    "Then: **what did I learn?**"
+    "Step 1: self-help, pure or guided",
+    "Step 2: one-to-one therapy, ideally CBT or CBT-E",
+    "If underweight (BMI, a weight-for-height measure, below 18.5), seek professional advice"
    ]
   },
   {
    "t": "think",
-   "q": "In a binge analysis, what are you mainly looking for?",
+   "q": "A person with recurrent binges who is not underweight has not tried any treatment. What does stepped care suggest first?",
    "options": [
-    "Only the last food eaten",
-    "Someone else to blame",
-    "The first thing that went wrong"
+    "Self-help, alone or guided",
+    "Admission to hospital",
+    "A lifelong course of medication"
    ],
-   "answer": 2,
-   "why": "Early links are the easiest to change."
+   "answer": 0,
+   "why": "Start simple and step up only if needed."
   },
   {
    "title": "Try this",
    "bullets": [
-    "Do a binge analysis of your last episode."
+    "Start with the self-help programme, with a supporter if possible",
+    "The supporter need not be a highly trained therapist; their job is to help you use the programme",
+    "If it does not help enough, seek CBT or CBT-E from a professional"
    ]
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "What are the book's problem-solving steps? Ask the other reader.",
-    "What is your most common trigger event?"
+    "What are the advantages of starting with the simplest treatment? Any risks?",
+    "Why might a therapy that changes dieting and body concerns last longer than a drug?",
+    "What kind of support would make guided self-help work well?"
    ]
   }
  ],
  "summary": [
-  "Events and moods can **set off** binges",
-  "**Practise** solving, then check the result"
+  "Most people can be treated without going into hospital.",
+  "Antidepressants help for a while but usually do not last.",
+  "CBT, especially CBT-E, is the leading treatment.",
+  "Guided or pure self-help is a sensible first step, unless underweight."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "Which is one of the four triggers in the binge analysis?",
+   "q": "Why do the benefits of antidepressants for bingeing often fade?",
    "options": [
-    "Drinking water",
-    "Sleeping well",
-    "Under-eating that day"
+    "They only work in hospital",
+    "The accompanying dieting is not changed",
+    "They increase binges after a week",
+    "They only help people who are underweight"
+   ],
+   "answer": 1,
+   "why": "Dieting persists and keeps triggering binges."
+  },
+  {
+   "type": "mc",
+   "q": "A person stops bingeing during a hospital stay. What should they expect?",
+   "options": [
+    "A permanent cure",
+    "That bingeing may return in normal life unless new skills are built",
+    "That outpatient care is pointless",
+    "That the problem was never real"
+   ],
+   "answer": 1,
+   "why": "The hospital only limits access, stress and privacy."
+  },
+  {
+   "type": "mc",
+   "q": "What is the role of the supporter in guided self-help?",
+   "options": [
+    "To prescribe drugs",
+    "To run full psychoanalysis",
+    "To help the person make the best use of the programme",
+    "To control all of their meals"
    ],
    "answer": 2,
-   "why": "Skipped meals are a classic trigger."
+   "why": "The programme leads; the supporter assists."
+  },
+  {
+   "type": "mc",
+   "q": "Which is the treatment of choice for someone seeking professional help?",
+   "options": [
+    "One-to-one CBT, ideally CBT-E",
+    "Appetite suppressants",
+    "Long-term psychoanalytic therapy",
+    "Routine hospital admission"
+   ],
+   "answer": 0,
+   "why": "CBT has the strongest evidence."
   }
  ]
 }

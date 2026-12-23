@@ -1,63 +1,136 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Two more signals",
    "bullets": [
-    "The chapter title, plus The author's **own research program (MB-EAT)** that the book is built on. **The chapter text was not found.**"
+    "**Stomach fullness**: weight and volume in the stomach.",
+    "**Body satiety**: energy and well-being (or heaviness) as nutrients reach the blood.",
+    "Regular overeating matters for weight. A few feasts a year do not."
    ]
   },
   {
    "t": "key",
-   "term": "Two kinds of fullness",
-   "def": "**Stomach fullness** is felt during the meal. **Body satiety** (enough nutrients) arrives later, so it is a poor stop signal."
+   "term": "Fullness scale",
+   "def": "1 is **not full at all**, 10 is **completely full**. 'Full enough' is often around 6 or 7. It is not simply the reverse of the hunger scale: a small snack can ease hunger without filling you."
   },
   {
-   "title": "Practice",
+   "t": "flow",
+   "title": "Water and treat practices",
+   "items": [
+    "Drink a large bottle of water fairly fast",
+    "Rate fullness: this is volume without food value",
+    "Later, eat half a small sweet snack",
+    "Wait 5 to 10 minutes and rate again",
+    "Finish and notice energy, mood and fullness"
+   ],
+   "caption": "They separate stomach fullness from body satiety."
+  },
+  {
+   "title": "Foods act differently",
    "bullets": [
-    "A **fullness meditation**",
-    "Stop when **moderately** full",
-    "Try it even at a **buffet**",
-    "\"Enough\" changes: less before exercise, more at a celebration"
+    "Compare equal calories: buttered popcorn, juice, a meal with protein.",
+    "Popcorn may fill fast but not last long.",
+    "The mixed meal may feel less full yet keep you satisfied longer."
+   ]
+  },
+  {
+   "title": "Leaving food",
+   "bullets": [
+    "Serve a bit more than you want, stop at enough, wait if unsure.",
+    "Save it or compost it. Extra bites each day add up.",
+    "Refuse hosts warmly and firmly. A chef does not know your needs."
+   ]
+  },
+  {
+   "title": "Distractions",
+   "bullets": [
+    "Screens, dark cinemas and lively talk make signals harder to notice.",
+    "You may plan for it: a smaller popcorn, or a lighter dinner."
    ]
   },
   {
    "t": "think",
-   "q": "Halfway through a meal, what does the book suggest?",
+   "q": "You set out to stop at 5 on the fullness scale but stopped at 7. How should you see it?",
    "options": [
-    "Finish the plate before thinking",
-    "Pause, rate your fullness, then decide",
-    "Stop at once, always"
+    "As progress: you can now tell 5 from 7",
+    "As proof you have no control",
+    "As a reason to stop using the scale"
    ],
-   "answer": 1,
-   "why": "Aim to stop at moderately full."
+   "answer": 0,
+   "why": "Noticing the difference is a real skill."
   },
   {
    "title": "Try this",
    "bullets": [
-    "Halfway through a meal, pause and rate fullness."
+    "Choose a fullness goal before a snack and before dinner.",
+    "Do the water and small treat practices.",
+    "Compare three foods of about the same calories on different days.",
+    "Deliberately leave food and watch which thoughts appear."
    ]
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Is leaving food hard for you? Why?"
+    "Whose voice do you hear when you leave food?",
+    "What polite sentence could you use with a pushy host?",
+    "Where is fullness hardest for you to notice?"
    ]
   }
  ],
  "summary": [
-  "Stop at **moderately** full"
+  "Stomach fullness and body satiety are different signals.",
+  "A 1 to 10 scale helps you stop at comfortable fullness.",
+  "Different foods with equal calories satisfy differently.",
+  "Leaving food is fine and often saves it for better enjoyment."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "Which signal comes too late to stop a meal?",
+   "q": "Why is water used to learn fullness?",
    "options": [
-    "Stomach fullness",
-    "Body satiety",
-    "Taste"
+    "It raises blood sugar quickly",
+    "It fills the stomach without nutrients",
+    "It removes hunger for the day",
+    "It improves taste"
    ],
    "answer": 1,
-   "why": "Digestion takes time."
+   "why": "It isolates the feeling of volume."
+  },
+  {
+   "type": "mc",
+   "q": "Ten minutes after a few cookies, Ben feels more energy but little stomach fullness. This is mainly:",
+   "options": [
+    "Taste satiety",
+    "An urge to surf",
+    "Body satiety",
+    "The compensation effect"
+   ],
+   "answer": 2,
+   "why": "Sugar is absorbed; the stomach is not very full."
+  },
+  {
+   "type": "mc",
+   "q": "A relative keeps offering more and you have had enough. What fits the advice?",
+   "options": [
+    "Eat it to be kind",
+    "Criticize the food",
+    "Leave the table",
+    "Decline warmly and firmly, or ask to take some home"
+   ],
+   "answer": 3,
+   "why": "You protect your limit and their feelings."
+  },
+  {
+   "type": "mc",
+   "q": "Which statement about hunger and fullness is right?",
+   "options": [
+    "They are separate processes that can overlap",
+    "They are exact opposites",
+    "Fullness cannot be felt until 20 minutes",
+    "Only heavy foods cause either"
+   ],
+   "answer": 0,
+   "why": "You can be less hungry and not yet full."
   }
  ]
 }

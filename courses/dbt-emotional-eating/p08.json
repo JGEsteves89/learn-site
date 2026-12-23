@@ -1,66 +1,136 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "The halfway check",
    "bullets": [
-    "The chapter list and exercise names from a **clinician training about this book**"
+    "Look honestly at what works and what does not",
+    "Gather your Diary Cards and chain analyses",
+    "Review without harsh judgment: accept where you are **and** keep working"
    ]
   },
   {
-   "title": "Halfway review",
+   "title": "First: are you engaged?",
    "bullets": [
-    "Are you reading, doing homework, practising skills?",
-    "**Plot your binges over time:** up, down or same?",
-    "Use more of what already works"
+    "Are you reading a chapter every week or two and doing exercises?",
+    "Are you doing the homework?",
+    "Filling in the Diary Card daily?",
+    "Doing a chain analysis at least weekly?",
+    "If not, name what gets in the way and plan around it",
+    "John saw work pressure and decided to make more room"
    ]
   },
   {
-   "title": "Look at triggers",
+   "title": "Second: what is the binge trend?",
    "bullets": [
-    "Which prompting events are most common?",
-    "Which can you **control or avoid**?",
-    "Which can you not, and need a skill for?"
+    "Count binges each week, including the week before you started",
+    "A **large binge** is a large amount plus loss of control; a **small** one is loss of control with less",
+    "A graph can help",
+    "**Much lower:** keep going, like finishing a course of antibiotics",
+    "**Somewhat lower:** do more of what works and add skills",
+    "**Same or higher:** recheck your commitment, then look at triggers and skill use"
    ]
   },
   {
-   "t": "think",
-   "q": "Why draw your binge count over several weeks?",
-   "options": [
-    "A trend tells you more than one bad day",
-    "One bad day shows everything",
-    "So you can punish yourself for high days"
+   "t": "flow",
+   "title": "Working with triggers",
+   "items": [
+    "List common prompting events",
+    "Sort: controllable or not",
+    "Reduce the controllable ones",
+    "Accept the others and use skills"
    ],
-   "answer": 0,
-   "why": "Look at the direction, not a single point."
+   "caption": "Example: give leftovers to guests instead of facing them alone."
+  },
+  {
+   "title": "Skills so far",
+   "bullets": [
+    "Renewing commitment, wise mind, diaphragmatic breathing",
+    "Dialectical thinking and observing",
+    "Nonjudgmental stance, one thing in the moment, being effective",
+    "Notice which you use less than about three times a week"
+   ]
   },
   {
    "title": "Try this",
    "bullets": [
-    "Draw your binge count for the last weeks."
+    "Plot your weekly binges and describe the pattern",
+    "Plan how to use your best skills more",
+    "For your top trigger, list the **earliest signs** (a tone of voice, a freezer door) and the skill to use at once",
+    "Use chain analysis both after a binge and **while** an urge is happening",
+    "Carry blank forms",
+    "Reread any earlier chapter you need"
    ]
+  },
+  {
+   "t": "think",
+   "q": "Someone's binges have nearly stopped, so they want to quit the program. What is the advice?",
+   "options": [
+    "Stop now, the job is done",
+    "Keep going, because later skills help protect the progress",
+    "Restart from the beginning"
+   ],
+   "answer": 1,
+   "why": "Cutting effort early can let binges return."
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "What got in the way of using the program?"
+    "Why can early success lower motivation?",
+    "How can someone ask others for help in reducing a trigger without blaming them?",
+    "What early warning signs are easy to miss before a strong urge?"
    ]
   }
  ],
  "summary": [
-  "**Measure** the trend",
-  "Separate triggers you **can** and **cannot** control"
+  "Check engagement first, then the binge trend.",
+  "Fit the plan to the trend you see.",
+  "Reduce triggers you can control and prepare for the rest.",
+  "Keep going even after good results."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "If a trigger cannot be controlled, you need:",
+   "q": "Binges have not dropped and commitment feels weak. What is suggested first?",
    "options": [
-    "A skill to handle it",
-    "To give up",
-    "To ignore it"
+    "Revisit the Chapter 2 work on commitment",
+    "Start a strict diet",
+    "Stop keeping records"
    ],
    "answer": 0,
-   "why": "That is what later chapters add."
+   "why": "The commitment is the base."
+  },
+  {
+   "type": "mc",
+   "q": "Which trigger is most controllable?",
+   "options": [
+    "A boss's mood",
+    "Leftovers left in the kitchen after a party",
+    "A stranger's criticism"
+   ],
+   "answer": 1,
+   "why": "Food can be packed up and given away."
+  },
+  {
+   "type": "mc",
+   "q": "Why list the earliest signs of a trigger?",
+   "options": [
+    "To judge who caused it",
+    "To avoid keeping a Diary Card",
+    "So a skill can start before the urge builds"
+   ],
+   "answer": 2,
+   "why": "Early action is easier."
+  },
+  {
+   "type": "mc",
+   "q": "How should a poor review be approached?",
+   "options": [
+    "Observe the facts without judging, then decide what works",
+    "Call yourself a failure to build drive",
+    "Ignore the data"
+   ],
+   "answer": 0,
+   "why": "A nonjudgmental, effective stance."
   }
  ]
 }

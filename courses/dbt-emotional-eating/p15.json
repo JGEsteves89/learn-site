@@ -1,0 +1,107 @@
+{
+ "slides": [
+  {
+   "title": "Where the evidence comes from",
+   "bullets": [
+    "Five clinical trials of DBT adapted for eating problems form the basis",
+    "A **wait-list control** is a group that waits for treatment, used for comparison",
+    "The early studies used **trained therapists**",
+    "DBT here means dialectical behavior therapy, adapted for eating"
+   ]
+  },
+  {
+   "title": "Therapist-led studies",
+   "bullets": [
+    "**2000:** small group trial, 11 women; 82% stopped bingeing, 70% held it at 6 months",
+    "**2001:** 44 women; 89% stopped with DBT against 12% waiting; 56% still free at 6 months",
+    "**Bulimia, 2001:** 31 women; binges and **purges** (getting rid of food, for example by vomiting) fell sharply; the waiting group did not change much"
+   ]
+  },
+  {
+   "title": "Against another therapy",
+   "bullets": [
+    "**2010:** 101 men and women; comparison therapy focused on self-esteem",
+    "At the end, 64% had stopped with DBT against 36%",
+    "At 12 months: 64% against about 43%",
+    "More follow-up data was missing in the comparison group, which makes that result less clear"
+   ]
+  },
+  {
+   "title": "Testing self-help",
+   "bullets": [
+    "60 people; DBT manual plus up to six 20-minute phone calls, against waiting",
+    "At 13 weeks: 50% of finishers and 40% of all who started had stopped; 3% of those waiting",
+    "Six months later, 75% of those who had stopped were still free (the introduction says almost 70%)",
+    "Others binged less on average"
+   ]
+  },
+  {
+   "title": "What is still open",
+   "bullets": [
+    "The self-help test had a therapist available, so it was **guided**",
+    "A further study was funded to compare guided self-help, unguided self-help and another therapy",
+    "The appendix reports no results for it"
+   ]
+  },
+  {
+   "t": "think",
+   "q": "A reader says the research proves the book works fully alone for everyone. What is accurate?",
+   "options": [
+    "Yes, all the trials had no therapist",
+    "The self-help trial offered phone support, and not everyone stopped bingeing",
+    "There were no trials at all"
+   ],
+   "answer": 1,
+   "why": "The evidence has clear limits."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Why does comparing with another therapy tell more than comparing with waiting?",
+    "How much do small groups and dropouts change your trust in a result?",
+    "What could explain the gap between finishers and all who started?"
+   ]
+  }
+ ],
+ "summary": [
+  "Several trials support DBT adapted for binge eating and bulimia.",
+  "Most used trained therapists.",
+  "Guided self-help did clearly better than waiting.",
+  "Evidence for fully unguided use was still being studied."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What is a wait-list control?",
+   "options": [
+    "A group that waits, used to compare results",
+    "A group that gets double treatment",
+    "A list of foods to avoid"
+   ],
+   "answer": 0,
+   "why": "It shows change without treatment."
+  },
+  {
+   "type": "mc",
+   "q": "What made the 12-month result in the 2010 study harder to read?",
+   "options": [
+    "No group received therapy",
+    "Much more data was missing in the comparison group",
+    "Only one person took part"
+   ],
+   "answer": 1,
+   "why": "Uneven missing data can bias results."
+  },
+  {
+   "type": "mc",
+   "q": "How was the self-help program supported in its trial?",
+   "options": [
+    "Weekly group therapy",
+    "No material at all",
+    "A manual and optional short phone calls"
+   ],
+   "answer": 2,
+   "why": "It was guided self-help."
+  }
+ ]
+}

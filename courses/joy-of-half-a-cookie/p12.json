@@ -1,57 +1,137 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "t": "key",
+   "term": "Power of Choice",
+   "def": "A quick pause with two questions: **What is calling me?** and **Why is it calling me?** Body signals and food knowledge guide the answer."
+  },
+  {
+   "title": "Spot the 'why'",
    "bullets": [
-    "The chapter title and the author's website. **The chapter content was not found.**"
+    "Real reasons: you want it, you are hungry, you need it to last.",
+    "Automatic ones: 'I always have this', 'it is cheaper', 'everyone is', 'I should'."
    ]
   },
   {
-   "title": "What the site says about choosing",
+   "t": "flow",
+   "title": "Practice ladder",
+   "items": [
+    "Two similar healthy foods",
+    "A sweet and a salty snack",
+    "One item type at the supermarket",
+    "A restaurant meal",
+    "A buffet"
+   ],
+   "caption": "Each step is harder than the one before."
+  },
+  {
+   "title": "At the store",
    "bullets": [
-    "Choose for **satisfaction and health**",
-    "Drop the **food police**, use gentle self-acceptance",
-    "Some foods or places call you more loudly than others: notice it"
+    "Pick one category and a small **experiment budget**.",
+    "Sample, compare, and keep what you truly enjoy.",
+    "A bargain that stays in the cupboard saves nothing."
+   ]
+  },
+  {
+   "title": "At a restaurant",
+   "bullets": [
+    "Order what you want, not just the meal deal.",
+    "Think about hunger and your next meal.",
+    "Pause during the meal. Sharing or taking food home is fine."
+   ]
+  },
+  {
+   "title": "At a buffet",
+   "bullets": [
+    "**Look** at everything first. **Sample** small amounts.",
+    "Allow yourself to go back, and plan to **leave food**.",
+    "Aim to be 'very picky': quality over quantity.",
+    "Keep checking hunger, taste and fullness."
    ]
   },
   {
    "t": "think",
-   "q": "What is the aim of saying why you chose a meal?",
+   "q": "Why can allowing seconds at a buffet give you more control?",
    "options": [
-    "To make it a choice, not an autopilot",
-    "To justify yourself to others",
-    "To make sure it is a diet food"
+    "Because seconds have fewer calories",
+    "Because you can start small and return only for the best",
+    "Because you must finish every plate"
    ],
-   "answer": 0,
-   "why": "Choose on purpose."
+   "answer": 1,
+   "why": "No need to pile everything on the first plate."
   },
   {
    "title": "Try this",
    "bullets": [
-    "At your next meal, say why you chose it."
+    "Choose between two healthy foods, then a sweet and a salty one, rating taste.",
+    "Try several kinds of one item from the store.",
+    "Before ordering, ask what you want and why.",
+    "With children, think out loud: 'Three bites was just right.'"
    ]
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "What does chapter 12 add about choice? Ask the other reader."
+    "Which 'should' decides most of your choices?",
+    "How would you walk through a buffet differently?",
+    "What would you welcome back into your life if you trusted your choices?"
    ]
   }
  ],
  "summary": [
-  "Choose **on purpose**"
+  "Ask what you want and why before you choose.",
+  "Practice from easy choices to hard places.",
+  "Choosing what you truly like can mean eating less.",
+  "Buffets and restaurants can be handled by sampling and picking the best."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "You want to choose a meal the mindful way. What do you do?",
+   "q": "Which question pair is at the center of this skill?",
    "options": [
-    "Take whatever comes first, without thinking",
-    "Choose it on purpose, noticing why",
-    "Follow a list of forbidden foods"
+    "How many calories, and how much fat?",
+    "Is it healthy, and is it cheap?",
+    "What is calling me, and why?",
+    "Who is watching, and what will they think?"
+   ],
+   "answer": 2,
+   "why": "It shows both desire and influences."
+  },
+  {
+   "type": "mc",
+   "q": "A woman used to order the biggest burger meal. Choosing mindfully, she:",
+   "options": [
+    "Ordered only salad",
+    "Stopped going there",
+    "Ordered the same but ate slower",
+    "Got smaller items she really wanted and enjoyed them more"
+   ],
+   "answer": 3,
+   "why": "She saved many calories without guilt."
+  },
+  {
+   "type": "mc",
+   "q": "While choosing between two healthy foods, a man wants to finish a bag of carrots because they 'do not count'. What is the concern?",
+   "options": [
+    "It feeds a habit of compulsive eating",
+    "Carrots are unhealthy",
+    "It breaks taste satiety",
+    "Carrots cannot be tasted"
+   ],
+   "answer": 0,
+   "why": "The pattern matters, not only calories."
+  },
+  {
+   "type": "mc",
+   "q": "At a buffet, a diner skips fried food they long for and takes greens they do not want. The advice is:",
+   "options": [
+    "Keep doing that",
+    "Take some of what you want and leave what you do not",
+    "Avoid buffets",
+    "Take large amounts of both"
    ],
    "answer": 1,
-   "why": "The idea of this part is to choose on purpose."
+   "why": "Choose from real wishes, not 'shoulds'."
   }
  ]
 }

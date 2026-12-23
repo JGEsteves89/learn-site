@@ -1,72 +1,150 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "The pattern",
    "bullets": [
-    "A published **case study of a patient working through this book**, step by step"
+    "**Three meals** and **two or three snacks** every day, all planned",
+    "This pushes aside most binges",
+    "Eat by the plan, not by hunger or urges, which are unreliable for now"
    ]
   },
   {
-   "title": "The last step",
+   "t": "flow",
+   "title": "A sample day",
+   "items": [
+    "Breakfast",
+    "Snack",
+    "Lunch",
+    "Snack",
+    "Evening meal",
+    "Evening snack"
+   ],
+   "caption": "Gaps of no more than about 4 hours. Exact times do not matter."
+  },
+  {
+   "title": "How to do it",
    "bullets": [
-    "Take stock of your progress",
-    "Plan how to deal with **setbacks**"
+    "Plan the times in advance",
+    "Do not skip meals or snacks",
+    "Do not eat in between",
+    "What you eat matters less at this stage, but eat **enough**",
+    "Do not make up for it by vomiting or using laxatives",
+    "If things go wrong, get back on track at the next meal",
+    "If eating is very chaotic, start with the morning and add meals gradually"
    ]
   },
   {
-   "title": "Give it time",
+   "title": "Purging",
    "bullets": [
-    "The last steps can take **many months**",
-    "Keep using the parts that helped you most",
-    "Recovery often continues after the program ends"
+    "Vomiting that only follows binges fades as binges fade",
+    "Wait out urges, perhaps in company; other vomiting needs professional help",
+    "Make a firm decision to stop laxatives or diuretics",
+    "If used most days, phase out, for example by halving each week; see a doctor if swelling appears"
    ]
   },
   {
-   "t": "key",
-   "term": "Lapse",
-   "def": "A slip back. **Notice it early**, then restart records and regular eating."
+   "title": "Eating in and out",
+   "bullets": [
+    "Eat at set places, at a table, sitting, without screens",
+    "Have only the planned amount in reach",
+    "Slow down; it is fine to leave food",
+    "Say no politely to extra helpings",
+    "Pause between courses; plan your plate at buffets"
+   ]
+  },
+  {
+   "title": "Shopping and cooking",
+   "bullets": [
+    "Keep few binge foods at home",
+    "Stock foods you feel comfortable with",
+    "Shop with a list, not hungry",
+    "Avoid tasting while cooking"
+   ]
   },
   {
    "t": "think",
-   "q": "Why write now what you will do the day after a binge?",
+   "q": "Someone binges at 4 pm and plans to skip the evening meal to make up for it. What does Step 2 say?",
    "options": [
-    "A written plan beats deciding while upset",
-    "It makes a binge more likely to be fun",
-    "It means you never need to review again"
+    "Eat the next planned meal anyway",
+    "Good, skipping balances the binge",
+    "Wait until the next day to restart"
    ],
    "answer": 0,
-   "why": "Spot setbacks early and restart what helped."
+   "why": "Skipping makes another binge more likely."
   },
   {
    "title": "Try this",
    "bullets": [
-    "Write what you will do the day after a binge."
+    "Write the day's planned meal and snack times at the top of the record",
+    "Keep up monitoring and weekly weighing",
+    "Wear loose clothes and distract yourself if you feel full",
+    "Review twice a week: planning, skipping, gaps, eating in between, getting back on track, flexibility, purging",
+    "Move on when you have 6 or 7 change days, even if the pattern is not perfect"
    ]
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "What is your early warning sign?",
-    "Which one habit would you never drop?"
+    "Why might planned eating reduce binges more than willpower alone?",
+    "Which part of this pattern would be hardest on a busy day, and how could it be adjusted?",
+    "Why is 'the whole day is ruined' such a risky thought?"
    ]
   }
  ],
  "summary": [
-  "Plan for **setbacks**",
-  "Spot them **early**",
-  "Change takes **months**"
+  "Regular eating is the single most important change.",
+  "Plan three meals and two or three snacks with short gaps.",
+  "Do not skip or compensate, and get back on track quickly.",
+  "Practical rules for meals, shopping and cooking make it easier."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "What should you do at a lapse?",
+   "q": "What should decide when you eat at this stage?",
    "options": [
-    "Give up",
-    "Hide it and diet hard",
-    "Notice it early and restart what helped"
+    "Feelings of hunger",
+    "Urges to eat",
+    "The plan made for the day",
+    "The number on the scale"
    ],
    "answer": 2,
-   "why": "Monitoring and regular eating come back first."
+   "why": "Hunger and fullness signals are often disrupted."
+  },
+  {
+   "type": "mc",
+   "q": "What is the longest usual gap between planned eating times?",
+   "options": [
+    "About 4 hours",
+    "About 8 hours",
+    "A whole morning and afternoon",
+    "There is no guide"
+   ],
+   "answer": 0,
+   "why": "Long gaps build pressure to eat."
+  },
+  {
+   "type": "mc",
+   "q": "A friend keeps adding food to your plate after you said no. What is advised?",
+   "options": [
+    "Eat it to be polite",
+    "Eat it and skip the next meal",
+    "Leave it untouched",
+    "Take it home for later"
+   ],
+   "answer": 2,
+   "why": "You need not eat unplanned food."
+  },
+  {
+   "type": "mc",
+   "q": "Why eat enough at meals and snacks?",
+   "options": [
+    "To gain weight quickly",
+    "Eating too little raises the risk of bingeing",
+    "So that exercise is possible at night",
+    "It does not matter at all"
+   ],
+   "answer": 1,
+   "why": "Restriction creates pressure to eat."
   }
  ]
 }

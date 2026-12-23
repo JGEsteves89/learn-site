@@ -1,92 +1,116 @@
 {
  "slides": [
   {
-   "title": "Why this book",
+   "title": "Who the book is for",
    "bullets": [
-    "Author: **Christopher G. Fairburn**, professor of psychiatry at Oxford",
-    "It has the **strongest research** of the three: UK health guidance (NICE) puts this kind of guided self-help first",
-    "Good if you **skip meals or diet hard**, then lose control later",
-    "In Portuguese: **Vencendo a Compulsão Alimentar** (Brazil, Artmed)"
+    "Anyone who has trouble **controlling their eating**",
+    "Any age, any gender, any weight",
+    "**Part I** gives the facts",
+    "**Part II** is a self-help programme"
    ]
   },
   {
-   "t": "flow",
-   "title": "The circle that keeps binges going",
-   "items": [
-    "Strict rules about food",
-    "Long gaps, hunger, tension",
-    "One rule gets broken",
-    "\"I already failed\": binge",
-    "Guilt, then even stricter rules"
-   ],
-   "caption": "The program breaks the circle early, at the strict rules."
+   "title": "A tested programme",
+   "bullets": [
+    "The first edition came out in 1995",
+    "Its programme has been studied in many **clinical trials** (controlled tests with patients)",
+    "It works alone or with outside support",
+    "In the UK, doctors can prescribe the book"
+   ]
   },
   {
    "t": "key",
-   "term": "Regular eating",
-   "def": "**3 meals and 2 or 3 planned snacks** a day, planned ahead. This comes before trying to lose weight."
+   "term": "CBT-E",
+   "def": "**Enhanced cognitive behaviour therapy**: an improved treatment that works on eating habits and on the thinking behind them. Part II is a self-help version of it."
   },
   {
-   "title": "The steps, one at a time",
+   "title": "What is new in this edition",
    "bullets": [
-    "**Write down** what you eat, when, and what was going on",
-    "Eat **regularly**",
-    "Have a list of **other things to do** when the urge comes",
-    "**Solve problems** that set off binges",
-    "Loosen **food rules**, then plan for bad days"
+    "A new way of mapping what keeps an eating problem going",
+    "Better ways to get eating back under control",
+    "More work on worries about **shape and weight**",
+    "Much more on preventing **relapse** (the problem coming back)",
+    "Covers all kinds of binge eating, including in anorexia nervosa"
+   ]
+  },
+  {
+   "title": "One important limit",
+   "bullets": [
+    "The programme suits anyone with a binge eating problem who is **not substantially underweight**",
+    "Underweight people need more than self-help"
    ]
   },
   {
    "t": "think",
-   "q": "Why write down when you lose control and what came before?",
+   "q": "Someone wants to skip straight to the programme in Part II. What does the author advise?",
    "options": [
-    "To see the pattern and know what to change first",
-    "To punish yourself for it",
-    "To count calories exactly"
+    "Go ahead, Part I is optional background",
+    "Read Part I first, at least Chapters 1, 4 and 5",
+    "Read only the last chapter of Part I"
    ],
-   "answer": 0,
-   "why": "The pattern may be a long gap, a mood or a place."
+   "answer": 1,
+   "why": "Part I explains the problem and why it keeps itself going. You need that to benefit from the programme."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Read Part I before starting the programme",
+    "At the very least read **Chapters 1, 4 and 5**",
+    "Unsure if you binge? Read those chapters and see if you recognise yourself",
+    "If you do, go to the start of Part II and weigh the pros and cons of changing"
+   ]
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Why might people want to jump straight to the programme, and what could they miss?",
+    "What is the difference between knowing facts about a problem and changing it?",
+    "Does it matter to you that a self-help programme has been tested in trials? Why?"
+   ]
   }
  ],
  "summary": [
-  "Strict dieting and long gaps **feed** binges",
-  "Start by **writing down**, then eat **regularly**",
-  "Work **one step at a time**",
-  "A slip is information, **not failure**"
+  "The book has two parts: facts first, then a self-help programme.",
+  "The programme is a self-help version of CBT-E and has a strong research base.",
+  "Read Part I before Part II, at least Chapters 1, 4 and 5.",
+  "The programme is not meant for people who are substantially underweight."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "In this book, what often sets up a binge?",
+   "q": "What is Part II of the book?",
    "options": [
-    "Eating three meals",
-    "Strict rules and long gaps without food",
-    "Writing things down"
-   ],
-   "answer": 1,
-   "why": "Hunger plus a broken rule leads to all-or-nothing eating."
-  },
-  {
-   "type": "mc",
-   "q": "What does \"regular eating\" mean?",
-   "options": [
-    "Leaving as long as you can between meals",
-    "Eating whenever an urge arrives",
-    "Planned meals and snacks, decided ahead"
+    "A history of eating disorders",
+    "A list of medicines",
+    "A self-help programme based on CBT-E",
+    "A set of weight-loss diets"
    ],
    "answer": 2,
-   "why": "Long gaps feed binges."
+   "why": "Part I gives facts and Part II gives the programme."
   },
   {
    "type": "mc",
-   "q": "What is one of the first steps?",
+   "q": "A person is not sure whether their eating counts as binge eating. What is suggested?",
    "options": [
-    "Write down what you eat and what was going on",
-    "Cut all sugar",
-    "Weigh yourself several times a day"
+    "Read Chapters 1, 4 and 5 and see if they recognise themselves",
+    "Start the programme at once to find out",
+    "Wait until the problem gets worse",
+    "Weigh themselves every day for a month"
    ],
    "answer": 0,
-   "why": "Noticing the pattern comes first."
+   "why": "Those key chapters describe the problem."
+  },
+  {
+   "type": "mc",
+   "q": "For whom is the self-help programme not suitable as it stands?",
+   "options": [
+    "People who are overweight",
+    "People who are substantially underweight",
+    "Men",
+    "People who never vomit"
+   ],
+   "answer": 1,
+   "why": "The book makes this exception clearly."
   }
  ]
 }

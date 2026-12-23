@@ -1,65 +1,138 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "t": "key",
+   "term": "Mindfulness",
+   "def": "**Paying attention on purpose, without judging**, to your inner world (body, feelings, thoughts) and outer world. Anyone can learn it, with any beliefs."
+  },
+  {
+   "title": "Attention can be trained",
    "bullets": [
-    "An **interview with the author** about the book. The chapter text was not found."
+    "Meditation, such as following the breath, builds the skill.",
+    "The same skill later helps you notice hunger, fullness, cravings and enjoyment.",
+    "The **wandering mind** chatters. The **wise mind** appears when it quiets, with a broader view."
    ]
   },
   {
-   "title": "Her own story",
+   "title": "Mindless eating",
    "bullets": [
-    "She was caught in **under-eating by day, over-eating at night**",
-    "Allowing herself favourite foods and really tasting them helped her notice hunger, fullness and enjoyment"
+    "Popcorn at the movies: the hand moves while attention is on the screen.",
+    "Triggers like a candy jar or a friend's chips act very fast.",
+    "It can leave you **too full and still unsatisfied**.",
+    "The more you eat without noticing, the less you enjoy."
    ]
   },
   {
-   "title": "The program",
+   "title": "Restricted eating",
    "bullets": [
-    "**MB-EAT**: meditation + mindful eating + healthy eating choices",
-    "Tested in studies: less binge eating and more sense of control",
-    "The book turns the group program into a **do-it-yourself** plan"
+    "The opposite extreme: watching every bite and sorting food into yes and no.",
+    "Strict rules can feel simple, but temptations are everywhere.",
+    "'What you resist, persists': banned foods take up more of your mind.",
+    "Breaking a rule often swings you back to mindless eating."
    ]
   },
   {
-   "title": "Honest limit",
+   "t": "flow",
+   "title": "The middle way",
+   "items": [
+    "Mindless eating",
+    "Mindful eating: flexible, conscious, enjoyable",
+    "Restricted eating"
+   ],
+   "caption": "Not swinging between the ends, but finding balance."
+  },
+  {
+   "title": "The nine principles",
    "bullets": [
-    "In her own words, weight loss was **modest** (about one pound a week, short term). Long-term weight loss is **not proven**"
+    "Only you know what your body needs. No food is bad.",
+    "**Calories do count**. Inner and outer wisdom work together.",
+    "Use thoughts and feelings to learn, not to punish.",
+    "Willpower and guilt bring struggle. You will always have a relationship with food.",
+    "Joy can be in every bite. Life is much more than eating."
    ]
   },
   {
    "t": "think",
-   "q": "Someone skips food all day and overeats at night. What is likely going on?",
+   "q": "Bob loves all-you-can-eat buffets with a friend and wants to lose weight. What did the author help him do?",
    "options": [
-    "The skipping in the day feeds the night",
-    "Night eating is only about willpower",
-    "The two have nothing to do with each other"
+    "Stop going to buffets",
+    "Keep going, and savor small amounts of what he most wants",
+    "Go, but eat only salad"
    ],
-   "answer": 0,
-   "why": "This was the cycle the author described."
+   "answer": 1,
+   "why": "He kept the friendship and the fun, and stopped overeating."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "This week, stop and really notice one thing: a sunset, a flower, a face.",
+    "Do not judge it or put words on it. Just be there.",
+    "That simple moment is already mindfulness."
+   ]
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Is this a diet? The author says no. Do you agree?"
+    "Do you lean more to mindless or to restricted eating? Give an example.",
+    "Which of the nine principles is hardest to believe?",
+    "The author sees 'food addiction' as mostly psychological. What do you think of that view?"
    ]
   }
  ],
  "summary": [
-  "Born from **day restriction, night overeating**",
-  "Less struggle; weight change is **slow**"
+  "Mindfulness is deliberate, non-judging attention, and it can be trained.",
+  "Mindless eating raises intake and lowers enjoyment.",
+  "Restricted eating gives forbidden food more power.",
+  "Mindful eating is the flexible middle way, guided by nine principles."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "What vicious cycle did the author describe?",
+   "q": "After swearing off sugar, Lia thinks about sweets all day. What explains this best?",
    "options": [
-    "Exercising too much",
-    "Only eating sweets",
-    "Under-eating by day, over-eating at night"
+    "Her body needs more sugar than others",
+    "Resisting a food can strengthen the desire for it",
+    "She has not restricted enough foods",
+    "Mindfulness always increases cravings"
+   ],
+   "answer": 1,
+   "why": "Struggle gives the food more attention and power."
+  },
+  {
+   "type": "mc",
+   "q": "What is a mark of mindless eating?",
+   "options": [
+    "Planning meals with care",
+    "Stopping when flavor fades",
+    "Feeling uncomfortably full yet unsatisfied",
+    "Refusing all desserts"
    ],
    "answer": 2,
-   "why": "Mindfulness helped break it."
+   "why": "Signals of hunger, fullness and enjoyment are missed."
+  },
+  {
+   "type": "mc",
+   "q": "Why does sitting and following the breath help with eating?",
+   "options": [
+    "It trains attention that you can then use on body signals",
+    "It burns a lot of food energy",
+    "It removes all triggers",
+    "It makes food taste worse"
+   ],
+   "answer": 0,
+   "why": "The skill transfers to hunger, fullness and cravings."
+  },
+  {
+   "type": "mc",
+   "q": "Which statement fits the principle 'there are no bad foods'?",
+   "options": [
+    "All foods are equally nutritious",
+    "Calories no longer matter",
+    "Nobody should ever avoid a food",
+    "Foods differ in value, but none is banned unless you need that"
+   ],
+   "answer": 3,
+   "why": "Foods vary; small tastes can fit a balanced diet."
   }
  ]
 }

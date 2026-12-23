@@ -1,77 +1,138 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Learn from the past",
    "bullets": [
-    "The chapter list and exercise names from a **clinician training about this book**"
+    "Hard habits usually **serve a purpose**",
+    "Look at why earlier attempts did not work",
+    "Look at what helped, even for a short time",
+    "Spot factors and patterns, such as certain days, people or routines",
+    "Binges may feel random, but they happen for reasons"
    ]
   },
   {
-   "title": "Goal of the chapter",
+   "title": "Both sides of bingeing",
    "bullets": [
-    "Commit to **using the book** and to **stopping binge eating**"
+    "**Pros** may include comfort, escape, reward, or a reason to avoid challenges",
+    "**Cons** may include shame, health harm, secrecy, hiding and low self-esteem",
+    "Pros act right away, so they can hide the longer-term cons",
+    "Ask whether bingeing fits with a truly satisfying life, not just getting by"
    ]
   },
   {
-   "title": "Exercises",
+   "t": "key",
+   "term": "Values",
+   "def": "Your principles about what matters most, such as health, family, creativity or honesty. You check whether bingeing helps or gets in the way of each one."
+  },
+  {
+   "title": "Why commit, not just try",
    "bullets": [
-    "What have you tried before, and why did it not last?",
-    "What helped, even for a while?",
-    "**Advantages and disadvantages** of binge eating",
-    "Pick your **5 most important values**",
-    "What would life be without binge eating?",
-    "**Write** your commitment"
+    "People who state or sign a commitment are more likely to follow through",
+    "\"I'll try\" leaves a door open to bingeing",
+    "A commitment means you do not re-argue the choice during stress",
+    "The promise has two parts: **stop binge eating** and **turn to this program first**",
+    "Deciding it is not the right time is also allowed, but check you are not downplaying harm out of fear"
    ]
   },
   {
-   "title": "Cards to carry",
+   "title": "Common worries",
    "bullets": [
-    "Pros and cons card",
-    "Commitment card",
-    "Motivation card, and practise using them"
+    "**Not sure I can keep it:** commit for this one moment",
+    "**I am sure I will fail:** saying there is no hope lowers the chance of success",
+    "**A better life seems impossible:** it can be scary to want that much",
+    "**A goal can still be worth having** even if you may fall short"
    ]
-  },
-  {
-   "t": "think",
-   "q": "On a hard day, how can your values help?",
-   "options": [
-    "They make urges impossible",
-    "They replace the need for any skill",
-    "They give you your own reason to keep going"
-   ],
-   "answer": 2,
-   "why": "Ask which value binge eating works against."
   },
   {
    "title": "Try this",
    "bullets": [
-    "Which value does binge eating work against?"
+    "List why past attempts failed and what helped",
+    "Write pros and cons of bingeing and compare them",
+    "Pick your **top five values** and link each to bingeing",
+    "Picture daily life without binges",
+    "Write your commitment in your own words"
    ]
+  },
+  {
+   "title": "Try this: carry cards",
+   "bullets": [
+    "**Pros and cons card:** five worst results of bingeing, five best results of stopping",
+    "**Commitment card:** your own promise",
+    "**Motivation card:** ideas that struck you",
+    "Keep them on paper or on your phone",
+    "Read them at least once a day and when an urge comes, with a few deep breaths"
+   ]
+  },
+  {
+   "t": "think",
+   "q": "A reader says, \"I cannot sign. I don't know if I can keep this forever.\" What fits the chapter?",
+   "options": [
+    "Wait until all the skills are learned",
+    "Commit for the present moment and turn to the program first",
+    "Promise only to try when it feels easy"
+   ],
+   "answer": 1,
+   "why": "The commitment is about now; the future is met one moment at a time."
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "What is one honest advantage of bingeing?",
-    "Which five values did you pick?"
+    "What can bingeing give a person that another activity would need to replace?",
+    "Is there a real difference between \"I will try\" and \"I commit\"? When might firm wording backfire?",
+    "Which values are most often squeezed out by a habit like this?"
    ]
   }
  ],
  "summary": [
-  "Look at **both sides** honestly",
-  "Link stopping to your **values**",
-  "Keep **cards** with you"
+  "Understand what bingeing does for you before trying to stop it.",
+  "Compare pros, cons, values and the life you want.",
+  "Commit to stopping and to using the program first.",
+  "Cards keep your reasons close when urges come."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "What goes on the cards?",
+   "q": "Why does the chapter ask you to list advantages of bingeing?",
    "options": [
-    "Your reasons and commitment",
-    "A calorie list",
-    "Your weight history"
+    "Behaviors that are hard to change usually serve a purpose worth understanding",
+    "To show that bingeing is a healthy habit",
+    "To decide which foods to keep at home"
    ],
    "answer": 0,
-   "why": "They are used in hard moments."
+   "why": "Knowing what it does for you is a step to stopping."
+  },
+  {
+   "type": "mc",
+   "q": "Why can the pros win in the moment?",
+   "options": [
+    "They are always more important than the cons",
+    "They are felt right away, while the cons come later",
+    "There are no real cons"
+   ],
+   "answer": 1,
+   "why": "Quick relief hides delayed harm."
+  },
+  {
+   "type": "mc",
+   "q": "A person values honesty but hides binges and makes excuses. What does the values exercise show them?",
+   "options": [
+    "Their values are wrong",
+    "Values have nothing to do with eating",
+    "A gap between the behavior and what matters to them"
+   ],
+   "answer": 2,
+   "why": "Seeing the gap can add motivation."
+  },
+  {
+   "type": "mc",
+   "q": "When is the Commitment card most useful?",
+   "options": [
+    "Daily and when an urge to binge arrives",
+    "Only after a binge, as a punishment",
+    "Once, on the day it is written"
+   ],
+   "answer": 0,
+   "why": "Regular reading keeps the decision alive."
   }
  ]
 }

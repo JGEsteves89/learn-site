@@ -1,71 +1,128 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Two truths at once",
    "bullets": [
-    "The chapter list and exercise names from a **clinician training about this book**, with the book's example as quoted in that training"
+    "**Dialectical thinking** holds two seemingly opposite views together",
+    "It sees the many shades between black and white",
+    "Example: \"I ate more than planned, **and** I am recommitting now\"",
+    "Wise mind thinks this way"
+   ]
+  },
+  {
+   "title": "The athlete and the commitment",
+   "bullets": [
+    "Commit **100%** to no bingeing, like an athlete aiming only for gold",
+    "If a setback comes, accept it, learn and return to the goal",
+    "This is called **failing well**",
+    "Careful: \"binge now, start again tomorrow\" is emotion mind, not dialectics"
+   ]
+  },
+  {
+   "title": "Accept and change",
+   "bullets": [
+    "Accept yourself as you are **and** work to change",
+    "Accepting is not approving or liking",
+    "Treat present facts like gravity: they are simply there",
+    "Mixed feelings about giving up bingeing are **normal** (ambivalence)",
+    "Pure cold logic can also be rigid, such as skipping meals to compensate"
    ]
   },
   {
    "t": "key",
-   "term": "Say AND",
-   "def": "Replace black-and-white with **and**: \"I ate more than planned **and** I can recommit right now.\""
+   "term": "Observing",
+   "def": "A mindfulness skill: noticing an experience without words, judging, reacting or trying to change it. Like a camera that only records."
   },
   {
-   "title": "More examples",
+   "title": "Observing in practice",
    "bullets": [
-    "\"I can feel bad **and** not make it worse by eating on\"",
-    "Say what you would say to **someone you love**",
-    "Accept yourself **and** work to change",
-    "You can have mixed feelings about stopping"
+    "Start with body sensations, then move to emotions",
+    "If you cannot name a feeling, watch breathing, hands, heart or face",
+    "Noticing a feeling is different from being swept along by it",
+    "It gives a calm centre, like the eye of a storm, and a pause before acting"
    ]
-  },
-  {
-   "title": "Observe",
-   "bullets": [
-    "A first mindfulness skill: **just notice**, with an experiential exercise and a week of practice"
-   ]
-  },
-  {
-   "t": "think",
-   "q": "Which sentence uses AND to replace all-or-nothing thinking?",
-   "options": [
-    "\"I slipped, so the day is ruined\"",
-    "\"I must never slip again\"",
-    "\"I slipped, and I can still do the next thing well\""
-   ],
-   "answer": 2,
-   "why": "Keep the sentence that works on a card."
   },
   {
    "title": "Try this",
    "bullets": [
-    "Take one all-or-nothing thought and add AND."
+    "Find your \"point of no return\" thought and answer it with an **and** statement",
+    "Imagine what you would say to a friend",
+    "Do the same for harsh self-judgments and for mixed feelings",
+    "Put your answers on a card and read it daily and during urges",
+    "Observe your feet on the floor, then neck and shoulders",
+    "Observe something once every day this week"
    ]
+  },
+  {
+   "t": "think",
+   "q": "A person ate an unplanned dessert and thinks \"The day is ruined\". Which reply is dialectical?",
+   "options": [
+    "\"It does not matter at all, eat whatever you like\"",
+    "\"I failed, so the plan is over\"",
+    "\"I am disappointed, and I can still keep my commitment right now\""
+   ],
+   "answer": 2,
+   "why": "It accepts the fact and keeps the goal."
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Is accepting yourself the same as giving up?",
-    "What is your \"point of no return\" thought?"
+    "Is aiming for 100% while accepting slips really possible? How would it sound in practice?",
+    "Why is it often easier to be flexible with friends than with oneself?",
+    "Where might observing be hard, and what could help?"
    ]
   }
  ],
  "summary": [
-  "**And**, not all or nothing",
-  "**Notice** before acting"
+  "Dialectics joins opposites with \"and\".",
+  "Commit fully and be ready to get up after a slip.",
+  "Self-acceptance supports change.",
+  "Observing creates a pause without judging."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "Which is dialectical thinking?",
+   "q": "Which is a rationalization, not dialectical thinking?",
    "options": [
-    "I slipped and I can restart now",
-    "I slipped so the day is ruined",
-    "I never slip"
+    "\"I can give in now because I will start fresh tomorrow\"",
+    "\"I want more and I want to feel good tomorrow too\"",
+    "\"I slipped and I can learn from it\""
    ],
    "answer": 0,
-   "why": "Both facts stand together."
+   "why": "It gives permission to binge."
+  },
+  {
+   "type": "mc",
+   "q": "What does accepting your current situation mean here?",
+   "options": [
+    "Liking everything about it",
+    "Seeing it as real without having to approve of it",
+    "Giving up on change"
+   ],
+   "answer": 1,
+   "why": "Acceptance is the starting point for change."
+  },
+  {
+   "type": "mc",
+   "q": "Someone notices a pounding heart and hot face and just watches them. What skill is this?",
+   "options": [
+    "Being effective",
+    "Capitulating",
+    "Observing"
+   ],
+   "answer": 2,
+   "why": "They notice without reacting."
+  },
+  {
+   "type": "mc",
+   "q": "After a binge, reason alone says to skip two meals. Why is that a problem?",
+   "options": [
+    "It ignores feelings and leaves them hungry and more vulnerable",
+    "Meals have no link to emotions",
+    "It is too flexible"
+   ],
+   "answer": 0,
+   "why": "Rigid logic can lead to the next binge."
   }
  ]
 }

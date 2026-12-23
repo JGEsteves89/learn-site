@@ -1,65 +1,140 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Quality over quantity",
    "bullets": [
-    "The chapter title, the author's website, plus The author's **own research program (MB-EAT)** that the book is built on. **The chapter text was not found.**"
+    "Taste gives the quickest signal of whether food is worth eating.",
+    "You may find some foods too sweet, greasy or dull.",
+    "Small allowed amounts can build **mastery** over tempting foods."
    ]
   },
   {
-   "title": "Inner gourmet",
+   "t": "key",
+   "term": "Taste Satisfaction Meter",
+   "def": "A 1 to 10 reading of pleasure from each bite. Unlike a scale that only climbs or falls steadily, it can **go up and down**."
+  },
+  {
+   "title": "How taste tires",
    "bullets": [
-    "Really **tasting** food, bite by bite",
-    "Notice flavour changing",
-    "Small **very good** chocolate may satisfy more than a big ordinary bar"
+    "First drop: after a few bites. Second: around a normal serving.",
+    "A different food can refresh it a little.",
+    "It tires faster when you are less hungry.",
+    "**Chasing the flavor** means eating on to get back the first burst."
    ]
   },
   {
-   "title": "Practice",
+   "t": "flow",
+   "title": "The chocolate practice",
+   "items": [
+    "Cut into 4 or 5 small pieces",
+    "Breathe, look, smell",
+    "Hold in the mouth, then chew slowly",
+    "Rate the meter for each piece",
+    "Before the fourth, decide"
+   ],
+   "caption": "Pick a simple chocolate you like but can handle."
+  },
+  {
+   "title": "Building up",
    "bullets": [
-    "A **taste satisfaction meditation**",
-    "Note enjoyment at meals",
-    "You may keep eating past the best point if that is your whole lunch. That is fine"
+    "Then a favorite snack, then a **fried food**, then any full meal.",
+    "Find the point where 'wonderful' turns to 'greasy'.",
+    "Ask whether the richer version is worth its energy.",
+    "A restaurant portion can be easier than a full tub at home."
+   ]
+  },
+  {
+   "title": "The half cookie",
+   "bullets": [
+    "At a reception, a woman took half a peanut butter cookie that brought back memories.",
+    "Later bites of the other half soon gave no pleasure.",
+    "Part of the draw had been the memory."
    ]
   },
   {
    "t": "think",
-   "q": "Why compare the first bite with the fifth?",
+   "q": "After a few bites, your lasagna drops from 9 to 6, and there is salad too. What could you do?",
    "options": [
-    "To notice enjoyment fading and choose what you really like",
-    "To make the meal last all day",
-    "To prove that all food tastes the same"
+    "Eat faster to get the 9 back",
+    "Try the salad, return, and see how the lasagna tastes",
+    "Finish the lasagna first"
    ],
-   "answer": 0,
-   "why": "Choose quality, and taste it."
+   "answer": 1,
+   "why": "Switching can refresh taste, though not fully."
   },
   {
    "title": "Try this",
    "bullets": [
-    "Compare bite 1 and bite 5."
+    "Eat a few pieces of chocolate slowly, rating each one.",
+    "Repeat with a snack, then a fried food when you feel ready.",
+    "Compare two similar foods: two breads, two apples.",
+    "Stop when it is no longer worth the calories; save the rest.",
+    "Not every food needs slow attention. Choose."
    ]
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Which food did you find you do not actually like much?"
+    "Which food would you most fear to practice with?",
+    "Is there a memory behind a food you love?",
+    "When is it hardest to taste: with friends, screens, or on the go?"
    ]
   }
  ],
  "summary": [
-  "Choose **quality**, taste it"
+  "Tuning in to taste lets you enjoy more and eat less.",
+  "Flavor fades; chasing it brings less pleasure.",
+  "Practice step by step, from simple foods to hard ones.",
+  "Permission to eat small amounts can weaken the all-or-nothing pull."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "The inner gourmet helps you:",
+   "q": "A man ate a candy bar daily. Eating it mindfully, what happened?",
    "options": [
-    "Cook better",
-    "Eat faster",
-    "Enjoy food and notice when enjoyment fades"
+    "He wanted two",
+    "He banned all chocolate",
+    "He found he no longer liked most of it",
+    "He felt no change"
    ],
    "answer": 2,
-   "why": "Taste guides amount."
+   "why": "Attention showed it was too sweet and greasy for him."
+  },
+  {
+   "type": "mc",
+   "q": "Why start the practice with a simple food?",
+   "options": [
+    "Complex foods stay appealing longer, which makes it harder",
+    "Simple foods have no calories",
+    "Complex foods cannot be tasted",
+    "Simple foods are always healthier"
+   ],
+   "answer": 0,
+   "why": "More textures and flavors keep interest up."
+  },
+  {
+   "type": "mc",
+   "q": "Which shows 'chasing the flavor'?",
+   "options": [
+    "Saving half for tomorrow",
+    "Switching to a vegetable",
+    "Rating each bite",
+    "Taking bite after bite to feel the first burst again"
+   ],
+   "answer": 3,
+   "why": "The first burst does not return that way."
+  },
+  {
+   "type": "mc",
+   "q": "A road-trip sandwich is dull but needed for energy. What fits the chapter?",
+   "options": [
+    "Every bite must be savored",
+    "Not all food needs savoring; still watch hunger and fullness",
+    "Never eat dull food",
+    "Eat until the taste improves"
+   ],
+   "answer": 1,
+   "why": "Mindfulness has many parts; choose which matter."
   }
  ]
 }

@@ -1,89 +1,137 @@
 {
  "slides": [
   {
-   "title": "Why this book",
+   "title": "A new way, not a diet",
    "bullets": [
-    "Author: **Jean Kristeller**, psychologist, who built the MB-EAT mindful eating program",
-    "The program was **tested in a trial** and reduced binge eating",
-    "Good if you **want more even when full**, eat fast, or think in all-or-nothing",
-    "In English (and Chinese). We found no Portuguese edition"
+    "The aim is to enjoy food **without the tug-of-war** of guilt and willpower.",
+    "Many people in the author's workshops had lost weight on diets many times, then regained it.",
+    "The plan changes how you relate to food, eating, yourself and your body."
    ]
   },
   {
    "t": "key",
-   "term": "Mindful eating",
-   "def": "Paying **calm attention** while you eat: how hungry you are, how it tastes, and how full you feel."
+   "term": "MB-EAT",
+   "def": "**Mindfulness-Based Eating Awareness Training**: the author's research-based program, funded by US health institutes. This book grew out of it."
   },
   {
-   "title": "Two kinds of \"enough\"",
+   "title": "Where it came from",
    "bullets": [
-    "**Stomach full:** your body has had enough",
-    "**Taste full:** after some bites, the food gives **less pleasure**",
-    "Noticing both lets you stop without a fight"
+    "The author once swung between strict days and overeating at night.",
+    "A one-week test: eat any favorite food at lunch, with full permission.",
+    "Result: less evening eating, more enjoyment, **fewer cravings**.",
+    "The last bites of a treat did not taste as good as the first."
    ]
   },
   {
-   "t": "example",
-   "title": "The first bites",
-   "problem": "You want something sweet.",
-   "steps": [
-    "Rate your hunger from 1 to 10",
-    "Eat one bite slowly",
-    "Ask: is the next bite as good as the first?"
+   "title": "What research found",
+   "bullets": [
+    "Early studies: binges became rarer and smaller.",
+    "People who **practiced mindfulness more** improved more.",
+    "At first, some gained weight. So food energy and nutrition lessons were added.",
+    "Weight results differ from person to person. Many struggle much less."
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "Three ways to handle a cookie",
+   "items": [
+    "Willpower: you want it and force your hand back",
+    "Self-control: you arrange life so you do not reach",
+    "Self-regulation: you check in, then take it or leave it"
    ],
-   "answer": "Stop when the pleasure drops. No food is forbidden."
+   "caption": "Only the third one works with open hands and little struggle."
+  },
+  {
+   "title": "Two kinds of wisdom",
+   "bullets": [
+    "**Inner wisdom**: sensing hunger, fullness and when flavor fades.",
+    "**Outer wisdom**: knowing about calories (the book says **food energy**) and nutrition.",
+    "No food is 'poison'. Some are just more or less healthy, or more or less enjoyable.",
+    "Manage energy like a budget: watch the total, not every tiny amount."
+   ]
   },
   {
    "t": "think",
-   "q": "Why rate your hunger before eating?",
+   "q": "Ana stops buying cookies so she never has to face them. Which approach is this?",
    "options": [
-    "To tell hunger apart from habit, boredom or stress",
-    "To earn the right to eat",
-    "To skip any meal under 10"
+    "Self-control: managing the surroundings",
+    "Self-regulation: listening to the body",
+    "Outer wisdom: learning food energy"
    ],
    "answer": 0,
-   "why": "Ask before you start, not after."
+   "why": "She changes her environment. It can help, but not when cookies appear elsewhere."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Before a treat, ask: **Do I really want this?** Would I enjoy it?",
+    "Ask: Am I really hungry? Am I still enjoying it?",
+    "Notice the 'I've blown it' thought when it shows up, without fighting it."
+   ]
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Which food do you believe you can never eat in small amounts? Why?",
+    "The chapter says diet 'policing' can cause rebellion. Have you seen that happen?",
+    "What would you do with the energy now spent worrying about food?"
+   ]
   }
  ],
  "summary": [
-  "Check **hunger** before eating",
-  "Eat **slowly**, taste the first bites",
-  "Stop when **pleasure drops** or you are full enough",
-  "No forbidden foods, **no all-or-nothing**"
+  "Mindful eating is a long-term way of relating to food, not a diet.",
+  "Self-regulation means listening to body and mind, not forcing yourself.",
+  "It combines inner wisdom (body signals) with outer wisdom (food knowledge).",
+  "In the studies, more mindfulness practice went with better results."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "What is \"taste full\"?",
+   "q": "Which best describes self-regulation?",
    "options": [
-    "Your stomach hurts",
-    "The food now gives less pleasure",
-    "The plate is empty"
+    "Forcing yourself to stop while still wanting more",
+    "Keeping tempting food out of sight",
+    "Noticing you have had enough and choosing to stop",
+    "Following a fixed daily calorie limit"
+   ],
+   "answer": 2,
+   "why": "There is a decision but no struggle."
+  },
+  {
+   "type": "mc",
+   "q": "A man eats most of a dessert he forbade, thinks 'I've blown it', and keeps going. What does the chapter suggest?",
+   "options": [
+    "Make the rule stricter",
+    "Become aware of the thought and feelings, without harsh judgment",
+    "Skip the next two meals",
+    "Ask a friend to police him"
    ],
    "answer": 1,
-   "why": "Pleasure drops after some bites."
+   "why": "Mindfulness breaks the cycle; more willpower does not."
   },
   {
    "type": "mc",
-   "q": "What does the book say about your favourite foods?",
+   "q": "Why did the program add lessons on food energy and nutrition?",
    "options": [
-    "Enjoy smaller amounts with attention",
-    "Forbid them completely",
-    "Eat them only when you are stressed"
+    "Some people took permission to mean eat anything, and some gained weight",
+    "Meditation was found to be harmful",
+    "Participants asked for a strict food list",
+    "Binges became more frequent with mindfulness"
    ],
    "answer": 0,
-   "why": "No forbidden foods, and no all-or-nothing."
+   "why": "Outer wisdom was added to balance inner wisdom."
   },
   {
    "type": "mc",
-   "q": "What helps before eating?",
+   "q": "What did the author notice during the one-week lunch test?",
    "options": [
-    "Rating your hunger",
-    "Skipping the meal",
-    "Eating in front of a screen"
+    "Cravings for sweets grew every day",
+    "Only healthy food felt filling",
+    "Evening eating stayed the same",
+    "Permission led to less evening eating and more enjoyment"
    ],
-   "answer": 0,
-   "why": "It separates hunger from habit or mood."
+   "answer": 3,
+   "why": "Allowed foods lost much of their pull."
   }
  ]
 }

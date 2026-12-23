@@ -1,99 +1,142 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Three parts of the program",
    "bullets": [
-    "The **publisher's free copy of chapter 1**, read in full"
+    "**Understand** why stopping is hard, which reduces self-blame",
+    "**Learn skills** for handling emotions without food",
+    "Use **dialectical thinking**: holding two things that seem opposite, such as accepting yourself and working to change"
    ]
+  },
+  {
+   "t": "key",
+   "term": "Emotion regulation",
+   "def": "Knowing what you feel and then adjusting your reaction, or accepting and putting up with the feeling when it cannot change right away."
   },
   {
    "t": "flow",
-   "title": "The binge model (A to E)",
+   "title": "The binge cycle",
    "items": [
-    "A: something happens",
-    "B: a feeling you cannot handle",
-    "C: you try to escape it",
-    "D: binge",
-    "E: short relief, then shame"
+    "Prompting event (a trigger)",
+    "Emotion that feels too much",
+    "Urge to escape the feeling",
+    "Binge",
+    "Short relief, then shame and disgust"
    ],
-   "caption": "The shame can be the next A."
+   "caption": "The shame can become the next trigger."
   },
   {
-   "title": "Why it repeats",
+   "title": "Why it keeps going",
    "bullets": [
-    "Bingeing **numbs** feelings for a short time",
-    "It works only **sometimes**, and that keeps you trying",
-    "A learned habit **can be unlearned**"
+    "A **reinforcer** is anything that makes a behavior more likely",
+    "**Positive** reinforcement adds a reward; **negative** reinforcement removes something unpleasant",
+    "Bingeing numbs pain for a short time",
+    "It works only sometimes, and this on-and-off payoff keeps people trying",
+    "Learned behavior can be **unlearned**",
+    "The problem is not the feeling itself but the way of coping"
    ]
   },
   {
-   "title": "Biosocial theory",
+   "title": "Biosocial theory: the bio side",
    "bullets": [
-    "Some people feel emotions **more strongly, faster and longer**",
-    "Some brains react more to food (**hedonic eating**: wanting without hunger)",
-    "An **invalidating environment** (your feelings are brushed off) means you never learn to handle them"
+    "Some people are born more **emotionally vulnerable**",
+    "**Sensitivity**: little is needed to set you off",
+    "**Intensity**: reactions are stronger",
+    "**Duration**: it takes longer to calm down",
+    "Some are also **hedonic eaters**: strongly drawn to tasty food even without hunger",
+    "**Delayed discounting**: a reward now outweighs a bigger goal later"
    ]
   },
   {
-   "title": "Three example people",
+   "title": "Biosocial theory: the social side",
    "bullets": [
-    "Angela: angry at her boss, then fast food, then cake",
-    "John: restless on the sofa, then ice cream",
-    "Leticia: broke her diet at a family meal: \"I already blew it\""
+    "An **invalidating environment** dismisses or wrongly answers your inner experience",
+    "People may learn to hide feelings, doubt them or insult themselves for having them",
+    "It can happen in childhood or in adult life",
+    "It does not mean caregivers did not love you",
+    "Culture also matters, for example when food stands for love and family",
+    "Some people feel no emotions, or seem very controlled. That can still be a regulation problem"
    ]
-  },
-  {
-   "t": "think",
-   "q": "Why go through your last episode step by step with the model?",
-   "options": [
-    "To see how well it fits you and where the chain ran",
-    "To decide who is to blame",
-    "To count the calories of the episode"
-   ],
-   "answer": 0,
-   "why": "The book also asks you to rate how well the model fits you."
   },
   {
    "title": "Try this",
    "bullets": [
-    "Fill in A to E for your last episode."
+    "Rate from 1 to 10 how well the emotion model fits you, and explain why",
+    "Map a recent binge: trigger, emotions, urge to escape, behavior, short and long-term results",
+    "Write down what the two models bring up for you",
+    "Every day this week, especially after a binge, notice the link between emotions and eating"
    ]
+  },
+  {
+   "t": "think",
+   "q": "A person eats one forbidden slice of cake, thinks \"I have blown it\" and keeps eating. What started the hard emotion?",
+   "options": [
+    "Real physical hunger",
+    "Breaking their own rule, which set off shame and disappointment",
+    "A lack of food knowledge"
+   ],
+   "answer": 1,
+   "why": "Breaking a rule can be a prompting event."
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Which of the three people is closest to you?",
-    "Is the problem the feeling, or what we do with it? The authors say: what we do."
+    "Why might knowing about biological sensitivity make someone kinder to themselves, and could it also feel discouraging?",
+    "What messages about showing emotions are common in families or cultures?",
+    "The book compares some people to a manual car among automatics. Does that picture help?"
    ]
   }
  ],
  "summary": [
-  "The feeling is not the problem, the **way of coping** is",
-  "Relief is **short**, shame is **long**",
-  "Sensitivity + surroundings"
+  "A trigger leads to a hard emotion, then escape through bingeing.",
+  "Short relief reinforces the habit, while shame feeds the next binge.",
+  "Biological sensitivity plus invalidation can explain the vulnerability.",
+  "The aim is to replace the coping method, not to blame yourself."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "In the model, what happens right after the feeling you cannot handle?",
+   "q": "After a binge a person feels ashamed and then binges again. What does the model say?",
    "options": [
-    "You sleep",
-    "You try to escape or avoid it",
-    "You weigh yourself"
+    "Shame protects against more binges",
+    "The two binges cannot be connected",
+    "The shame acts as a new trigger for the cycle"
    ],
-   "answer": 1,
-   "why": "That leads to the binge."
+   "answer": 2,
+   "why": "The aftermath of one binge can start the next."
   },
   {
    "type": "mc",
-   "q": "Can a strong desire for food be the emotion that starts the chain?",
+   "q": "Why is bingeing hard to give up even though it only sometimes helps?",
    "options": [
-    "Yes: the desire itself can start it",
-    "No: only sadness can start it",
-    "No: only real hunger can start it"
+    "A payoff that comes now and then keeps people trying",
+    "It helps every single time",
+    "It has no short-term benefit at all"
    ],
    "answer": 0,
-   "why": "Leticia's story shows this."
+   "why": "Irregular reinforcement is powerful."
+  },
+  {
+   "type": "mc",
+   "q": "Which is an example of an invalidating response?",
+   "options": [
+    "\"That sounds hard. Tell me more.\"",
+    "\"You are fine. Stop making a fuss.\"",
+    "\"I can see you are upset.\""
+   ],
+   "answer": 1,
+   "why": "It dismisses the inner experience."
+  },
+  {
+   "type": "mc",
+   "q": "Someone stays upset for hours after small criticism that others shake off fast. Which idea fits?",
+   "options": [
+    "Delayed discounting",
+    "Positive reinforcement",
+    "Emotional vulnerability: long duration of feelings"
+   ],
+   "answer": 2,
+   "why": "Slow return to normal is one part of vulnerability."
   }
  ]
 }

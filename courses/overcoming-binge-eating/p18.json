@@ -1,0 +1,140 @@
+{
+ "slides": [
+  {
+   "title": "Take stock",
+   "bullets": [
+    "If bingeing still harms your life, get more help",
+    "Limited results do not mean it cannot be overcome",
+    "If better, plan to keep it up and to meet setbacks"
+   ]
+  },
+  {
+   "title": "Keep what helped",
+   "bullets": [
+    "Above all **regular eating**, perhaps for good",
+    "Problem solving is useful too",
+    "Review sessions for about 3 more months",
+    "Stop records and weekly weighing only if eating and weight are stable; still weigh now and then"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Lapse and relapse",
+   "def": "A **lapse** is a slip that you can recover from. A **relapse** means being back at the start. Calling a slip a relapse can make you give up."
+  },
+  {
+   "title": "Realistic hopes",
+   "bullets": [
+    "Do not count on never bingeing again",
+    "Treat the problem as your **Achilles' heel** (your weak spot under stress)",
+    "Triggers: stressful events, depression, body or weight changes, dieting",
+    "Dieting is the main one you can control"
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "Handling a setback",
+   "items": [
+    "Spot it early",
+    "Restart the programme",
+    "Find and tackle the trigger",
+    "Get help if this fails"
+   ],
+   "caption": "Do not cut back on food."
+  },
+  {
+   "title": "From the appendices",
+   "bullets": [
+    "Find a specialist through your doctor or a group such as the Academy for Eating Disorders",
+    "If overweight, usually tackle binge eating first; avoid strict or food-banning weight programmes",
+    "Self-help books exist for self-esteem, perfectionism, assertiveness and relationships",
+    "Relatives: encourage, do not take over",
+    "Therapists guiding self-help: support and motivate; the person stays in charge"
+   ]
+  },
+  {
+   "t": "think",
+   "q": "After months without binges, someone binges once during a stressful week. What is the best view?",
+   "options": [
+    "It is a lapse: act now and get back on track",
+    "It is a relapse, so give up",
+    "It should be ignored"
+   ],
+   "answer": 0,
+   "why": "Early action stops a slip growing."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Write your own setback plan: warning signs, steps to restart, people to contact",
+    "At a setback, restart monitoring, weekly weighing and regular eating",
+    "Review progress every few days",
+    "Identify the trigger and use problem solving"
+   ]
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "How does the word you use for a slip change what you do next?",
+    "Which triggers are outside a person's control, and which are not?",
+    "How can a friend help without taking over?"
+   ]
+  }
+ ],
+ "summary": [
+  "Keep using the parts that helped, especially regular eating.",
+  "Setbacks are normal; plan for them.",
+  "A lapse is not a relapse.",
+  "Act early, avoid dieting and seek help if needed."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Which trigger is most within a person's control?",
+   "options": [
+    "A death in the family",
+    "Illness",
+    "Critical comments from others",
+    "Restarting dieting"
+   ],
+   "answer": 3,
+   "why": "Not dieting strictly is the key protection."
+  },
+  {
+   "type": "mc",
+   "q": "What is the first aim when binges start to return?",
+   "options": [
+    "Notice and act early",
+    "Eat much less",
+    "Wait several months",
+    "Hide it"
+   ],
+   "answer": 0,
+   "why": "Ignoring it makes it worse."
+  },
+  {
+   "type": "mc",
+   "q": "Which element is it especially important to keep, maybe long term?",
+   "options": [
+    "Daily weighing",
+    "Regular eating",
+    "Calorie limits",
+    "Body checking"
+   ],
+   "answer": 1,
+   "why": "Regular eating protects against binges."
+  },
+  {
+   "type": "mc",
+   "q": "A relative wants to support someone using the programme. What is advised?",
+   "options": [
+    "Take charge of their meals",
+    "Question them after every meal",
+    "Stay in the background, encourage and point out progress",
+    "Tell them the programme is too simple"
+   ],
+   "answer": 2,
+   "why": "The person is their own therapist."
+  }
+ ]
+}

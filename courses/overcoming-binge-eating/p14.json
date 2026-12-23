@@ -1,0 +1,140 @@
+{
+ "slides": [
+  {
+   "title": "Why it matters",
+   "bullets": [
+    "Many binges are set off by events, often with other people",
+    "Good problem solving is a skill that can be learned",
+    "An urge to binge often signals a hidden problem"
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "Six steps",
+   "items": [
+    "Spot the problem early",
+    "Name it exactly",
+    "List many solutions",
+    "Think through each",
+    "Choose the best",
+    "Act"
+   ],
+   "caption": "Then add an extra step: review how you did."
+  },
+  {
+   "title": "Name the real problem",
+   "bullets": [
+    "The urge is often not the problem itself",
+    "Example: 'I have a free evening and I am tired'",
+    "If there are two problems, solve them separately"
+   ]
+  },
+  {
+   "title": "Solutions",
+   "bullets": [
+    "Do not censor ideas at first",
+    "Then think what each would really lead to",
+    "Combine the best ones",
+    "If one fails, try another"
+   ]
+  },
+  {
+   "title": "Reviewing",
+   "bullets": [
+    "Usually the next day",
+    "Judge **how well you used the steps**, not only whether it worked",
+    "The aim is to become a better problem solver"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Proactive problem solving",
+   "def": "Looking ahead through the rest of the day for likely problems, for instance each time you write in your record. Helpful if you notice problems late."
+  },
+  {
+   "t": "think",
+   "q": "Someone solved a problem by acting on the first idea that came to mind, and it worked. How did they do as a problem solver?",
+   "options": [
+    "Perfectly, since it worked",
+    "Badly, because solutions should never be used",
+    "Not fully, as they skipped steps such as listing options"
+   ],
+   "answer": 2,
+   "why": "The skill is in following the steps."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Write 'Problem' in the notes column and work through the six steps on the back of the sheet",
+    "Practise on any problem, even small ones",
+    "Review each attempt the next day",
+    "A change day now includes problem solving whenever you can",
+    "Move to Step 5 when binges are rare, or after 6 to 8 weeks on Steps 2 to 4"
+   ]
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Why is writing the steps better than doing them in your head?",
+    "Think of the free-evening example: why might television or bed be poor choices?",
+    "How can an urge work as a useful warning signal?"
+   ]
+  }
+ ],
+ "summary": [
+  "Unpleasant events often trigger binges.",
+  "Use six steps: spot, specify, brainstorm, weigh up, choose, act.",
+  "Review the process afterwards.",
+  "Looking ahead helps catch problems early."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "A person writes 'my problem is wanting to binge', but has had a row with a relative. What is the better specification?",
+   "options": [
+    "The urge itself and nothing else",
+    "The row and how it has left them feeling",
+    "The food in the cupboard is tasty",
+    "Their weight"
+   ],
+   "answer": 1,
+   "why": "Name the real problem behind the urge."
+  },
+  {
+   "type": "mc",
+   "q": "What is advised when listing solutions?",
+   "options": [
+    "Keep only sensible ones from the start",
+    "Stop at the first idea",
+    "Think of as many as possible without censoring",
+    "Ask only one person"
+   ],
+   "answer": 2,
+   "why": "Judging comes in the next step."
+  },
+  {
+   "type": "mc",
+   "q": "What is the main goal of the review?",
+   "options": [
+    "To blame yourself",
+    "To improve the problem-solving skill",
+    "To count calories",
+    "To decide on a diet"
+   ],
+   "answer": 1,
+   "why": "It looks at how well the steps were done."
+  },
+  {
+   "type": "mc",
+   "q": "Someone often notices problems only when already overwhelmed. What would help?",
+   "options": [
+    "Looking ahead through the day for likely problems",
+    "Skipping the review",
+    "Waiting longer before acting",
+    "Stopping monitoring"
+   ],
+   "answer": 0,
+   "why": "This is proactive problem solving."
+  }
+ ]
+}

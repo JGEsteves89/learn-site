@@ -1,66 +1,137 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Why we keep eating",
    "bullets": [
-    "The chapter title, plus The author's **own research program (MB-EAT)** that the book is built on. **The chapter text was not found.**"
+    "We miss inner cues to stop and follow outer ones: food on the plate, offers of more.",
+    "The signals come much earlier than the usual '20 minutes' advice suggests.",
+    "Three signals work together: **taste**, **stomach fullness** and **body satiety**."
    ]
   },
   {
-   "title": "Why do you start?",
+   "t": "key",
+   "term": "Taste satiety",
+   "def": "The taste buds tire of one flavor, so each bite gives less pleasure. The technical name is **sensory-specific satiety**. It is the fastest of the three signals."
+  },
+  {
+   "title": "Taste satisfaction",
    "bullets": [
-    "Physical hunger",
-    "A strong emotion",
-    "A thought",
-    "Social pressure, or food just being there"
+    "Rate it from 1 (yuck) to 10 (incredible). It can rise a little, then falls.",
+    "Food tastes better when you are hungry. Another food can refresh the taste for a while.",
+    "**Chasing the flavor** of the first bite, or of an old memory, does not work.",
+    "Choose rich, loved foods and have less: the **inner gourmet**."
    ]
   },
   {
-   "title": "Ask first",
+   "title": "Fullness and body satiety",
    "bullets": [
-    "Am I **physically** hungry?",
-    "How strong is it?",
-    "How do I know?"
+    "**Stomach fullness** comes from weight and volume. Rate it 1 (empty) to 10.",
+    "You can be a bit full and still hungry. Moderate fullness feels best; a rare feast is normal.",
+    "**Body satiety** comes as nutrients reach the blood. It starts within minutes and peaks around 20 minutes after the last bite.",
+    "Protein with complex carbohydrates tends to last longer than juice or soda."
+   ]
+  },
+  {
+   "title": "Pressures to keep going",
+   "bullets": [
+    "Big portions, variety, a bargain, and other people all push.",
+    "Diets teach you to follow limits, or fill up on low-calorie 'free' foods, not to feel 'enough'.",
+    "A long meal need not mean more food if you eat mindfully.",
+    "Forced tricks like counting bites can spoil the pleasure."
+   ]
+  },
+  {
+   "title": "Thoughts that cause trouble",
+   "bullets": [
+    "**'Clean your plate'**: eating unwanted food is also waste.",
+    "**'I've blown it'**: one slip is seen as total failure, so eating goes on.",
+    "**'Get my money's worth'**: the price is the same however much you eat.",
+    "See them as just thoughts. Respond, do not just react."
    ]
   },
   {
    "t": "think",
-   "q": "You are about to eat. Besides rating hunger, what should you do?",
+   "q": "Halfway through a cake slice it no longer tastes special, though you are not full. What is going on?",
    "options": [
-    "Assume hunger is the only reason",
-    "Weigh yourself first",
-    "Name any other reason for wanting food"
+    "Body satiety has reached its peak",
+    "Taste satiety has set in",
+    "Your stomach is stretched to the limit"
    ],
-   "answer": 2,
-   "why": "Many things start eating, not only hunger."
+   "answer": 1,
+   "why": "The taste buds tire quickly. Saving the rest lets you enjoy it later."
   },
   {
    "title": "Try this",
    "bullets": [
-    "Before eating, rate your hunger 1 to 10."
+    "Pick one simple food. Rate the taste after bite one, two, three, four.",
+    "Notice when the flavor starts to drop.",
+    "During a meal, notice when fullness begins and when it turns into discomfort.",
+    "Choose how full you want to be, based on your plans."
    ]
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "What usually starts your eating when you are not hungry?"
+    "Which thought shows up most for you: clean plate, blown it, or money's worth?",
+    "One client found that a favorite cookie was not good at all. Which food would you test?",
+    "Were you taught that 'full' means stuffed?"
    ]
   }
  ],
  "summary": [
-  "Many things start eating, **not only hunger**"
+  "'Enough' comes from taste, stomach fullness and body satiety.",
+  "Taste fades fast, so a few mindful bites can satisfy.",
+  "Outside pressures and fixed thoughts push us past enough.",
+  "One slip is just one slip; you can stop the chain at any point."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "Which is a non-hunger trigger?",
+   "q": "Which signal is the quickest to tell you something?",
    "options": [
-    "An empty stomach",
-    "Food simply being there",
-    "Low energy after sport"
+    "Body satiety",
+    "Stomach fullness",
+    "Taste satisfaction",
+    "The 20-minute mark"
+   ],
+   "answer": 2,
+   "why": "It changes within a few bites."
+  },
+  {
+   "type": "mc",
+   "q": "Sam ate two cookies he had not planned and thinks the day is ruined. Best response in this approach?",
+   "options": [
+    "See it as one moment and choose mindfully what comes next",
+    "Finish the pack and restart tomorrow",
+    "Fast the next day",
+    "Decide never to buy cookies again"
+   ],
+   "answer": 0,
+   "why": "Seeing one slip as total failure drives more eating."
+  },
+  {
+   "type": "mc",
+   "q": "At a buffet, a diner is full but wants one more trip for the price. Why does the chapter call this faulty?",
+   "options": [
+    "Buffet food has no flavor",
+    "The price stays the same however much is eaten",
+    "Buffets should always be avoided",
+    "Second trips are never enjoyable"
    ],
    "answer": 1,
-   "why": "Notice the difference."
+   "why": "Extra food adds weight, not savings."
+  },
+  {
+   "type": "mc",
+   "q": "Why might 'free' low-calorie foods not teach a sense of enough?",
+   "options": [
+    "They are bad foods",
+    "They never fill the stomach",
+    "They have too much fat",
+    "They can keep the habit of eating big amounts just to feel stuffed"
+   ],
+   "answer": 3,
+   "why": "Filling up mindlessly keeps 'very full' as the goal."
   }
  ]
 }

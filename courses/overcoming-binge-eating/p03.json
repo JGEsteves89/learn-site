@@ -1,67 +1,128 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Problem or disorder?",
    "bullets": [
-    "An **NHS self-help workbook that is based on this book**. Not the book's own text. **Chapter 3 (Who binges?) was not found.** For chapters 4 and 5 we only have the workbook's lists."
+    "Most people who binge do **not** have an eating disorder",
+    "If you see it as a problem, it is an **eating problem**",
+    "It is an **eating disorder** when it harms physical health or quality of life"
    ]
   },
   {
-   "title": "Mind and feelings",
+   "title": "Bulimia nervosa",
    "bullets": [
-    "Food on the mind, poor concentration",
-    "Irritability, low mood, anxiety",
-    "Shame, guilt, low self-esteem"
+    "Frequent **objective binges**",
+    "Extreme weight control: vomiting, laxatives, diuretics (water pills), hard exercise or extreme dieting",
+    "Self-worth rests heavily on **shape and weight**",
+    "Not significantly underweight",
+    "Mostly women, often starting with strict dieting in the late teens"
    ]
   },
   {
-   "title": "Body",
+   "title": "Anorexia nervosa",
    "bullets": [
-    "High blood pressure and cholesterol, type 2 diabetes",
-    "Sleep problems, bloating, joint pain"
+    "Significantly **underweight** through the person's own efforts",
+    "Same over-importance of shape and weight, with fear of fatness",
+    "About a third have binges, mostly subjective (small)"
    ]
   },
   {
-   "title": "Social life",
+   "title": "Binge eating disorder",
    "bullets": [
-    "Hiding, avoiding meals with others",
-    "Strain at home and at work, money worries"
+    "Repeated objective binges **without** extreme weight control",
+    "A general tendency to overeat, so many are overweight",
+    "About a third of cases are male; wider age range",
+    "Often comes in phases"
    ]
+  },
+  {
+   "title": "Atypical eating disorders",
+   "bullets": [
+    "Disorders that do not fit the three above",
+    "They can be just below the threshold, or **mixed**",
+    "Mixed forms are the most common and can be as severe as bulimia",
+    "**Night eating syndrome**: eating in the evening or night, small amounts, often without loss of control"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Transdiagnostic view",
+   "def": "Looking at what eating disorders **share** rather than only their labels. Borders are blurry and people often move from one diagnosis to another. The book's programme helps any problem where binge eating is major."
   },
   {
    "t": "think",
-   "q": "Why write down the effect you would most like to lose?",
+   "q": "Someone has regular large binges, does not vomit or use laxatives, does not diet to extremes and tends to overeat. Which fits best?",
    "options": [
-    "It makes the effect disappear",
-    "It becomes your reason to change",
-    "It shows that nothing can change"
+    "Binge eating disorder",
+    "Bulimia nervosa",
+    "Anorexia nervosa"
    ],
-   "answer": 1,
-   "why": "Effects can be physical, mental and social."
+   "answer": 0,
+   "why": "Binge eating without extreme weight control is the mark of binge eating disorder."
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Which effects do people not see from outside?",
-    "Did the reader find chapter 3 (who binges) useful? It is missing here."
+    "What is gained and what is lost by putting a diagnostic label on an eating problem?",
+    "Why might someone's diagnosis change over time even though the problem is basically the same?",
+    "How could the word 'anorexic' used loosely affect people who have the disorder?"
    ]
   }
  ],
  "summary": [
-  "Effects are **physical, mental and social**",
-  "Shame often keeps it **hidden**"
+  "An eating disorder is a problem that harms health or quality of life.",
+  "The three recognised forms are bulimia nervosa, anorexia nervosa and binge eating disorder.",
+  "Many people have atypical or mixed forms.",
+  "Eating disorders share much and often change form over time."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "Which is listed as a social effect?",
+   "q": "What most clearly separates binge eating disorder from bulimia nervosa?",
    "options": [
-    "Avoiding eating with other people",
-    "Better concentration",
-    "Liking cooking"
+    "Binge eating disorder has no extreme weight control",
+    "Binge eating disorder never involves objective binges",
+    "Bulimia nervosa only affects men",
+    "Bulimia nervosa always means being underweight"
    ],
    "answer": 0,
-   "why": "Hiding is common."
+   "why": "People with binge eating disorder do not vomit, purge or diet to extremes."
+  },
+  {
+   "type": "mc",
+   "q": "A person had anorexia at 17, bulimia at 21 and a mixed disorder at 25. How does the book see this?",
+   "options": [
+    "Three unrelated illnesses",
+    "A single eating problem that changed form",
+    "Proof that the first diagnosis was wrong",
+    "A sign that treatment cannot work"
+   ],
+   "answer": 1,
+   "why": "This movement between diagnoses is called migration and is common."
+  },
+  {
+   "type": "mc",
+   "q": "When does an eating problem count as an eating disorder?",
+   "options": [
+    "Whenever any binge happens",
+    "Only when weight is very low",
+    "Only when the person vomits",
+    "When it interferes with health or quality of life"
+   ],
+   "answer": 3,
+   "why": "Impairment is what matters."
+  },
+  {
+   "type": "mc",
+   "q": "Someone wakes at night, eats small snacks to get back to sleep and feels distressed about it. What might this be?",
+   "options": [
+    "Night eating syndrome",
+    "Bulimia nervosa",
+    "Purging disorder",
+    "Anorexia nervosa"
+   ],
+   "answer": 0,
+   "why": "The timing, small size and sleep motive point to it."
   }
  ]
 }

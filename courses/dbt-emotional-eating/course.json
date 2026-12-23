@@ -1,96 +1,89 @@
 {
  "id": "dbt-emotional-eating",
  "title": "The DBT Solution for Emotional Eating",
- "description": "By Debra Safer, Sarah Adler and Philip Masson. Skills for urges and strong feelings (DBT). How complete this is: chapter 1 was read in full. Chapters 2 to 13 come from a clinician training that lists each chapter's ideas and exercises, plus the book's worksheets: you get what each chapter does, not the authors' full explanations. Lines starting \"In DBT in general\" are not from the book. Not found: the research appendix.",
- "note": "This is for learning, not medical advice. Written in our own words from the sources below, not from the full book. For help with binge eating, talk to a doctor or psychologist.",
+ "description": "By Debra Safer, Sarah Adler and Philip Masson. Every chapter, one part each, summed up in our own words from the full book.",
+ "note": "This is for learning, not medical advice. A summary in our own words, not a copy of the book. For help with binge eating, talk to a doctor or psychologist.",
  "parts": [
   {
    "id": "p01",
-   "title": "Why this book, and its key ideas",
-   "goal": "The main ideas in a few minutes"
+   "title": "Introduction: what you will learn",
+   "goal": "See who the program is for and how to use it"
   },
   {
    "id": "p02",
-   "title": "Chapter 1: why binges happen",
-   "goal": "Emotions and the DBT model"
+   "title": "Chapter 1: The DBT approach to stopping binge eating",
+   "goal": "Understand how emotions lead to binges"
   },
   {
    "id": "p03",
-   "title": "Chapter 2: commitment",
-   "goal": "Deciding to stop"
+   "title": "Chapter 2: Making a commitment to stop binge eating",
+   "goal": "Find your reasons and commit"
   },
   {
    "id": "p04",
-   "title": "Chapter 3: goals, diary card, wise mind",
-   "goal": "The tools"
+   "title": "Chapter 3: Program goals and the tools to get you there",
+   "goal": "Set goals, track progress and start mindfulness"
   },
   {
    "id": "p05",
-   "title": "Chapter 4: be your own coach",
-   "goal": "The behaviour chain"
+   "title": "Chapter 4: Learning to become your own DBT coach",
+   "goal": "Use chain analysis to break the path to a binge"
   },
   {
    "id": "p06",
-   "title": "Chapter 5: dialectical thinking and observing",
-   "goal": "Two things can be true"
+   "title": "Chapter 5: Dialectical thinking and mindful observing",
+   "goal": "Loosen all-or-nothing thinking and learn to notice"
   },
   {
    "id": "p07",
-   "title": "Chapter 6: skillful observer",
-   "goal": "How to be mindful"
+   "title": "Chapter 6: Becoming a more skillful observer",
+   "goal": "Judge less, focus on one thing, do what works"
   },
   {
    "id": "p08",
-   "title": "Chapter 7: staying on track",
-   "goal": "Halfway check"
+   "title": "Chapter 7: Staying on track",
+   "goal": "Review progress halfway and adjust"
   },
   {
    "id": "p09",
-   "title": "Chapter 8: mindful eating and urge surfing",
-   "goal": "Urges without acting"
+   "title": "Chapter 8: Mindful eating and urge surfing",
+   "goal": "Eat with awareness and ride out urges"
   },
   {
    "id": "p10",
-   "title": "Chapter 9: your current emotion",
-   "goal": "Notice and accept"
+   "title": "Chapter 9: Mindfulness of current emotion and radical acceptance",
+   "goal": "Let feelings come and pass"
   },
   {
    "id": "p11",
-   "title": "Chapter 10: less vulnerable, more mastery",
-   "goal": "Look after the base"
+   "title": "Chapter 10: Reducing vulnerability to emotion mind and building mastery",
+   "goal": "Care for the body and build confidence"
   },
   {
    "id": "p12",
-   "title": "Chapter 11: more positive emotions",
-   "goal": "Build a life worth it"
+   "title": "Chapter 11: Building positive experiences",
+   "goal": "Add good moments and let yourself feel them"
   },
   {
    "id": "p13",
-   "title": "Chapter 12: distress tolerance",
-   "goal": "Getting through a crisis"
+   "title": "Chapter 12: Distress tolerance",
+   "goal": "Get through a crisis without making it worse"
   },
   {
    "id": "p14",
-   "title": "Chapter 13: planning and relapse",
-   "goal": "After the book"
+   "title": "Chapter 13: Reviewing, planning ahead and preventing relapse",
+   "goal": "Keep the skills alive and plan for slips"
+  },
+  {
+   "id": "p15",
+   "title": "Appendix: The research behind the program",
+   "goal": "Know what the studies tested and found"
   }
  ],
  "sources": [
   {
    "title": "Publisher: chapter list",
    "url": "https://www.guilford.com/books/The-DBT-Solution-for-Emotional-Eating/Safer-Adler-Masson/9781462520923/contents"
-  },
-  {
-   "title": "Free chapter 1",
-   "url": "https://www.guilford.com/excerpts/safer2_ch1.pdf?t=1"
-  },
-  {
-   "title": "The book's worksheets",
-   "url": "https://www.guilford.com/add/forms/safer2.pdf?t=1"
-  },
-  {
-   "title": "Training that goes through the book chapter by chapter",
-   "url": "https://mimhtraining.com/wp-content/uploads/2019/06/dbt-for-bed-and-bn-guided-self-help-MO-to-send.pdf"
   }
  ]
 }

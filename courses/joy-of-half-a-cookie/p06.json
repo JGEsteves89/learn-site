@@ -1,64 +1,130 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Start of Part Two",
    "bullets": [
-    "The chapter title, the chapter 2 excerpt, and the author's website. The chapter text was not found."
+    "Part Two follows the 10-week program: meditation, then inner and outer wisdom.",
+    "Do the first two practices right away.",
+    "Every practice is an experiment, not a test."
    ]
   },
   {
-   "title": "Outer wisdom",
+   "t": "key",
+   "term": "Keep It Off Checklist",
+   "def": "A short self-check of eating habits and thoughts over the past week, rated from **never** to **several times a day**."
+  },
+  {
+   "title": "What it lists",
    "bullets": [
-    "Knowing the **energy and nutrition** in the foods **you** eat",
-    "Your own needs and health"
+    "**Do more often**: notice hunger, stop when comfortably full, savor, leave some for later.",
+    "**Do less often**: eating when upset or bored, 'I've blown it', avoiding calorie facts out of fear.",
+    "**Lifestyle**: meditation, activity, kind use of the scale."
    ]
   },
   {
-   "title": "Attitude",
+   "title": "Circle of Being",
    "bullets": [
-    "**Curiosity**, not fear",
-    "Some \"fattening\" foods are fine in small amounts",
-    "Some \"healthy\" ones add up fast, like granola or trail mix"
+    "Guess what share of your waking time and energy goes to eating, weight and body.",
+    "Draw it on a circle, then list family, work, hobbies and more.",
+    "Does the rest of your life fit in what is left? Adjust the number.",
+    "One client went from 85 percent to 30 percent by the end."
    ]
+  },
+  {
+   "t": "flow",
+   "title": "Small changes that last",
+   "items": [
+    "Refill the checklist",
+    "Pick 3 or 4 items",
+    "Move one or two steps only",
+    "Rate 1 to 10 how realistic it is",
+    "Plan when and how"
+   ],
+   "caption": "Avoid jumping from never to always."
   },
   {
    "t": "think",
-   "q": "You look up a food you eat often. What is the spirit of this exercise?",
+   "q": "Someone snacks from boredom several times a day. Which goal fits this practice?",
    "options": [
-    "Find a reason to ban it",
-    "Feel guilty about past meals",
-    "Learn about your own foods with curiosity"
+    "Never snack from boredom again",
+    "Do it about once a day",
+    "Stop keeping any snacks"
    ],
-   "answer": 2,
-   "why": "Learn your foods without the food police."
+   "answer": 1,
+   "why": "Move one or two steps, not all the way."
   },
   {
    "title": "Try this",
    "bullets": [
-    "Look up one food you eat often."
+    "Fill in the checklist honestly, date it and put it aside.",
+    "Draw your Circle of Being: how it is, and how you want it.",
+    "Every week or two, pick small goals and review them.",
+    "Praise yourself for each success, however small."
    ]
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Does counting help you or trigger you?"
+    "Which item on the 'do more' list do you already do well?",
+    "How big is your slice for food and weight, and what would you give the freed time to?",
+    "Why might all-or-nothing goals fail?"
    ]
   }
  ],
  "summary": [
-  "Learn **your** foods, without the **food police**"
+  "The checklist records habits and shows progress over time.",
+  "The Circle of Being shows how much life food worries take.",
+  "Change a few things by small, realistic steps.",
+  "Curiosity and self-praise work better than harsh judgment."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "Outer wisdom is:",
+   "q": "Why does the author ask for honest answers on the first checklist?",
    "options": [
-    "Guessing hunger",
-    "Meditation only",
-    "Nutrition and energy knowledge"
+    "So a coach can score you",
+    "So progress toward balance can be seen later",
+    "So you can pick a diet",
+    "So banned foods can be listed"
+   ],
+   "answer": 1,
+   "why": "It is your own starting point."
+  },
+  {
+   "type": "mc",
+   "q": "What is the point of the Circle of Being?",
+   "options": [
+    "To count calories by meal",
+    "To plan exercise hours",
+    "To see the place food worries take compared with the rest of life",
+    "To rank foods from good to bad"
    ],
    "answer": 2,
-   "why": "It works with inner wisdom."
+   "why": "It helps you decide how large you want that place to be."
+  },
+  {
+   "type": "mc",
+   "q": "A chosen change feels 'not likely' to last. What should you do?",
+   "options": [
+    "Force it with stricter rules",
+    "Choose another goal and return later",
+    "Give up the checklist",
+    "Double the goal"
+   ],
+   "answer": 1,
+   "why": "Goals should be realistic."
+  },
+  {
+   "type": "mc",
+   "q": "Which is the best example of the suggested kind of goal?",
+   "options": [
+    "From never leaving food to leaving some once a week",
+    "From TV dinners daily to never again",
+    "Lose 20 pounds by next month",
+    "Give up all sweets"
+   ],
+   "answer": 0,
+   "why": "Small flexible steps."
   }
  ]
 }

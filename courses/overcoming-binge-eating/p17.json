@@ -1,0 +1,141 @@
+{
+ "slides": [
+  {
+   "title": "Is it overconcern?",
+   "bullets": [
+    "It means judging yourself mainly by shape, weight and their control",
+    "Draw a **pie chart** of what your self-worth rests on",
+    "A shape and weight slice of a third or more almost certainly signals overconcern",
+    "It is risky and leaves you always feeling you are failing"
+   ]
+  },
+  {
+   "title": "Grow other slices",
+   "bullets": [
+    "List activities you used to enjoy or want to try",
+    "Pick one or two, ideally weekly and with new people",
+    "Give each at least three tries"
+   ]
+  },
+  {
+   "title": "Shape checking",
+   "bullets": [
+    "Stop unusual or secret checks such as measuring or photographing",
+    "Change mirror use: ask what you are trying to find out",
+    "Look at your whole body and the background",
+    "Keep few mirrors; avoid studying yourself naked"
+   ]
+  },
+  {
+   "title": "Comparisons",
+   "bullets": [
+    "People often compare unfairly: hard study of themselves, a quick glance at others",
+    "They pick the slimmest and most attractive to compare with",
+    "Media images are often **airbrushed** (digitally altered)"
+   ]
+  },
+  {
+   "title": "Shape avoidance",
+   "bullets": [
+    "**Exposure**: getting used to your body step by step",
+    "Dress with more light; wash with your hands",
+    "Try lotion, massage, swimming or dance; avoid shapeless clothes"
+   ]
+  },
+  {
+   "title": "Feeling fat",
+   "bullets": [
+    "It swings within a day; your body does not",
+    "It often hides boredom, loneliness, tiredness, low mood, fullness or tight clothes",
+    "Find the trigger and deal with that"
+   ]
+  },
+  {
+   "t": "think",
+   "q": "A person suddenly 'feels fat' after a lonely afternoon. What is the best response?",
+   "options": [
+    "Start a diet that evening",
+    "Check the body in several mirrors",
+    "Ask what triggered it and what feeling it hides"
+   ],
+   "answer": 2,
+   "why": "The body has not changed in a few hours."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Draw your self-worth pie chart and revisit it over a week",
+    "Keep a body image record for one workday and one day off",
+    "Tackle one behaviour, then add another after a couple of weeks",
+    "Try comparing yourself with every third passer-by of your gender and age",
+    "Note peaks of feeling fat and what happened just before",
+    "Keep Steps 1 to 4 going; change takes months"
+   ]
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Why is it risky to rest self-worth on one area of life?",
+    "Why are checking and avoidance both unhelpful?",
+    "What could people do to read media images more critically?"
+   ]
+  }
+ ],
+ "summary": [
+  "Overconcern means self-worth depends too much on shape and weight.",
+  "Build other parts of life and reduce checking, avoidance and feeling fat.",
+  "Comparisons are often biased.",
+  "Feeling fat usually points to something else.",
+  "Change takes months."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Which two strategies does the module combine?",
+   "options": [
+    "Dieting and exercise",
+    "Giving other areas more weight and shape and weight less",
+    "Weighing more and measuring more",
+    "Avoiding mirrors and avoiding people"
+   ],
+   "answer": 1,
+   "why": "They complement each other."
+  },
+  {
+   "type": "mc",
+   "q": "How should ordinary mirror use be handled?",
+   "options": [
+    "Ban all mirrors",
+    "Use it for longer",
+    "Use it for real purposes and avoid close scrutiny",
+    "Only look at disliked parts"
+   ],
+   "answer": 2,
+   "why": "Total avoidance is also a problem."
+  },
+  {
+   "type": "mc",
+   "q": "Why are comparisons often misleading?",
+   "options": [
+    "Others are always heavier",
+    "People scrutinise themselves but only glance at chosen others",
+    "Mirrors show true size",
+    "Comparisons only happen online"
+   ],
+   "answer": 1,
+   "why": "The method is biased."
+  },
+  {
+   "type": "mc",
+   "q": "Someone only dresses in the dark. What fits the advice?",
+   "options": [
+    "Keep it that way to reduce worry",
+    "Gradually add light and get used to seeing their body",
+    "Weigh before dressing",
+    "Buy baggier clothes"
+   ],
+   "answer": 1,
+   "why": "Exposure in steps reduces avoidance."
+  }
+ ]
+}

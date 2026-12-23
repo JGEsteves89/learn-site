@@ -1,72 +1,131 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "When to use these skills",
    "bullets": [
-    "The chapter list and exercise names from a **clinician training about this book**"
+    "For pain you cannot control, or when other skills feel out of reach",
+    "A **crisis** is whatever overwhelms you, big or small",
+    "They help you survive the moment; they do not solve the problem",
+    "Two groups: **acceptance** skills and **crisis survival** skills"
    ]
   },
   {
-   "title": "Two kinds of skills",
+   "title": "Radical acceptance and half-smiling",
    "bullets": [
-    "**Acceptance:** for example **half-smiling**",
-    "**Crisis survival:** get through without making it worse"
+    "Acceptance is a **choice** to see reality as it is, without approving it",
+    "**Half-smiling**: relaxed face, lips turned up very slightly",
+    "The face sends signals to the brain, so a calm face can help inner acceptance",
+    "It is not for hiding feelings",
+    "It may not help if you are unwilling to accept; then use crisis skills"
    ]
   },
   {
-   "title": "Crisis survival exercises",
+   "title": "Distraction",
    "bullets": [
-    "**Distraction**",
-    "**Self-soothing**",
-    "**Pros and cons**",
-    "Make a card with the ones that work for you"
+    "A short break, not denial",
+    "**Activities**, or **contributing** (doing something for someone)",
+    "**Comparisons** with people who have it worse",
+    "**Opposite emotions**, such as comedy when upset",
+    "**Pushing away**: leave, or picture putting the problem on a shelf",
+    "**Intense sensations**: hot shower, ice in hands, cold water, loud music"
    ]
   },
   {
-   "title": "Half-smiling",
+   "title": "Self-soothing with the senses",
    "bullets": [
-    "In DBT in general (not read in this book): relaxing the face into a very slight smile to make accepting a moment a little easier."
+    "**Sight:** candle, flower, sky",
+    "**Hearing:** calm music, nature sounds",
+    "**Smell:** scented lotion or candle",
+    "**Taste:** hot tea, chosen with care so it does not trigger",
+    "**Touch:** bath, pet, soft blanket"
    ]
   },
   {
-   "t": "think",
-   "q": "Where is a crisis card most useful?",
-   "options": [
-    "Where a binge usually starts",
-    "Hidden in a drawer you never open",
-    "Only at your therapist's office"
-   ],
-   "answer": 0,
-   "why": "It has to be at hand when the crisis comes."
+   "t": "key",
+   "term": "Thinking of pros and cons",
+   "def": "In a crisis, you weigh good and bad points of coping well and also of not coping, such as bingeing. It turns an automatic act into a choice."
   },
   {
    "title": "Try this",
    "bullets": [
-    "Write your crisis card, 3 things."
+    "Compare an angry, fearful and sad face, then a half-smile; practise daily",
+    "Write the four lists of pros and cons",
+    "Try at least three crisis skills each day for a week",
+    "Rate distress from 0 to 100 before and after",
+    "Keep a card with the ones that work",
+    "Practise on small crises first"
    ]
+  },
+  {
+   "t": "think",
+   "q": "Angela's car fails after a very hard day and she wants chocolate. What helped her start to calm?",
+   "options": [
+    "Arguing with herself about willpower",
+    "Rubbing scented lotion into her hands and noticing it",
+    "Skipping dinner"
+   ],
+   "answer": 1,
+   "why": "A small self-soothing act gave room for wise mind."
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Which crisis skill actually works at night?"
+    "Where is the line between a useful distraction and avoidance?",
+    "Some find self-soothing advice unrealistic. What might change their mind?",
+    "Why might it help to write the pros of bingeing honestly too?"
    ]
   }
  ],
  "summary": [
-  "**Distract, soothe, weigh pros and cons**",
-  "Keep a **card**"
+  "Distress tolerance is for moments of overload.",
+  "Acceptance and half-smiling ease the struggle.",
+  "Distraction and self-soothing give a short break.",
+  "Pros and cons bring back choice."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "The aim of crisis skills is to:",
+   "q": "What are crisis survival skills meant to do?",
    "options": [
-    "Get through without making it worse",
-    "Solve the whole problem",
-    "Feel nothing"
+    "Get you through without making things worse",
+    "Fix the cause of the crisis",
+    "Remove all distress for good"
    ],
    "answer": 0,
-   "why": "Solving comes later."
+   "why": "They give temporary relief."
+  },
+  {
+   "type": "mc",
+   "q": "A person stuck in traffic relaxes their face and lifts the lips slightly. What is this?",
+   "options": [
+    "Contributing",
+    "Half-smiling",
+    "Capitulating"
+   ],
+   "answer": 1,
+   "why": "It supports inner acceptance."
+  },
+  {
+   "type": "mc",
+   "q": "Helping a neighbor to get a break from worry is which kind of distraction?",
+   "options": [
+    "Comparisons",
+    "Pushing away",
+    "Contributing"
+   ],
+   "answer": 2,
+   "why": "It shifts attention to helping someone."
+  },
+  {
+   "type": "mc",
+   "q": "Why should taste be used carefully for self-soothing?",
+   "options": [
+    "Some foods may trigger a binge",
+    "Taste is not one of the senses",
+    "It never calms anyone"
+   ],
+   "answer": 0,
+   "why": "Choose safe items and stay mindful."
   }
  ]
 }

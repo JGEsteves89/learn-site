@@ -1,73 +1,135 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Calories are not the enemy",
    "bullets": [
-    "The **book's own worksheet** and an **author interview**"
+    "They are energy your body needs. Knowing them works like reading price tags.",
+    "Aim for choices you could keep **permanently**."
    ]
   },
   {
-   "title": "The challenge",
+   "title": "Explore your cupboards",
    "bullets": [
-    "Find about **500 calories a day** of food you will not miss much",
-    "Pick one food per meal to cut or skip",
-    "Note how hard it was, 1 to 7",
-    "Try one to two weeks before keeping it"
+    "Read serving size, servings per pack and calories.",
+    "Find foods lower than you feared, and 'healthy' ones higher than you thought, such as trail mix.",
+    "Measuring cups and a small scale help you learn portions, without obsessing."
    ]
   },
   {
-   "title": "Cut \"mindless calories\"",
+   "t": "flow",
+   "title": "500-Calorie Challenge",
+   "items": [
+    "Week one: only notice what you could cut",
+    "List 5 to 10 or more options",
+    "Rate each as easier or harder",
+    "Try them and adjust"
+   ],
+   "caption": "Up to 500 a day; 200 to 300 if you have less to lose."
+  },
+  {
+   "title": "Spread your energy",
    "bullets": [
-    "No automatic second helping",
-    "Stop cleaning the plate when full",
-    "Swap for something you enjoy that has fewer"
+    "Rough guide: about **100 calories per waking hour**.",
+    "If dinner is far off, a proper snack can stop you arriving ravenous.",
+    "Keep listening to hunger. The guide is not a timetable."
    ]
   },
   {
-   "title": "Care",
+   "t": "key",
+   "term": "Eat more / eat less",
+   "def": "Add more healthy foods and keep smaller amounts of less nutritious ones you love, instead of treating food as poison."
+  },
+  {
+   "title": "A plate as a guide",
    "bullets": [
-    "With binge eating, work on the binges first and check any cut with a doctor"
+    "Half fruit and vegetables, a quarter grains (at least half whole grains), a quarter protein, plus some dairy.",
+    "Set three small goals, such as one more serving of vegetables a day.",
+    "Consider your own health risks."
    ]
   },
   {
    "t": "think",
-   "q": "You want to cut back a little. Where do you start?",
+   "q": "It is 3 pm, you are hungry and dinner is at 8. What is sensible?",
    "options": [
-    "With your favourite food",
-    "With a whole meal each day",
-    "With a food you would hardly miss"
+    "A few carrot sticks and wait",
+    "A filling snack that will carry you to dinner",
+    "Nothing, since it is not mealtime"
    ],
-   "answer": 2,
-   "why": "Test it, do not force it."
+   "answer": 1,
+   "why": "Too little fuel can lead to overeating later."
   },
   {
    "title": "Try this",
    "bullets": [
-    "Which food would you hardly miss?"
+    "Find five foods lower in calories than you expected and three higher.",
+    "Note cuts you could make, such as less butter or half a dessert.",
+    "Set three nutrition goals that suit your health.",
+    "Treat the budget as a weekly average."
    ]
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Is 500 a day too much for someone who binges?"
+    "Which label would surprise you most?",
+    "Which cut would be easy, and which would you never give up?",
+    "Where do you hear 'food is poison' messages?"
    ]
   }
  ],
  "summary": [
-  "Cut what you **will not miss**",
-  "**Test**, do not force"
+  "Calorie knowledge is information that supports free choice.",
+  "Cut gradually, in ways you choose and can keep.",
+  "Fuel through the day to avoid ravenous evenings.",
+  "Eat more of the healthy and less of the rest, with no bans."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "The challenge is mainly about cutting:",
+   "q": "A client's 'healthy' muffin had far more calories than the doughnut she wanted. What did she do in the end?",
    "options": [
-    "Whole meals",
-    "Calories you hardly notice or enjoy",
-    "All sweets"
+    "Gave up both",
+    "Ate two doughnuts daily",
+    "After some doughnuts, returned to muffins and ate half",
+    "Switched to trail mix"
+   ],
+   "answer": 2,
+   "why": "Knowledge plus taste led to a balanced choice."
+  },
+  {
+   "type": "mc",
+   "q": "What happens in the first week of the 500-Calorie Challenge?",
+   "options": [
+    "You notice possible cuts without making them yet",
+    "You cut 500 calories at once",
+    "You stop eating out",
+    "You drop all sweets"
+   ],
+   "answer": 0,
+   "why": "Exploring first gives more options."
+  },
+  {
+   "type": "mc",
+   "q": "A man wanted to drop all his daily sodas but found he wanted one. What fits the approach?",
+   "options": [
+    "Admit failure",
+    "Keep one and cut calories elsewhere",
+    "Drink as before",
+    "Ban all drinks but water"
    ],
    "answer": 1,
-   "why": "Sustainable, not strict."
+   "why": "He stays in charge of the trade-offs."
+  },
+  {
+   "type": "mc",
+   "q": "Which shows 'eat more/eat less'?",
+   "options": [
+    "Never touching bread again",
+    "Eating only salad",
+    "Counting every crumb",
+    "Adding vegetables and having a smaller dessert"
+   ],
+   "answer": 3,
+   "why": "Balance without bans."
   }
  ]
 }

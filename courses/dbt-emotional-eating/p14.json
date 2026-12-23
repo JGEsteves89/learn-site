@@ -1,73 +1,130 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "The work goes on",
    "bullets": [
-    "The chapter list and exercise names from a **clinician training about this book**, and the book's **own worksheets**. The full chapter text was not read."
+    "Practise until skills come as automatically as food once did",
+    "Use the book as a refresher",
+    "Review how bingeing works and why some people are more vulnerable",
+    "Favorite skills may change with life stages, so review them all"
    ]
   },
   {
-   "title": "Review",
+   "title": "Check your progress",
    "bullets": [
-    "Which skills help most, and which to use more",
-    "Plot binges again since chapter 7",
-    "What you learned about triggers and links"
+    "Count weekly binges since the halfway point and graph them",
+    "List current **prompting events** and typical **key links**",
+    "Note changes: old triggers may fade while new ones appear",
+    "Kat saw shame-based links shift toward anger"
    ]
   },
   {
-   "title": "Cope ahead",
-   "bullets": [
-    "Plan for **high-risk situations** before they happen",
-    "Write what you will do if bingeing **comes back or gets worse**",
-    "Name what still blocks the life you want"
-   ]
+   "t": "key",
+   "term": "Coping ahead",
+   "def": "Rehearsing in your mind, step by step, how you will use skills in a hard situation before it happens. See it from inside your own body, not like watching a film."
   },
   {
-   "title": "Not covered",
-   "bullets": [
-    "The book's appendix on the research was **not found**"
-   ]
-  },
-  {
-   "t": "think",
-   "q": "Your riskiest evening is coming. What is \"coping ahead\"?",
-   "options": [
-    "Try not to think about it at all",
-    "Decide to skip dinner that day",
-    "Picture it step by step, using a skill"
+   "t": "flow",
+   "title": "Lapse and relapse",
+   "items": [
+    "Lapse: a slip",
+    "Chain analysis without judging",
+    "Use skills and reread",
+    "Avoid a relapse: full return"
    ],
-   "answer": 2,
-   "why": "Rehearsing makes the skill easier to use."
+   "caption": "A slip does not have to become a relapse."
+  },
+  {
+   "title": "After the program",
+   "bullets": [
+    "Cards and chain forms are optional; keep them if they help",
+    "People who stop using skills more often slide back",
+    "Other problems may surface once bingeing stops, such as anger in a marriage",
+    "Naming these **barriers** is the next step; some may need extra help"
+   ]
   },
   {
    "title": "Try this",
    "bullets": [
-    "Imagine your riskiest evening, step by step, using a skill."
+    "List your most helpful skills and a few to use more",
+    "Coping ahead: pick a risky situation, name emotions and urges, then picture each skill",
+    "Picture a backup if the first skill fails",
+    "While you picture it, watch for obstacles and rehearse how to handle them too",
+    "Write a plan for a possible return of binges",
+    "List barriers to the life you want",
+    "Write a new commitment"
    ]
+  },
+  {
+   "t": "think",
+   "q": "Someone binges once after many calm weeks and thinks it is all lost. What fits?",
+   "options": [
+    "Treat it as a lapse, study the chain and recommit",
+    "Give up, since relapse has happened",
+    "Diet hard to cancel it out"
+   ],
+   "answer": 0,
+   "why": "A lapse is temporary if it is handled skilfully."
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "What is your plan for a relapse?",
-    "What would you tell someone starting the book?"
+    "Why plan for a slip while being committed to no bingeing?",
+    "Which skills seem less useful now but might matter in another life phase?",
+    "What new problems might show up when food no longer numbs them?"
    ]
   }
  ],
  "summary": [
-  "**Rehearse** hard moments",
-  "A lapse needs a **plan**, not shame"
+  "Keep practising after the book ends.",
+  "Review progress, triggers and key links.",
+  "Coping ahead rehearses skills from a first-person view.",
+  "Plan so a lapse does not become a relapse."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "Coping ahead means:",
+   "q": "Which is coping ahead?",
    "options": [
-    "Eating early",
-    "Ignoring risk",
-    "Planning a hard situation before it happens"
+    "Picturing yourself at a future party, using breathing and urge surfing",
+    "Waiting to see what happens",
+    "Watching yourself from far away with no action"
+   ],
+   "answer": 0,
+   "why": "Rehearse in your own body, in detail."
+  },
+  {
+   "type": "mc",
+   "q": "What is the difference between a lapse and a relapse?",
+   "options": [
+    "They mean the same",
+    "A lapse is a temporary slip; a relapse is a full return",
+    "A lapse is worse than a relapse"
+   ],
+   "answer": 1,
+   "why": "The difference guides the response."
+  },
+  {
+   "type": "mc",
+   "q": "What does the book say about stopping the skills?",
+   "options": [
+    "It has no effect once the book is done",
+    "Skills are only for the 13 chapters",
+    "Old ways often return, frequently with bingeing"
    ],
    "answer": 2,
-   "why": "Practise it in your head."
+   "why": "Continued practice protects progress."
+  },
+  {
+   "type": "mc",
+   "q": "Binges stop, but strong marital anger becomes clear. How might this be seen?",
+   "options": [
+    "As a barrier to work on, possibly with more help",
+    "As proof the program failed",
+    "As a reason to binge again"
+   ],
+   "answer": 0,
+   "why": "New issues can be faced directly."
   }
  ]
 }

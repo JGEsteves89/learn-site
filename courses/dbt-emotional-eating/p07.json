@@ -1,65 +1,127 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Judging and its costs",
    "bullets": [
-    "The chapter list and exercise names from a **clinician training about this book**, and the book's **own worksheets**. The full chapter text was not read."
+    "Some judgments protect us, like noticing milk has gone bad",
+    "Harsh **self-judgments** bring shame and raise binge risk",
+    "Judgments often pose as **facts**",
+    "Self-judging is a form of self-invalidation"
    ]
   },
   {
-   "title": "Three \"how\" skills",
+   "t": "key",
+   "term": "Nonjudgmental stance",
+   "def": "Describing yourself and your actions by what happened and what follows from it, not as good or bad, right or wrong."
+  },
+  {
+   "title": "Turning a judgment into a description",
    "bullets": [
-    "**Non-judgmental:** drop good/bad labels",
-    "**One thing at a time**",
-    "**Effective:** do what works, not what feels \"right\""
+    "Judgment: \"I am a bad parent\"",
+    "Description: \"Snapping hurt my child, and I want to change that\"",
+    "Details help you fix things; a label like \"bad\" does not",
+    "Preferences and feelings are fine to express",
+    "Do not judge yourself for judging"
    ]
   },
   {
-   "title": "Exercises",
+   "title": "One thing in the moment",
    "bullets": [
-    "Watch judgements pass **like on a conveyor belt**",
-    "Practise for a week on a real situation"
+    "Give full attention to what you are doing now",
+    "It is the opposite of **multitasking**",
+    "When the mind wanders, bring it back gently",
+    "Waiting can become practice in patience"
    ]
   },
   {
-   "t": "think",
-   "q": "While eating mindfully you catch yourself judging. What do you do?",
-   "options": [
-    "Argue with it until you win",
-    "Stop eating because you failed",
-    "Notice the judgement, let it go and return to eating"
-   ],
-   "answer": 2,
-   "why": "Do one thing at a time, without judging."
+   "title": "Being effective",
+   "bullets": [
+    "Do **what works** for your goal, not what proves you right",
+    "Accept reality even when it is unfair",
+    "A clue to use it: thinking \"it just isn't fair!\"",
+    "Leticia kept going to family dinners once she focused on why they mattered, not on the unfairness"
+   ]
   },
   {
    "title": "Try this",
    "bullets": [
-    "Eat one thing while doing nothing else."
+    "**Conveyor belt:** picture judgments as luggage, wave, let them pass",
+    "Rewrite two or three judgments in neutral words",
+    "Focus only on your breath for 30 to 60 seconds",
+    "Do one daily task, such as brushing teeth, with full attention",
+    "Recall when unfairness led you off course; pick a current case and choose the effective action"
    ]
+  },
+  {
+   "t": "think",
+   "q": "A diner is upset that others can eat more freely. What is the effective move?",
+   "options": [
+    "Ask what the goal is and act toward it",
+    "Eat as much as the others to make it fair",
+    "Keep arguing inwardly about the unfairness"
+   ],
+   "answer": 0,
+   "why": "Effectiveness puts goals above fairness."
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Which judgement about yourself comes up most?",
-    "When is being \"right\" not effective?"
+    "Which judgments tend to sound most like plain facts?",
+    "When have you seen being \"right\" get in the way of a goal, in daily life or in stories?",
+    "Why is multitasking so tempting, and how might it affect eating?"
    ]
   }
  ],
  "summary": [
-  "**No judging, one thing, what works**"
+  "Describe consequences instead of labelling yourself.",
+  "Bring attention back to one thing, again and again.",
+  "Being effective means working with reality for your goals.",
+  "These skills help reach wise mind."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "What does \"effective\" mean here?",
+   "q": "Which statement takes a nonjudgmental stance?",
    "options": [
-    "Winning the argument",
-    "Doing what works",
-    "Being strict"
+    "\"I have no willpower at all\"",
+    "\"I binged after getting upset; I will review what I could do next time\"",
+    "\"I am disgusting for eating that\""
    ],
    "answer": 1,
-   "why": "Aim at your goal."
+   "why": "It states facts and a next step."
+  },
+  {
+   "type": "mc",
+   "q": "During breathing practice the mind drifts. What should the person do?",
+   "options": [
+    "Stop, since the practice has failed",
+    "Criticize the drifting so it stops",
+    "Notice it without judging and return to the breath"
+   ],
+   "answer": 2,
+   "why": "Returning is part of the skill."
+  },
+  {
+   "type": "mc",
+   "q": "Why can harsh labels make bingeing more likely?",
+   "options": [
+    "They stir shame that food is then used to escape",
+    "They make people too calm",
+    "They give clear details for change"
+   ],
+   "answer": 0,
+   "why": "Shame raises vulnerability."
+  },
+  {
+   "type": "mc",
+   "q": "Someone avoids a sick friend because the illness is so unfair. What would being effective look like?",
+   "options": [
+    "Waiting until it feels fair",
+    "Accepting the situation and acting on the wish to be a good friend",
+    "Proving that the illness should not have happened"
+   ],
+   "answer": 1,
+   "why": "Accepting reality frees them to act on what matters."
   }
  ]
 }

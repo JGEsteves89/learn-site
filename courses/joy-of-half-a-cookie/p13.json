@@ -1,76 +1,138 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Normal, but it can grow",
    "bullets": [
-    "The **book's own worksheet**, plus The author's **own research program (MB-EAT)** that the book is built on. **The chapter text was not found.**"
+    "Eating to celebrate or soothe is normal.",
+    "The aim is **choice**, not eating only from hunger.",
+    "Some feelings, like anxiety, can feel very much like hunger."
    ]
   },
   {
-   "title": "Worksheet columns",
+   "title": "Find your links",
    "bullets": [
-    "Day and time",
-    "Situation",
-    "Feeling",
-    "Desire to eat, 1 to 10, and which food",
-    "What you ate, or did instead",
-    "Notes and surprises"
+    "For a week or two, note 5 to 10 times you eat to cope.",
+    "Which feeling, which food, how much, and did you feel better?",
+    "Explore first. Do not try to change yet."
    ]
   },
   {
-   "title": "Also note",
+   "t": "flow",
+   "title": "Surf the urge",
+   "items": [
+    "Pause and breathe",
+    "Find the feeling in your body",
+    "Hear the thoughts without obeying",
+    "Watch until the wave falls"
+   ],
+   "caption": "The urge becomes a signal to ask what is really going on."
+  },
+  {
+   "title": "More ways to comfort",
    "bullets": [
-    "Times you felt an emotion and did **not** want to eat",
-    "Mild stress too, not only big events"
+    "**Distract**: reading, a game, a short walk.",
+    "**Calm**: breathing, a nap, a call.",
+    "**Cope**: face the problem, make a plan, talk it through.",
+    "A small treat can still be one choice."
    ]
   },
   {
-   "title": "From the program",
+   "t": "key",
+   "term": "Chain reaction",
+   "def": "Upset, eat for comfort, feel guilty, eat more, feel worse. **You can break it at any link**."
+  },
+  {
+   "title": "Accepting a habit",
    "bullets": [
-    "**Binge triggers meditation**",
-    "**Forgiveness** meditation: drop harsh self-judgement"
+    "A woman tracked her late-night snacks and wine, found less than feared, and chose tasty small portions.",
+    "The struggle ended and the urge came less often.",
+    "Late afternoon may also be true hunger: a real snack helps.",
+    "Strong distress may call for professional help."
    ]
   },
   {
    "t": "think",
-   "q": "With what attitude should you track feelings and desire?",
+   "q": "After seven cookies you think 'too late now'. What is true?",
    "options": [
-    "Strict judgement of each row",
-    "Only write down the good days",
-    "Curiosity, not blame"
+    "The day is lost",
+    "Stopping now still counts",
+    "You must skip dinner"
    ],
-   "answer": 2,
-   "why": "Forgive and go on."
+   "answer": 1,
+   "why": "It is never too late to break the chain."
   },
   {
    "title": "Try this",
    "bullets": [
-    "Fill in one row for today."
+    "Keep a short emotion and eating note.",
+    "Surf one urge this week.",
+    "Write your own comfort list.",
+    "Draw one chain reaction and mark where you could have stepped out."
    ]
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "What did you do instead of eating that worked?",
-    "Why forgiveness?"
+    "Which feeling most often sends you to food?",
+    "What comforts you that is not food?",
+    "Why might forbidding a late snack work worse than planning it?"
    ]
   }
  ],
  "summary": [
-  "**Track** feeling and desire",
-  "**Forgive** and go on"
+  "Emotional eating can be part of balance when it is chosen.",
+  "Watching an urge lets it rise and fall.",
+  "Food should not be your only comfort.",
+  "A chain of overeating can be stopped at any point."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "The worksheet also asks you to record:",
+   "q": "What is the focus of the first practice in this chapter?",
    "options": [
-    "Only binges",
-    "Emotions that did not lead to wanting food",
-    "Your weight"
+    "Stopping all comfort eating",
+    "Noticing links between emotions and eating",
+    "Counting calories when upset",
+    "Removing trigger foods"
    ],
    "answer": 1,
-   "why": "Those show what already works."
+   "why": "Exploration comes before change."
+  },
+  {
+   "type": "mc",
+   "q": "After an argument, Rui wants chips and is not hungry. Surfing the urge means:",
+   "options": [
+    "Eating them quickly",
+    "Telling himself he is weak",
+    "Watching the feeling and craving without reacting",
+    "Hiding the chips and ignoring the feeling"
+   ],
+   "answer": 2,
+   "why": "The wave usually drops."
+  },
+  {
+   "type": "mc",
+   "q": "Why build a list of other comforts?",
+   "options": [
+    "So food is not the only way to cope",
+    "So you never eat for comfort",
+    "To replace meals",
+    "To punish urges"
+   ],
+   "answer": 0,
+   "why": "Some problems last longer than any snack."
+  },
+  {
+   "type": "mc",
+   "q": "Someone is starving and tense every day at 4 pm, despite the practices. A likely help:",
+   "options": [
+    "Only carrot sticks",
+    "A stricter no-snack rule",
+    "Waiting until late evening",
+    "Permission for a real snack, then the usual skills"
+   ],
+   "answer": 3,
+   "why": "Real hunger may be adding to emotion."
   }
  ]
 }

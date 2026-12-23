@@ -1,69 +1,137 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Why a coach",
    "bullets": [
-    "The chapter list and exercise names from a **clinician training about this book**, and the book's **own worksheets**. The full chapter text was not read."
+    "A binge can feel as if it just **happens** to you",
+    "It is really a **sequence of events** you can see",
+    "Each step is a chance to break it",
+    "The skill helps you learn from slips now and after the program"
    ]
   },
   {
-   "title": "A binge is a chain",
-   "bullets": [
-    "**Vulnerability:** illness, bad sleep, strong feelings, stress",
-    "**Prompting event**",
-    "**Links:** actions, body feelings, thoughts, events, emotions",
-    "**Binge**",
-    "**Consequences**, now and later"
-   ]
+   "t": "key",
+   "term": "Behavioral chain analysis",
+   "def": "A step-by-step review of one problem behavior: what made you fragile, what set it off, each step after that, and what followed."
   },
   {
-   "title": "Then work on it",
-   "bullets": [
-    "Mark the **key link**",
-    "Write a **skill** you could use at each link",
-    "Plan how to repair harm and do it differently"
-   ]
-  },
-  {
-   "t": "think",
-   "q": "Which chain analysis is the most useful?",
-   "options": [
-    "\"I was sad, so I ate\"",
-    "Many small links, including what you felt",
-    "Only the foods you ate"
+   "t": "flow",
+   "title": "The parts of the chain",
+   "items": [
+    "Vulnerability factors (tired, ill, stressed)",
+    "Prompting event",
+    "Links",
+    "Problem behavior",
+    "Consequences"
    ],
-   "answer": 1,
-   "why": "Small links show where a skill could go."
+   "caption": "Breaking any link can stop the chain."
+  },
+  {
+   "title": "Links and consequences",
+   "bullets": [
+    "**Links** can be actions, body sensations, thoughts, events or feelings",
+    "For each link, name a **skill** you could have used instead",
+    "**Immediate** results show what the binge does for you, such as numbness",
+    "**Later** results, such as hopelessness, can feed the next binge",
+    "Finish with a plan to repair harm and act differently"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Key dysfunctional link",
+   "def": "The \"point of no return\" step, where you give up and decide a binge is the only option. It is often a strong feeling or a thought."
+  },
+  {
+   "title": "Using it well",
+   "bullets": [
+    "Study **one** episode in detail, not many at once",
+    "Fill it in soon after, or even during an urge",
+    "Breaking the chain **early** is usually easier",
+    "Never \"repair\" a binge by eating less, over-exercising or vomiting; that feeds the cycle"
+   ]
   },
   {
    "title": "Try this",
    "bullets": [
-    "Do two chain analyses this week."
+    "Name the problem behavior with time and place",
+    "Write the prompting event and what made you vulnerable",
+    "List the links, best guess at the order",
+    "Mark the key link",
+    "Add a skill beside links: breathing, renewing commitment, wise mind",
+    "Note results and a repair plan",
+    "Do at least two this week, then at least one a week"
    ]
+  },
+  {
+   "t": "think",
+   "q": "After a binge, someone plans to skip all meals tomorrow to make up for it. What does the chapter say?",
+   "options": [
+    "It is a good repair plan",
+    "It raises the chance of another binge",
+    "It works if done only for one day"
+   ],
+   "answer": 1,
+   "why": "Making up for food keeps the restrict and binge cycle going."
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Where is the easiest link to break?",
-    "What is the difference between a feeling and a thought in your chain?"
+    "Why might looking at one episode teach more than a general summary?",
+    "Which vulnerability factors are easiest to change ahead of time?",
+    "How can someone review a slip without turning it into self-blame?"
    ]
   }
  ],
  "summary": [
-  "Study the binge **link by link**",
-  "Put a **skill** at the weak link"
+  "A binge is a chain of steps, not a sudden force.",
+  "The form finds triggers, links, results and places for skills.",
+  "Key links are the hardest to break, so act early.",
+  "Repair with skills and plans, never with compensation."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "What makes a poor chain analysis?",
+   "q": "Someone slept badly, then argued with a friend, then binged. What is the poor sleep?",
    "options": [
-    "Too much detail",
-    "Too few links and no feelings",
-    "Writing it soon after"
+    "A vulnerability factor",
+    "A consequence",
+    "The problem behavior"
+   ],
+   "answer": 0,
+   "why": "It made them more susceptible before the trigger."
+  },
+  {
+   "type": "mc",
+   "q": "Where is it usually easiest to break a chain?",
+   "options": [
+    "After the binge has ended",
+    "Early, before the point of no return",
+    "Only at the key dysfunctional link"
    ],
    "answer": 1,
-   "why": "Detail shows where to act."
+   "why": "Later links have a stronger pull."
+  },
+  {
+   "type": "mc",
+   "q": "\"I deserve this, I will not deprive myself\" comes just before giving in. What is it likely to be?",
+   "options": [
+    "A prompting event",
+    "A long-term consequence",
+    "A key dysfunctional link"
+   ],
+   "answer": 2,
+   "why": "It is the thought that tips into bingeing."
+  },
+  {
+   "type": "mc",
+   "q": "What do the immediate consequences of a binge help show?",
+   "options": [
+    "What function the binge serves",
+    "How much food should be allowed next day",
+    "Whether the person has enough willpower"
+   ],
+   "answer": 0,
+   "why": "For example, numbness shows it is used to escape."
   }
  ]
 }

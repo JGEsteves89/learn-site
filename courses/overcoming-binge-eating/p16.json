@@ -1,0 +1,144 @@
+{
+ "slides": [
+  {
+   "title": "Why tackle it",
+   "bullets": [
+    "All three kinds of dieting can trigger binges",
+    "**Strict** rules applied all-or-nothing are the biggest risk",
+    "Skipping this leaves you vulnerable"
+   ]
+  },
+  {
+   "title": "Check yourself",
+   "bullets": [
+    "What do I eat between binges? Am I limiting it on purpose?",
+    "Do binges follow a broken rule, eating 'too much' or a forbidden food?"
+   ]
+  },
+  {
+   "title": "Delaying and limiting",
+   "bullets": [
+    "Delaying: keep to **regular eating**",
+    "Limiting: ask if there is any good reason to restrict; usually there is none",
+    "Stop calorie targets and counting",
+    "Much under 1,500 calories a day will push towards bingeing",
+    "Unsure of normal amounts? Look at others' portions, food packs or recipes"
+   ]
+  },
+  {
+   "title": "Food avoidance",
+   "bullets": [
+    "The most important form to tackle",
+    "Find avoided foods by walking the supermarket aisles and listing them",
+    "Sort them into 3 or 4 groups from easiest to hardest",
+    "Add them into planned meals on days you feel in control",
+    "A small amount is enough; aim for about 6 to 8 weeks"
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "Food ladder",
+   "items": [
+    "List avoided foods",
+    "Group by difficulty",
+    "Start with the easiest",
+    "Move up every couple of weeks",
+    "Continue until it no longer unsettles you"
+   ],
+   "caption": "This protects you against bingeing."
+  },
+  {
+   "title": "Afterwards",
+   "bullets": [
+    "You need not eat these foods for ever",
+    "Later you may cut back on the less healthy ones, without banning them",
+    "Diets justified as vegetarian or allergy still count if partly meant to change weight or shape"
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Someone wants to reintroduce a very feared food on a stressful day when they feel out of control. What is advised?",
+   "options": [
+    "Do it now, the harder the better",
+    "Wait for a day when they feel in control",
+    "Never eat it again"
+   ],
+   "answer": 1,
+   "why": "Otherwise it may trigger a binge."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Review your records for dieting patterns",
+    "Make the supermarket list and build your groups",
+    "Add easy foods first to planned meals or snacks",
+    "At weekly reviews check all three forms of dieting, and eating in front of others",
+    "Allow at least a month or two; keep doing Steps 1 to 4"
+   ]
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Why might dropping calorie limits lead to eating less overall?",
+    "Is there a difference between eating for health and dieting? How can you tell?",
+    "Why can a small amount of a feared food be enough for practice?"
+   ]
+  }
+ ],
+ "summary": [
+  "Strict dieting feeds binge eating and needs direct work.",
+  "Deal with delaying through regular eating and drop calorie limits.",
+  "Reintroduce avoided foods step by step on good days.",
+  "Keep nothing rigidly banned."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Why is reintroducing avoided foods recommended?",
+   "options": [
+    "To gain weight",
+    "To make you less likely to binge",
+    "Because all foods are equally nutritious",
+    "To replace meals"
+   ],
+   "answer": 1,
+   "why": "Avoidance makes those foods into triggers."
+  },
+  {
+   "type": "mc",
+   "q": "A person avoids bread 'because of an allergy' but also to get thinner. How is this viewed?",
+   "options": [
+    "As dieting that needs tackling",
+    "As purging",
+    "As healthy eating by definition",
+    "As irrelevant"
+   ],
+   "answer": 0,
+   "why": "Any restriction partly aimed at shape or weight is dieting."
+  },
+  {
+   "type": "mc",
+   "q": "How can avoided foods be identified?",
+   "options": [
+    "By waiting for a binge",
+    "By asking a stranger",
+    "By listing foods in a supermarket that you would be reluctant to eat",
+    "By reading diet books"
+   ],
+   "answer": 2,
+   "why": "It reveals foods you no longer notice avoiding."
+  },
+  {
+   "type": "mc",
+   "q": "Which rule is most likely to lead to a binge?",
+   "options": [
+    "'I usually have lunch at midday'",
+    "'I must never go over my limit, or the day is lost'",
+    "'I enjoy fruit'",
+    "'I shop with a list'"
+   ],
+   "answer": 1,
+   "why": "Rigid all-or-nothing rules are easy to break."
+  }
+ ]
+}

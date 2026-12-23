@@ -1,68 +1,124 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Prevention",
    "bullets": [
-    "The chapter list and exercise names from a **clinician training about this book**, and the book's **own worksheets**. The full chapter text was not read."
+    "People are more likely to binge in **emotion mind**",
+    "Being tired, ill, very hungry or stressed makes it easier to get there",
+    "Find your own weak points in your chain analyses",
+    "**Vulnerability** here means being easier to tip over"
    ]
   },
   {
-   "title": "Six areas",
+   "t": "key",
+   "term": "PLEASE",
+   "def": "A memory word: treat PhysicaL illness, balance Eating, Avoid mood-altering substances, balance Sleep, get Exercise."
+  },
+  {
+   "title": "Illness, eating and substances",
    "bullets": [
-    "Treat **illness**",
-    "**Balanced eating**",
-    "Avoid mood-changing substances",
-    "Balanced **sleep**",
-    "**Exercise**",
-    "**Mastery:** do things that make you feel capable"
+    "Ignoring illness adds irritability and self-criticism",
+    "Strict dieting raises the chance of bingeing; most lost weight returns",
+    "The advice: stop bingeing **first**, discuss weight later with a doctor",
+    "Eating far too much between binges also raises vulnerability",
+    "Alcohol, caffeine, nicotine, drugs and some medicines can cloud judgment"
    ]
   },
   {
-   "title": "Important warning in this chapter",
+   "title": "Sleep and exercise",
    "bullets": [
-    "**Hard dieting and focus on weight loss** at this stage works against the first goal: stopping binge eating"
+    "Too little **or** too much sleep (often over 9 hours) can raise vulnerability",
+    "Food is often used to push through tiredness",
+    "Moderate movement lifts mood: walking, swimming, cycling",
+    "You do not need to feel like it first (**mood-independent**)",
+    "**Overexercise** also causes harm and can be a form of escape"
    ]
   },
   {
-   "t": "think",
-   "q": "You know sleep is your weak point. What fits the advice?",
-   "options": [
-    "Wait until everything is perfect",
-    "Start a strict diet to compensate",
-    "Write one plan for it and track the days you did it"
-   ],
-   "answer": 2,
-   "why": "Being tired, ill or hungry raises binge risk."
+   "t": "key",
+   "term": "Building mastery",
+   "def": "Doing something that takes some effort and gives a sense of skill and confidence, such as music, a craft, a language or a course."
   },
   {
    "title": "Try this",
    "bullets": [
-    "Pick the weakest of the six and write one plan."
+    "Go through each PLEASE area and ask how it affects you",
+    "Write one plan per area, plus one for mastery, and mark the days you do it",
+    "Make small changes, such as cutting caffeine gradually",
+    "Choose a mastery activity and take the first step",
+    "Add other factors you notice, such as harmful routines"
    ]
+  },
+  {
+   "t": "think",
+   "q": "Someone skips breakfast and lunch to \"save up\" for dinner out, then binges. Which fix fits?",
+   "options": [
+    "Skip dinner as well",
+    "Eat regular, balanced meals during the day",
+    "Add intense exercise after dinner"
+   ],
+   "answer": 1,
+   "why": "Restriction leaves them hungry and reactive."
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Do you agree weight loss should wait?",
-    "Which of the six affects your eating most?"
+    "Which PLEASE area is most often neglected in busy lives?",
+    "Why is putting weight goals on hold so hard?",
+    "What kind of activity gives mastery without becoming another source of pressure?"
    ]
   }
  ],
  "summary": [
-  "Tired, ill or hungry means **more binge risk**",
-  "**Stop binges before** chasing weight"
+  "Lower vulnerability before strong emotions arrive.",
+  "PLEASE covers illness, eating, substances, sleep and exercise.",
+  "Balanced eating avoids both restriction and excess.",
+  "Mastery builds confidence and helps mood."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "At this stage, strict dieting:",
+   "q": "What is the main purpose of PLEASE?",
    "options": [
-    "Is required",
-    "Has no effect",
-    "Gets in the way of stopping binges"
+    "To make emotion mind less likely",
+    "To produce fast weight loss",
+    "To stop all emotions"
+   ],
+   "answer": 0,
+   "why": "It reduces common weak points."
+  },
+  {
+   "type": "mc",
+   "q": "\"I will walk when I am in a better mood.\" What would the chapter say?",
+   "options": [
+    "Yes, wait for the mood",
+    "Walking can help change the mood, so it need not come first",
+    "Only very hard exercise counts"
+   ],
+   "answer": 1,
+   "why": "Activity works apart from mood."
+  },
+  {
+   "type": "mc",
+   "q": "Which is an example of building mastery?",
+   "options": [
+    "Scrolling until bedtime",
+    "Following a strict diet",
+    "Starting music lessons that take some effort"
    ],
    "answer": 2,
-   "why": "The goals conflict."
+   "why": "Challenge and progress build confidence."
+  },
+  {
+   "type": "mc",
+   "q": "Why not diet while doing the program?",
+   "options": [
+    "It raises binge risk and takes focus from the skills",
+    "Food choices never matter",
+    "Dieting always works too well"
+   ],
+   "answer": 0,
+   "why": "Restriction can backfire and hide the need for skills."
   }
  ]
 }

@@ -1,66 +1,151 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Wanting to change",
    "bullets": [
-    "A published **case study of a patient working through this book**, step by step"
+    "No self-help works without a real wish to change",
+    "Motivation goes up and down, so write your reasons down",
+    "Weigh the **advantages**: self-respect, health, time, money, relationships",
+    "Weigh the **disadvantages**, such as fear of failing",
+    "If the programme does not help, it has failed, not you"
    ]
   },
   {
-   "title": "Look back honestly",
+   "title": "The options",
    "bullets": [
-    "What has changed in your eating?",
-    "What else got better?",
-    "What is **blocking** you?"
+    "Professional help",
+    "A self-help group (some are excellent, some are not)",
+    "This programme",
+    "Professional help plus self-help, including **guided self-help** (a supporter guides you through it)"
    ]
   },
   {
-   "title": "Then",
+   "title": "When not to use it alone",
    "bullets": [
-    "Re-read earlier parts",
-    "Keep practising regular eating and problem solving",
-    "Decide if the **Dieting** or **Body Image** module applies to you"
+    "Underweight (BMI under 18.5): only with expert advice",
+    "Serious physical illness, especially diabetes: only with a doctor",
+    "Pregnancy: talk to the obstetrician first",
+    "Possible physical harm: get a health check first",
+    "Marked depression, alcohol or drug problems, or repeated self-harm: seek professional help"
+   ]
+  },
+  {
+   "title": "Timing and weight",
+   "bullets": [
+    "Start when you have at least a couple of months without big distractions",
+    "It usually takes **4 to 6 months**",
+    "Weight usually changes little or not at all, but no one can predict it for sure",
+    "Focus on the eating problem first"
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "The order of the programme",
+   "items": [
+    "Start well",
+    "Regular eating",
+    "Alternatives",
+    "Problem solving",
+    "Taking stock",
+    "Dieting and body image",
+    "Ending well"
+   ],
+   "caption": "Each step builds on the one before. Do not dip in and out."
+  },
+  {
+   "title": "Tips for success",
+   "bullets": [
+    "Persevere most when it is hardest",
+    "Expect ups and downs, not smooth progress",
+    "Urges to binge continue for some months, then fade",
+    "Hold regular **review sessions** of 15 to 30 minutes, twice a week at first"
    ]
   },
   {
    "t": "think",
-   "q": "A step is not working yet. What does the advice say?",
+   "q": "Someone is moving house and starting a new job next month. What should they do about the programme?",
    "options": [
-    "Add several new steps at once",
-    "Stay on it longer before adding more",
-    "Give up on the whole programme"
+    "Start now, as change always helps",
+    "Wait until the distraction has passed or eased",
+    "Do only the parts they like"
    ],
    "answer": 1,
-   "why": "Review before adding."
+   "why": "The programme needs a fairly calm couple of months."
   },
   {
    "title": "Try this",
    "bullets": [
-    "Name one thing that works and one that blocks you."
+    "List the pros and cons of changing",
+    "Ask: how many years, how much time and money has bingeing taken? Have I arranged my life around it?",
+    "Read Chapters 1, 4 and 5 first",
+    "Check the reasons for not using the programme",
+    "Consider asking a friend, relative or therapist to support you",
+    "Book review sessions in advance, like appointments"
    ]
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "How do you know when to move on?"
+    "Why might it help to write down reasons for change while motivation is high?",
+    "What is the difference between a supportive friend and a therapist as helper?",
+    "Why is 'the programme failed, not you' a useful way to think?"
    ]
   }
  ],
  "summary": [
-  "**Review** before adding more",
-  "Choose the extra module **you need**"
+  "Change starts with a real decision, supported by written reasons.",
+  "Some people need professional help instead of, or with, the programme.",
+  "Expect 4 to 6 months, with ups and downs.",
+  "Follow the steps in order and review progress regularly."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "What is Step 5 for?",
+   "q": "Which person should get professional advice before using the programme?",
    "options": [
-    "Starting a diet",
-    "Stopping the records",
-    "Reviewing progress and barriers"
+    "Someone who binges in the evenings",
+    "Someone whose BMI is below 18.5",
+    "Someone who likes to plan",
+    "Someone with a busy social life"
+   ],
+   "answer": 1,
+   "why": "Self-help alone is unlikely to work for underweight people."
+  },
+  {
+   "type": "mc",
+   "q": "A person has had some good weeks, then a bad one. How should they read this?",
+   "options": [
+    "The programme has failed",
+    "They lack willpower for good",
+    "Uneven progress is normal",
+    "They must start a strict diet"
    ],
    "answer": 2,
-   "why": "It is a check point."
+   "why": "Progress usually comes in fits and starts."
+  },
+  {
+   "type": "mc",
+   "q": "Why should the steps be followed in order?",
+   "options": [
+    "Each step builds on the previous ones",
+    "Later steps cancel earlier ones",
+    "It makes the programme shorter",
+    "Only the last step matters"
+   ],
+   "answer": 0,
+   "why": "The steps are additive."
+  },
+  {
+   "type": "mc",
+   "q": "A friend offers to help. What is their main role?",
+   "options": [
+    "To control the person's food",
+    "To support and encourage, staying in the background unless asked",
+    "To act as the therapist",
+    "To weigh them daily"
+   ],
+   "answer": 1,
+   "why": "Friends support; the person stays in charge."
   }
  ]
 }

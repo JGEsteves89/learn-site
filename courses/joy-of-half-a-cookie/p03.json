@@ -1,86 +1,139 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Much eating is automatic",
    "bullets": [
-    "An **excerpt of the book itself** (chapter 2)"
+    "People make hundreds of food choices a day and notice few of them.",
+    "**Triggers** (things that set off eating) include sights, smells, habit, social pressure and feelings.",
+    "You cannot remove every trigger. You can learn to listen to your body."
    ]
   },
   {
    "t": "key",
-   "term": "Mindful eating",
-   "def": "The **middle way** between mindless eating and strict, restricted eating."
+   "term": "Physical hunger",
+   "def": "A normal signal that the body has been using stored energy and needs more: an empty or gnawing feeling, later sometimes light-headedness or shakiness. Thirst or a usual mealtime can feel similar."
   },
   {
-   "title": "Principles 1 to 3",
+   "title": "Other reasons we eat",
    "bullets": [
-    "**Only you** know what your mind and body need",
-    "Use thoughts and feelings to **inform, not punish** yourself",
-    "**No bad foods**: nothing is completely off limits (unless it must be, for you)"
+    "**Seeing or smelling food**, even just after a meal.",
+    "**Memories**: a food can remind us of a person or time.",
+    "**Social pressure**: everyone else is eating, or a host insists.",
+    "**Self-talk**: 'just a bite', or 'I feel like being bad' (an inner child versus a scolding inner parent)."
    ]
   },
   {
-   "title": "Principles 4 to 6",
+   "title": "Comfort eating",
    "bullets": [
-    "**Calories do count**, like price tags in a budget",
-    "**Inner and outer wisdom** work together",
-    "**Willpower and guilt** lead to struggle; use curiosity instead"
+    "Stress, boredom, sadness or anger can feel like hunger.",
+    "Guilt often ruins the comfort almost at once.",
+    "**Urge surfing**: stay with the urge and let it rise and fall like a wave.",
+    "Deep pain or severe bingeing may also need a qualified therapist."
    ]
   },
   {
-   "title": "Principles 7 to 9",
+   "title": "Balanced eaters",
    "bullets": [
-    "You will always have a **relationship with food**",
-    "**Joy** can be found in every bite",
-    "Your life is about **much more** than eating"
+    "Eating for pleasure or comfort at times is **normal**.",
+    "Balanced eaters have many ways to cope. Food is only one.",
+    "They enjoy the food, skip the self-attack, and move on.",
+    "Out-of-balance eaters swing between strictness and overeating, often with few other options."
    ]
+  },
+  {
+   "t": "flow",
+   "title": "The Power of Choice",
+   "items": [
+    "Notice the desire",
+    "Ask: hunger or something else?",
+    "Weigh enjoyment, health and energy cost",
+    "Decide to eat or not, and how much"
+   ],
+   "caption": "A firm choice based on inner and outer wisdom."
   },
   {
    "t": "think",
-   "q": "One principle feels hard to believe. How should you start?",
+   "q": "It is mid-afternoon, work is stressful and you want a snack, though lunch was recent. A good first step?",
    "options": [
-    "By noticing, not fixing",
-    "By forcing yourself to obey it",
-    "By dropping the whole programme"
+    "Ban snacks at work",
+    "Eat fast so the feeling ends",
+    "Pause and notice whether this is hunger or anxiety"
    ],
-   "answer": 0,
-   "why": "Curiosity comes first."
+   "answer": 2,
+   "why": "Awareness shows what is really needed, then you choose."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Rate physical hunger from 1 (none) to 10 (starving). Where do you feel it?",
+    "Rate a craving the same way. Compare how the two feel.",
+    "Make a list of non-food ways to cope: walk, call, write, rest.",
+    "Ask: When did I last eat? Would a small amount satisfy?"
+   ]
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "\"No bad foods\": helpful or risky?",
-    "What is the difference between inner and outer wisdom?"
+    "Which trigger catches you most often: sight, people, self-talk or feelings?",
+    "Which comfort food has a story behind it?",
+    "The chapter says permission can increase control. Do you agree?"
    ]
   }
  ],
  "summary": [
-  "**Inner** wisdom: hunger, taste, fullness",
-  "**Outer** wisdom: food facts",
-  "**No guilt**, no forbidden food"
+  "Physical hunger is a helpful body signal that you can learn to notice.",
+  "Many other triggers can look like hunger.",
+  "Comfort eating is normal in balance; guilt often makes it worse.",
+  "Awareness gives you the Power of Choice over what and how much to eat."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "Mindful eating is the middle way between:",
+   "q": "Which is the best example of a non-hunger trigger?",
    "options": [
-    "Fast and slow food",
-    "Meat and vegetables",
-    "Mindless eating and restricted eating"
+    "An empty stomach many hours after eating",
+    "Grabbing from a tray just because it passes by",
+    "Feeling shaky after missing two meals",
+    "Choosing lunch because you feel a gnawing feeling"
    ],
-   "answer": 2,
-   "why": "That is how the book puts it."
+   "answer": 1,
+   "why": "The food is simply there."
   },
   {
    "type": "mc",
-   "q": "What is the book's view on calories?",
+   "q": "What is urge surfing?",
    "options": [
-    "They do not matter at all",
-    "They count, but without fear",
-    "They are the only thing that matters"
+    "Distracting yourself with another snack",
+    "Forcing the urge away with willpower",
+    "Riding out the urge while watching it rise and fade",
+    "Removing all food from the house"
    ],
-   "answer": 1,
-   "why": "Food facts are part of outer wisdom."
+   "answer": 2,
+   "why": "Urges peak and then ebb."
+  },
+  {
+   "type": "mc",
+   "q": "What sets balanced eaters apart?",
+   "options": [
+    "They have several ways to cope, and food is just one",
+    "They never eat from emotion",
+    "They skip breakfast after a treat",
+    "They only eat when very hungry"
+   ],
+   "answer": 0,
+   "why": "Occasional comfort eating is normal for them."
+  },
+  {
+   "type": "mc",
+   "q": "A woman no longer likes her usual fries but still orders them. In the chapter, what helped?",
+   "options": [
+    "A stricter diet",
+    "Swapping to a low-calorie food",
+    "Never driving past the restaurant",
+    "Seeing what memory the fries stood for"
+   ],
+   "answer": 3,
+   "why": "They reminded her of her daughter. Awareness loosened the pull."
   }
  ]
 }

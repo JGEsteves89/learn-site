@@ -1,100 +1,84 @@
 {
  "id": "joy-of-half-a-cookie",
  "title": "The Joy of Half a Cookie",
- "description": "By Jean Kristeller with Alisa Bowman. Mindful eating. How complete this is: the weakest of the three. Real book material was found only for chapter 2 (excerpt) and three worksheets. Other parts use the author's research program and interview, and say so. Not found: the text of chapters 1 and 3 to 14 (chapters 6, 12 and 14 are especially thin).",
- "note": "This is for learning, not medical advice. Written in our own words from the sources below, not from the full book. For help with binge eating, talk to a doctor or psychologist.",
+ "description": "By Jean Kristeller (with Alisa Bowman). Every chapter, one part each, summed up in our own words from the full book.",
+ "note": "This is for learning, not medical advice. A summary in our own words, not a copy of the book. For help with binge eating, talk to a doctor or psychologist.",
  "parts": [
   {
    "id": "p01",
-   "title": "Why this book, and its key ideas",
-   "goal": "The main ideas in a few minutes"
+   "title": "An Introduction to Mindful Eating",
+   "goal": "See how this plan differs from a diet."
   },
   {
    "id": "p02",
-   "title": "Chapter 1: an introduction to mindful eating",
-   "goal": "Where the idea comes from"
+   "title": "Cultivating the Habit of Mindful Eating",
+   "goal": "Find the middle way between mindless and restricted eating."
   },
   {
    "id": "p03",
-   "title": "Chapter 2: the habit of mindful eating",
-   "goal": "Nine principles"
+   "title": "Connecting with True Hunger",
+   "goal": "Tell body hunger apart from other reasons to eat."
   },
   {
    "id": "p04",
-   "title": "Chapter 3: what leads you to the first bite",
-   "goal": "Hunger or something else"
+   "title": "Full of Food, Empty of Satisfaction",
+   "goal": "Learn the signals that say 'enough'."
   },
   {
    "id": "p05",
-   "title": "Chapter 4: full of food, empty of satisfaction",
-   "goal": "Why the next bite"
+   "title": "Cultivating Outer Wisdom",
+   "goal": "Use food knowledge as information, not as a source of fear."
   },
   {
    "id": "p06",
-   "title": "Chapter 5: outer wisdom",
-   "goal": "Knowledge that frees you"
+   "title": "Tools for Getting Started",
+   "goal": "Record your starting point and set small goals."
   },
   {
    "id": "p07",
-   "title": "Chapters 6 and 7: tools and mindfulness 101",
-   "goal": "How to practise"
+   "title": "Mindfulness 101",
+   "goal": "Start the three base practices of mindfulness."
   },
   {
    "id": "p08",
-   "title": "Chapter 8: feeling true hunger",
-   "goal": "Physical or emotional"
+   "title": "Feeling True Hunger",
+   "goal": "Learn to read your own hunger signals."
   },
   {
    "id": "p09",
-   "title": "Chapter 9: your inner gourmet",
-   "goal": "Taste like an expert"
+   "title": "Cultivating Your Inner Gourmet",
+   "goal": "Use taste to enjoy more and eat less."
   },
   {
    "id": "p10",
-   "title": "Chapter 10: eating just the right amount",
-   "goal": "Fullness"
+   "title": "Eating Just the Right Amount",
+   "goal": "Feel fullness and satiety, and stop in time."
   },
   {
    "id": "p11",
-   "title": "Chapter 11: calories without panic",
-   "goal": "The 500-calorie challenge"
+   "title": "Calories: Turning Off the Panic Button",
+   "goal": "Make calm, flexible choices about food energy."
   },
   {
    "id": "p12",
-   "title": "Chapter 12: your power of choice",
-   "goal": "Little was found"
+   "title": "Exercising Your Power of Choice",
+   "goal": "Choose what you want, knowing why."
   },
   {
    "id": "p13",
-   "title": "Chapter 13: emotional eating",
-   "goal": "Balance it"
+   "title": "Balancing Emotional Eating",
+   "goal": "Comfort yourself without losing balance."
   },
   {
    "id": "p14",
-   "title": "Chapter 14: deepening the relationship",
-   "goal": "Keeping it"
+   "title": "Deepening Your New Relationship with Eating and Yourself",
+   "goal": "Keep the change going for life."
   }
  ],
  "sources": [
   {
-   "title": "Chapter list",
-   "url": "https://search.schlowlibrary.org/Record/381571/TOC"
-  },
-  {
-   "title": "Book excerpt: nine principles",
-   "url": "https://www.themindfulword.org/principles-mindful-eating/"
-  },
-  {
    "title": "Author's site: book audio and worksheets",
    "url": "https://www.mb-eat.com/"
-  },
-  {
-   "title": "Author's study with the program sessions",
-   "url": "https://www.mb-eat.com/wp-content/uploads/2018/08/kristeller-wolever-sheets-bed-in-mindfulness-2013.pdf"
-  },
-  {
-   "title": "Interview with the author",
-   "url": "https://www.kpbs.org/news/health/2015/12/30/the-joy-of-half-a-cookie-and-other-mindful-mantras-for-weight-loss"
   }
  ]
 }

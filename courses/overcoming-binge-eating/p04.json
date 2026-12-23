@@ -1,92 +1,118 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Many think they are alone",
    "bullets": [
-    "An **NHS self-help workbook that is based on this book**. Not the book's own text. The exact argument of chapter 6 was not read."
+    "Shame and **secrecy** hide the problem",
+    "This also made it hard to study",
+    "Bulimia nervosa was only described in the mid to late 1970s"
    ]
   },
   {
-   "title": "No single cause",
+   "title": "The magazine study",
    "bullets": [
-    "Usually a mix of **physical, psychological and social** things",
-    "Not every dieter binges, and not every binge follows a diet"
+    "A short notice in Cosmopolitan in 1980 asked women who vomited to write in",
+    "Over **1,000 replies** came in about a week",
+    "Most had a healthy weight and had binged for years",
+    "Very few were receiving treatment",
+    "A study in Chicago found a very similar group"
    ]
   },
   {
-   "title": "Common roads into it",
+   "title": "Why people delay seeking help",
    "bullets": [
-    "Dieting, then losing control",
-    "Weight problem as a child, then dieting",
-    "Overeating as a child, then dieting",
-    "Painful feelings, with little or no dieting"
+    "Shame, and fear that others will find out",
+    "Men may think it is only a women's problem",
+    "Feeling undeserving, or 'not bad enough'",
+    "Hoping it will pass, or gaining something from it",
+    "Money and insurance barriers",
+    "Difficulty telling health professionals"
    ]
   },
   {
-   "t": "flow",
-   "title": "What keeps it going",
-   "items": [
-    "Judging yourself by shape and weight",
-    "Strict dieting",
-    "Binge",
-    "Guilt and shame",
-    "Stricter rules"
-   ],
-   "caption": "Hard moods and events also feed straight into the binge."
+   "t": "key",
+   "term": "Prevalence",
+   "def": "**How common** a problem is in a population. Interview studies are more reliable than short questionnaires, which tend to overestimate."
   },
   {
-   "title": "Things that make it more likely",
+   "title": "How common",
    "bullets": [
-    "All-or-nothing thinking and perfectionism",
-    "Low self-esteem, acting on impulse",
-    "Critical comments about weight, hard life events"
+    "Bulimia nervosa: about **1 to 2%** of young adult women",
+    "Binge eating disorder: about **2 to 3%** of men and women, over a wide age range",
+    "Binge eating also occurs in children, especially those who are overweight"
+   ]
+  },
+  {
+   "title": "Across the world",
+   "bullets": [
+    "Most research was on white women",
+    "Asian and Hispanic Americans also develop these problems, perhaps even more",
+    "Eating disorders occur far beyond the West"
    ]
   },
   {
    "t": "think",
-   "q": "Your own story does not match any of the roads exactly. What does the workbook ask?",
+   "q": "Why did so many bulimia cases go unnoticed for years?",
    "options": [
-    "Pick the closest road and ignore the rest",
-    "Draw your own path",
-    "Stop, because the model is only for others"
+    "The people affected usually looked very underweight",
+    "People kept it secret and often had an ordinary weight",
+    "Doctors refused to treat any eating problem"
    ],
    "answer": 1,
-   "why": "Many causes can keep it going."
+   "why": "Private bingeing and a normal weight made it easy to hide."
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Do you think dieting causes binges, or binges cause dieting?",
-    "Which matters more: how it started, or what keeps it going now?"
+    "Why might learning that others share a problem bring relief?",
+    "Which of the reasons for not seeking help seems hardest to overcome, and why?",
+    "What could make it easier for men to speak up?"
    ]
   }
  ],
  "summary": [
-  "Many causes, **no single one**",
-  "Strict rules and hard moods **keep it going**"
+  "Secrecy and shame keep binge eating hidden.",
+  "A 1980 magazine study showed bulimia was a large, undetected problem.",
+  "Binge eating disorder affects more people, of both sexes and more ages.",
+  "Eating problems occur across cultures, not only in the West.",
+  "Many people delay or never seek help, though treatments exist."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "Does every binge problem start with a diet?",
+   "q": "What did the magazine study show?",
    "options": [
-    "Yes: dieting is always first",
-    "No: it always starts with weight",
-    "No: one road starts from painful feelings"
+    "Bulimia was extremely rare",
+    "Most sufferers were already in treatment",
+    "A significant health problem had gone largely undetected",
+    "Only underweight women were affected"
    ],
    "answer": 2,
-   "why": "There is no single cause."
+   "why": "Hundreds of likely cases appeared, with few in treatment."
   },
   {
    "type": "mc",
-   "q": "Which thinking style feeds binges?",
+   "q": "A man binges but has not told anyone because he believes only women have this. What does the chapter say?",
    "options": [
-    "Curiosity",
-    "Patience",
-    "All or nothing"
+    "This belief is a known barrier to seeking help",
+    "He cannot have a binge eating problem",
+    "Men only binge if they also vomit",
+    "Men with this problem always recover alone"
    ],
-   "answer": 2,
-   "why": "One slip feels like total failure."
+   "answer": 0,
+   "why": "The view that it is a women's problem makes men slow to admit it."
+  },
+  {
+   "type": "mc",
+   "q": "Why are interview studies preferred for measuring how common binge eating is?",
+   "options": [
+    "They are cheaper",
+    "Questionnaires tend to give inflated figures",
+    "Interviews only include people in treatment",
+    "Questionnaires cannot be used with women"
+   ],
+   "answer": 1,
+   "why": "Simple questionnaires overestimate."
   }
  ]
 }

@@ -1,82 +1,143 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
-   "bullets": [
-    "The chapter list and exercise names from a **clinician training about this book**, and the book's **own worksheets**. The full chapter text was not read."
-   ]
-  },
-  {
-   "title": "Order of targets",
-   "bullets": [
-    "First: anything that makes you stop or skip the program",
-    "Then: stopping binge eating"
-   ]
-  },
-  {
-   "title": "Diary card, every day",
-   "bullets": [
-    "Urge to binge, 0 to 6",
-    "Large and small episodes",
-    "Feelings, 0 to 6",
-    "**Apparently irrelevant behaviours** (small choices that lead to a binge)",
-    "Which skills you used"
-   ]
-  },
-  {
-   "title": "Wise mind",
-   "bullets": [
-    "Think of a time emotions ran you and it was **helpful**, and one you **regretted**",
-    "In DBT in general (not read in this book): wise mind is the balance between the emotional mind and the rational mind."
-   ]
-  },
-  {
-   "title": "Breathing",
-   "bullets": [
-    "**Diaphragmatic (belly) breathing**, practised twice a day"
-   ]
-  },
-  {
-   "t": "think",
-   "q": "When should you practise belly breathing?",
-   "options": [
-    "Only in the middle of a binge",
-    "Only after a hard week has ended",
-    "When calm, so it is ready when you are not"
+   "t": "flow",
+   "title": "Four steps, in order",
+   "items": [
+    "1. Stop behaviors that get in the way of the program",
+    "2. Stop binge eating",
+    "3. Reduce other eating problems",
+    "4. Reduce other problem behaviors"
    ],
-   "answer": 2,
-   "why": "A skill practised in calm moments is easier to use in hard ones."
+   "caption": "Each step relies on the ones before."
+  },
+  {
+   "title": "What counts",
+   "bullets": [
+    "A **binge** involves loss of control; a small amount can still be a small binge",
+    "**Emotional eating**: eating mainly to ease feelings",
+    "**Mindless eating**: eating without attention",
+    "Breaking a food plan on impulse, and **capitulating** (actively giving up)",
+    "Urges, cravings and constant food thoughts",
+    "A very strict plan or eating too little raises binge risk"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Apparently irrelevant behaviors",
+   "def": "Choices you tell yourself have nothing to do with bingeing, though deep down you know they do. Example: buying a tempting dessert \"for company\"."
+  },
+  {
+   "title": "The Diary Card",
+   "bullets": [
+    "A daily record of binges, problem behaviors, emotions (rated 0 to 6) and skills used",
+    "It also rates urges to **quit** or to skip the work",
+    "Fill it in without judging, ideally before sleep",
+    "Weighing: **once a week** at most, and not zero",
+    "First skill on the card: **renewing your commitment** each day"
+   ]
+  },
+  {
+   "title": "Three states of mind",
+   "bullets": [
+    "**Mindfulness** means paying attention to the present without judging",
+    "**Reasonable mind**: facts and logic, \"cool\"",
+    "**Emotion mind**: feelings run the show, \"hot\"",
+    "**Wise mind**: brings both together with intuition and values",
+    "Wise mind is not always calm, and it never advises mindless acts",
+    "Unsure what it says? Ask what you would advise a loved one"
+   ]
   },
   {
    "title": "Try this",
    "bullets": [
-    "Breathe slowly into your belly for 2 minutes now."
+    "Choose a fixed daily moment for the Diary Card",
+    "Renew your commitment each morning, for example with your card",
+    "**Wise mind practice:** sit, follow your breath, imagine settling like a stone in a lake, then ask what your wise mind thinks",
+    "Ask \"What would my wise mind say?\" at least once a day",
+    "Build calm moments: a nature walk, journaling, prayer"
    ]
+  },
+  {
+   "title": "Try this: diaphragmatic breathing",
+   "bullets": [
+    "Breathe so your **belly** expands, not just the upper chest",
+    "About 3 seconds in and 3 seconds out through the nose",
+    "Count up to 10, saying \"relax\" or \"calm\" on the out-breath, then restart",
+    "Practise twice a day, 1 to 5 minutes, also when calm",
+    "If it feels uneasy, do it while walking slowly"
+   ]
+  },
+  {
+   "t": "think",
+   "q": "At night someone's anger rises and they want to eat. Their logic says \"just stop\". What would wise mind do?",
+   "options": [
+    "Follow the anger, since feelings are always right",
+    "Ignore the anger and rely only on calorie facts",
+    "Take in both the anger and the facts, then act from values"
+   ],
+   "answer": 2,
+   "why": "Wise mind includes emotion and reason without being ruled by either."
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Which small \"irrelevant\" choice often comes before a binge?",
-    "Did the diary card change anything on its own?"
+    "When is emotion mind helpful rather than harmful?",
+    "Which everyday choices look irrelevant but may set up a binge?",
+    "Does daily tracking seem motivating or stressful, and why?"
    ]
   }
  ],
  "summary": [
-  "**Diary card** daily",
-  "**Wise mind**",
-  "**Belly breathing** twice a day"
+  "Work on obstacles to the program first, then binges, then other behaviors.",
+  "The Diary Card shows links between emotions and eating.",
+  "Wise mind joins reason and emotion.",
+  "Slow belly breathing calms the body and helps ride out urges."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "What is an apparently irrelevant behaviour?",
+   "q": "A reader keeps skipping the homework. What should they work on first?",
    "options": [
-    "A small choice that quietly leads toward a binge",
-    "A random hobby",
-    "Forgetting the diary"
+    "The obstacle that keeps them from using the program",
+    "A stricter food plan",
+    "Overspending habits"
    ],
    "answer": 0,
-   "why": "For example, buying binge food \"for guests\"."
+   "why": "Behaviors that block the program come first."
+  },
+  {
+   "type": "mc",
+   "q": "Someone feels out of control while eating two cookies. How does the program count this?",
+   "options": [
+    "Not a binge, because the amount is small",
+    "As a small binge",
+    "As a noneating problem"
+   ],
+   "answer": 1,
+   "why": "Loss of control matters more than size."
+  },
+  {
+   "type": "mc",
+   "q": "Which is the best example of an apparently irrelevant behavior?",
+   "options": [
+    "Eating a planned lunch",
+    "Telling a friend about a hard day",
+    "Taking the route past a favorite bakery while insisting it means nothing"
+   ],
+   "answer": 2,
+   "why": "The person denies a link they half know exists."
+  },
+  {
+   "type": "mc",
+   "q": "What weighing habit does the chapter suggest during the program?",
+   "options": [
+    "About once a week",
+    "After every meal",
+    "Never at all"
+   ],
+   "answer": 0,
+   "why": "Daily swings stir emotion; never weighing avoids reality."
   }
  ]
 }

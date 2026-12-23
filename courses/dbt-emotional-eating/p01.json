@@ -1,96 +1,129 @@
 {
  "slides": [
   {
-   "title": "Why this book",
+   "title": "The problem the book addresses",
    "bullets": [
-    "Authors: **Debra Safer, Sarah Adler, Philip Masson**",
-    "The authors studied this kind of **self-help program** for binge eating",
-    "Good if food is on your mind a lot, or urges come with **frustration, boredom or tension**",
-    "In English (also Italian). We found no Portuguese edition"
+    "Eating that feels **out of control** can affect the whole quality of life",
+    "People name it in many ways: **binge eating**, emotional eating, stress eating, comfort eating",
+    "The label matters less than being unhappy with your relationship with food",
+    "Three example people appear through the book: Angela, John and Leticia"
    ]
   },
   {
    "t": "key",
-   "term": "Emotional eating",
-   "def": "Using food to **change how you feel**. It helps for a few minutes, so the brain asks for it again."
+   "term": "DBT (dialectical behavior therapy)",
+   "def": "A therapy created by Marsha Linehan. It teaches skills for handling very strong emotions. The authors adapted it for eating problems."
+  },
+  {
+   "title": "The core idea",
+   "bullets": [
+    "Events can set off body sensations and emotions that feel hard to bear",
+    "A **binge** (eating with a sense of lost control) relieves that discomfort for a while",
+    "Later it brings regret, sadness and shame",
+    "That makes the next binge more likely"
+   ]
   },
   {
    "t": "flow",
-   "title": "Look at one binge like a chain",
+   "title": "Three groups of skills",
    "items": [
-    "What made you fragile (tired, hungry)",
-    "What happened",
-    "Thoughts and feelings",
-    "The urge",
-    "Eating",
-    "How you felt after"
+    "Mindfulness: notice what is going on",
+    "Emotion regulation: accept and influence emotions",
+    "Distress tolerance: get through hard moments without making them worse"
    ],
-   "caption": "Every link is a place where you can do something different next time."
+   "caption": "The skills build on each other."
   },
   {
-   "title": "Three groups of skills",
+   "title": "What the authors' study found",
    "bullets": [
-    "**Mindfulness:** notice an urge without obeying it",
-    "**Emotion regulation:** understand and soften feelings",
-    "**Distress tolerance:** get through a hard moment without food"
+    "60 patients used this book with a therapist guiding them",
+    "After 13 weeks, 40% of those given the program had stopped binge eating, against 3% of those waiting",
+    "Six months later, almost 70% of those who had stopped were still binge free",
+    "Others also binged much less",
+    "The best evidence is for **binge-eating disorder**, and for **bulimia** (binges plus acts to prevent weight gain) with a therapist",
+    "**CBT** and **IPT** are other tested therapies",
+    "It is not recommended as the only treatment for **anorexia** (very low weight from restricting food)"
    ]
   },
   {
-   "t": "key",
-   "term": "Dialectical abstinence",
-   "def": "**Fully commit** to stop bingeing, and if you slip, **be kind**, learn from it, and commit again right away."
+   "title": "Why no focus on weight loss",
+   "bullets": [
+    "The advice is to stop binge eating **first**",
+    "Strict dieting often sets up more binges",
+    "A rigid diet gets in the way of learning the skills",
+    "Stopping binges is seen as the best route to long-term weight control"
+   ]
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Read the chapters **in order**",
+    "Take about one to two weeks per chapter",
+    "Do the exercises and homework, do not only read them",
+    "Keep practising earlier skills and tick them off",
+    "Write your answers down so you can review them later",
+    "Consider support: a therapist or a trusted person, meeting every 2 to 3 weeks or more often"
+   ]
   },
   {
    "t": "think",
-   "q": "You want food but you are not hungry. What is a helpful first step?",
+   "q": "Someone often snacks without paying attention and has no diagnosis. What do the authors say?",
    "options": [
-    "Eat quickly so the urge ends",
-    "Name the feeling you are having",
-    "Tell yourself feelings do not matter"
+    "The program is only for people with a diagnosis",
+    "They may still benefit if food serves an emotional purpose and they want to change",
+    "They should begin with a strict diet"
    ],
    "answer": 1,
-   "why": "Once you name it, you can choose a response that fits that feeling."
+   "why": "The authors care about an unhappy relationship with food, not the label."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Which words for eating problems feel most accurate, and why might a label help or get in the way?",
+    "What do you think of putting weight loss aside while learning the skills?",
+    "What makes it easier to do exercises instead of only reading them?"
+   ]
   }
  ],
  "summary": [
-  "Urges often come from **feelings**, not hunger",
-  "An urge rises and **passes**",
-  "Study a binge as a **chain**",
-  "Commit fully, and **recover kindly** from slips"
+  "The program adapts DBT to eating linked to emotions.",
+  "Binges relieve discomfort briefly but cost more later.",
+  "It teaches mindfulness, emotion regulation and distress tolerance, in order.",
+  "Stopping binge eating comes before weight loss."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "What is emotional eating?",
+   "q": "According to the book, why do many people binge?",
    "options": [
-    "Enjoying a meal with friends",
-    "Using food to change how you feel",
-    "Eating on a schedule"
-   ],
-   "answer": 1,
-   "why": "Food gives short relief, so the habit repeats."
-  },
-  {
-   "type": "mc",
-   "q": "You slip and binge. What does the book say to do next?",
-   "options": [
-    "Give up for the rest of the day",
-    "Skip meals to make up for it",
-    "Learn from it and commit again right away"
-   ],
-   "answer": 2,
-   "why": "A slip is something to learn from, not the end."
-  },
-  {
-   "type": "mc",
-   "q": "Why look at a binge as a chain?",
-   "options": [
-    "To find places to act differently",
-    "To count calories",
-    "To blame yourself"
+    "To relieve feelings or sensations that seem hard to bear",
+    "Because they do not know which foods are healthy",
+    "Mainly because meals taste better when eaten fast"
    ],
    "answer": 0,
-   "why": "Each link is a chance to change what happens next."
+   "why": "Food gives short relief from discomfort."
+  },
+  {
+   "type": "mc",
+   "q": "A reader wants to jump straight to the last chapter. What would the authors advise?",
+   "options": [
+    "That is fine, each chapter stands alone",
+    "Read only the chapters about food",
+    "Go in order, because the skills build on each other"
+   ],
+   "answer": 2,
+   "why": "The book is meant to be worked through step by step."
+  },
+  {
+   "type": "mc",
+   "q": "A reader plans to start a strict diet together with the program. What is the authors' view?",
+   "options": [
+    "It will speed up progress",
+    "Restriction can trigger binges and get in the way of learning",
+    "It is required before the skills work"
+   ],
+   "answer": 1,
+   "why": "They advise stopping binges first."
   }
  ]
 }

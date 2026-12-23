@@ -1,68 +1,137 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Why this matters",
    "bullets": [
-    "The chapter list and exercise names from a **clinician training about this book**, and the book's **own worksheets**. The full chapter text was not read."
+    "People who binge are more likely to have low moods",
+    "Two causes: too few positive activities, and trouble enjoying them",
+    "Aim for **balance**: neither all work nor all holiday",
+    "Good moments need to **add up**"
    ]
   },
   {
-   "title": "Steps",
-   "bullets": [
-    "Plan **pleasant activities** every week",
-    "Set **long-term goals** linked to what you care about",
-    "Look after **relationships**",
-    "**Avoid avoiding:** face what you put off"
-   ]
-  },
-  {
-   "title": "Enjoy it",
-   "bullets": [
-    "Notice when **guilt, worry or self-criticism** cut a good moment",
-    "Bring attention back to the good moment"
-   ]
-  },
-  {
-   "t": "think",
-   "q": "You planned a pleasant activity that is not food. How do you get the most from it?",
-   "options": [
-    "Give it your full attention",
-    "Do it while checking your phone",
-    "Use it to avoid a hard task forever"
+   "t": "flow",
+   "title": "Four ways to shift the balance",
+   "items": [
+    "Daily pleasant activities",
+    "Long-term goals based on values",
+    "Attention to relationships",
+    "Avoiding avoiding"
    ],
-   "answer": 0,
-   "why": "Plan good moments, and stay in them."
+   "caption": "Small steps count."
+  },
+  {
+   "title": "Pleasant activities and goals",
+   "bullets": [
+    "Simple things count: music, tea, a bath, a book, calling a friend",
+    "Self-care is like putting on your own oxygen mask first",
+    "Doing it does not guarantee joy, but raises the odds",
+    "Turn a value into a goal, then into **small steps**"
+   ]
+  },
+  {
+   "title": "Relationships",
+   "bullets": [
+    "Bingeing can lead to cancelling, hiding and weak **boundaries** (limits on how others treat you)",
+    "It can also block new contacts",
+    "Leticia told her mother about the dinners, and together they changed how food was served"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Avoiding avoiding",
+   "def": "Actively blocking the urge to escape a problem, and doing the opposite: approaching it. Action often changes mood, so you need not wait to feel ready."
+  },
+  {
+   "title": "Being mindful of positive emotions",
+   "bullets": [
+    "Worry, guilt or self-criticism can cut joy short",
+    "Notice the pleasant feeling and give it full attention",
+    "When another thought intrudes, gently return",
+    "Do not try to hold it forever; feelings come and go"
+   ]
   },
   {
    "title": "Try this",
    "bullets": [
-    "Plan one pleasant thing for this week that is not food."
+    "Plan one pleasant activity for each day",
+    "Set a values-based goal and its first steps",
+    "Plan for current, harmful and new relationships",
+    "Ask what you are avoiding and take one small opposite action",
+    "Recall a good moment and stay with it",
+    "Track these on a weekly sheet"
    ]
+  },
+  {
+   "t": "think",
+   "q": "Someone feels low and wants to cancel meeting friends and eat at home. What is avoiding avoiding?",
+   "options": [
+    "Wait until feeling cheerful",
+    "Go anyway and act opposite to the urge",
+    "Cancel but feel no guilt"
+   ],
+   "answer": 1,
+   "why": "Behavior change can lead mood change."
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "How has binge eating affected your relationships?",
-    "What did you stop doing because of it?"
+    "Why do some people see pleasant activities as selfish?",
+    "Why can a compliment or success trigger worry?",
+    "What makes a first step small enough to really take?"
    ]
   }
  ],
  "summary": [
-  "**Plan** good moments",
-  "**Stay** in them",
-  "Do not avoid"
+  "Low mood links to too few, or poorly enjoyed, good experiences.",
+  "Use activities, goals, relationships and facing problems.",
+  "Act first; motivation may follow.",
+  "Protect positive feelings from interruption."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "\"Avoid avoiding\" means:",
+   "q": "After being praised, someone thinks \"I don't deserve this\". Which skill helps?",
    "options": [
-    "Stay away from people",
-    "Face what you have been putting off",
-    "Skip meals"
+    "Being mindful of positive emotions",
+    "Capitulating",
+    "Urge surfing with food"
+   ],
+   "answer": 0,
+   "why": "Refocus on the pride without undercutting it."
+  },
+  {
+   "type": "mc",
+   "q": "Which shows a long-term goal based on a value?",
+   "options": [
+    "Eating a snack when sad",
+    "Visiting an ill friend regularly because loyalty matters",
+    "Skipping events to stay safe"
    ],
    "answer": 1,
-   "why": "Avoided things pile up."
+   "why": "Goals follow from values."
+  },
+  {
+   "type": "mc",
+   "q": "Why does avoiding a problem with food backfire?",
+   "options": [
+    "It solves the problem too quickly",
+    "It removes all feelings for good",
+    "The problem stays and binge consequences are added"
+   ],
+   "answer": 2,
+   "why": "Avoidance adds new trouble."
+  },
+  {
+   "type": "mc",
+   "q": "Someone says they have no time for anything pleasant. What fits the chapter?",
+   "options": [
+    "Schedule a small pleasant thing each day, even a few minutes",
+    "Wait for the next holiday",
+    "Drop all duties"
+   ],
+   "answer": 0,
+   "why": "Balance comes from regular small doses."
   }
  ]
 }

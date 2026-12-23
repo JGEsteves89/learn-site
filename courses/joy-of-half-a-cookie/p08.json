@@ -1,63 +1,136 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Why tune in",
    "bullets": [
-    "The chapter title, plus The author's **own research program (MB-EAT)** that the book is built on. **The chapter text was not found.**"
+    "Signals differ: stomach growls, emptiness, light-headedness.",
+    "Knowing them helps you spot other triggers and pick food wisely.",
+    "Riding out mild hunger lets the body use stored fat, which helps weight loss."
    ]
   },
   {
-   "title": "Practice",
+   "t": "key",
+   "term": "Hunger Awareness Scale",
+   "def": "A rating from 1 (**not hungry**) to 10 (**extremely hungry**). Your 5 may feel different from another person's 5."
+  },
+  {
+   "t": "flow",
+   "title": "Checking in",
+   "items": [
+    "Follow your breath",
+    "Ask where and how you feel hunger",
+    "Pick a number",
+    "Ask: how do I know?"
+   ],
+   "caption": "Use body feelings, not thoughts, as evidence."
+  },
+  {
+   "title": "Letting hunger arrive",
    "bullets": [
-    "A **hunger meditation**",
-    "Compare **body** hunger with **emotion** hunger",
-    "Home practice: **eat when physically hungry**"
+    "If signals are hard to feel, eat a light lunch, skip snacks and check in after 3 to 4 hours.",
+    "Hunger is **not an emergency**. It comes in waves.",
+    "People who grew up short of food may find this hard and should be gentle with themselves."
    ]
   },
   {
-   "title": "Note",
+   "title": "Hunger during a meal",
    "bullets": [
-    "You can be stressed **and** hungry at the same time. Both are real"
+    "Rate before eating, after a few bites, halfway and at the end.",
+    "Some foods calm hunger faster or longer than others.",
+    "A small bite before an event can take the edge off."
+   ]
+  },
+  {
+   "title": "Other urges",
+   "bullets": [
+    "Food in sight, company, boredom, stress or delay can all feel like hunger.",
+    "Play **detective**: if I just ate, what else is going on?",
+    "Eating when not hungry is still allowed, as a choice."
    ]
   },
   {
    "t": "think",
-   "q": "Why check your hunger at several times in a day?",
+   "q": "No hunger in the morning, big meals late at night. What might be worth looking at?",
    "options": [
-    "To learn how your own hunger signal feels",
-    "To eat on every check",
-    "To find a time to stop eating for good"
+    "Whether evening eating is carrying into the next day",
+    "Whether breakfast should be doubled",
+    "Whether hunger signals are useless"
    ],
    "answer": 0,
-   "why": "Morning, afternoon and evening can feel different."
+   "why": "A heavy evening can leave little hunger next morning."
   },
   {
    "title": "Try this",
    "bullets": [
-    "Check your hunger 3 times today."
+    "Rate hunger before meals and at odd times for a few days.",
+    "Make a second **craving scale** and compare the feel.",
+    "Check hunger halfway through a meal.",
+    "In restaurants, check before you leave home and again at the door."
    ]
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Where in your body do you feel true hunger?"
+    "What does a 3 and an 8 feel like in your body?",
+    "Are you more of a grazer, a meal skipper or neither?",
+    "Is there a special food worth eating even without hunger?"
    ]
   }
  ],
  "summary": [
-  "Learn **your** hunger signal"
+  "Physical hunger has levels you can rate from 1 to 10.",
+  "Letting hunger build safely teaches its signals.",
+  "Hunger changes during a meal and can guide when to stop.",
+  "Cravings and emotions differ from body hunger; notice which is which."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "Can stress and real hunger happen at the same time?",
+   "q": "Marianne felt jittery before a meeting, hours after lunch. What did she do?",
    "options": [
-    "No: stress removes all hunger",
-    "Yes, both can be there together",
-    "No: it is always one or the other"
+    "Ignored it as nerves only",
+    "Checked in, saw both stress and some hunger, and ate a small snack",
+    "Ate a full second lunch",
+    "Waited until dinner no matter what"
    ],
    "answer": 1,
-   "why": "The author's worksheet says they can."
+   "why": "Awareness let her respond to both."
+  },
+  {
+   "type": "mc",
+   "q": "Someone cannot feel hunger because they snack all day. What helps?",
+   "options": [
+    "Snacking on carrots every half hour",
+    "Rating cravings only",
+    "Spacing food out and checking in a few hours later",
+    "Skipping all meals for a day"
+   ],
+   "answer": 2,
+   "why": "Hunger needs time to appear."
+  },
+  {
+   "type": "mc",
+   "q": "It is right after dinner and you reach for chips. Good next step?",
+   "options": [
+    "Scold yourself",
+    "Assume you are still hungry",
+    "Ban chips",
+    "Pause and ask what else might be going on"
+   ],
+   "answer": 3,
+   "why": "Curiosity finds the real trigger."
+  },
+  {
+   "type": "mc",
+   "q": "A rare homemade bread arrives at work and you are not hungry. The chapter says:",
+   "options": [
+    "You may choose to enjoy some, with awareness",
+    "Eating without hunger is always wrong",
+    "Only eat it if hunger is 8 or more",
+    "Eat it all so it is gone"
+   ],
+   "answer": 0,
+   "why": "Mindful eating is not black and white."
   }
  ]
 }

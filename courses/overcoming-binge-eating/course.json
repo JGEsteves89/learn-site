@@ -1,86 +1,104 @@
 {
  "id": "overcoming-binge-eating",
  "title": "Overcoming Binge Eating",
- "description": "By Christopher G. Fairburn. A step-by-step self-help program (CBT). How complete this is: the full book was not readable. The self-help steps are well covered (from an NHS workbook based on the book and a case study that follows it). Part I is partial. Not found: chapter 3, chapters 7 and 8, the exact problem-solving steps, and the Dieting and Body Image exercises.",
- "note": "This is for learning, not medical advice. Written in our own words from the sources below, not from the full book. For help with binge eating, talk to a doctor or psychologist.",
+ "description": "By Christopher G. Fairburn. Every chapter, one part each, summed up in our own words from the full book.",
+ "note": "This is for learning, not medical advice. A summary in our own words, not a copy of the book. For help with binge eating, talk to a doctor or psychologist.",
  "parts": [
   {
    "id": "p01",
-   "title": "Why this book, and its key ideas",
-   "goal": "The main ideas in a few minutes"
+   "title": "Introduction: why this book and how to use it",
+   "goal": "Know what the book offers and where to start"
   },
   {
    "id": "p02",
-   "title": "Chapters 1 and 2: what a binge is",
-   "goal": "Binge, and when it is a problem"
+   "title": "Chapter 1: Binge Eating",
+   "goal": "Learn what a binge is and how it usually goes"
   },
   {
    "id": "p03",
-   "title": "Chapters 3 to 5: who binges, and what it does",
-   "goal": "Effects on body, mind and life"
+   "title": "Chapter 2: Eating Problems and Eating Disorders",
+   "goal": "Tell the main diagnoses apart and see what they share"
   },
   {
    "id": "p04",
-   "title": "Chapter 6: why binges happen",
-   "goal": "Causes, and what keeps it going"
+   "title": "Chapter 3: Who Binges?",
+   "goal": "See how common binge eating is and why it stays hidden"
   },
   {
    "id": "p05",
-   "title": "Chapters 7 and 8: addiction and treatment",
-   "goal": "What we know, and what is missing"
+   "title": "Chapter 4: Psychological and Social Aspects",
+   "goal": "Understand the vicious circles around binge eating"
   },
   {
    "id": "p06",
-   "title": "Getting ready and Step 1: Starting well",
-   "goal": "Records and weekly weighing"
+   "title": "Chapter 5: Physical Aspects",
+   "goal": "Learn the facts about weight and the effects on the body"
   },
   {
    "id": "p07",
-   "title": "Step 2: Regular eating",
-   "goal": "The most important habit"
+   "title": "Chapter 6: What Causes Binge Eating Problems?",
+   "goal": "Separate what starts the problem from what keeps it going"
   },
   {
    "id": "p08",
-   "title": "Step 3: Alternatives to binge eating",
-   "goal": "Getting through urges"
+   "title": "Chapter 7: Binge Eating and Addiction",
+   "goal": "Weigh whether binge eating is an addiction"
   },
   {
    "id": "p09",
-   "title": "Step 4: Problem solving",
-   "goal": "Fix what triggers binges"
+   "title": "Chapter 8: The Treatment of Binge Eating Problems",
+   "goal": "Know which treatments work and where self-help fits"
   },
   {
    "id": "p10",
-   "title": "Step 5: Taking stock",
-   "goal": "Stop and check progress"
+   "title": "Getting Ready",
+   "goal": "Decide whether to change and check the programme is right for you"
   },
   {
    "id": "p11",
-   "title": "The Dieting and Body Image modules",
-   "goal": "The two extra parts"
+   "title": "Step 1: Starting Well",
+   "goal": "Begin recording your eating and weigh once a week"
   },
   {
    "id": "p12",
-   "title": "Ending well",
-   "goal": "Keeping the change"
+   "title": "Step 2: Regular Eating",
+   "goal": "Set up planned meals and snacks, the most powerful change"
+  },
+  {
+   "id": "p13",
+   "title": "Step 3: Alternatives to Binge Eating",
+   "goal": "Ride out urges with activities and read your weight trend"
+  },
+  {
+   "id": "p14",
+   "title": "Step 4: Problem Solving",
+   "goal": "Tackle the everyday problems that set off binges"
+  },
+  {
+   "id": "p15",
+   "title": "Step 5: Taking Stock",
+   "goal": "Check progress and plan the rest of the programme"
+  },
+  {
+   "id": "p16",
+   "title": "Dieting Module",
+   "goal": "Loosen strict dieting so it stops causing binges"
+  },
+  {
+   "id": "p17",
+   "title": "Body Image Module",
+   "goal": "Make shape and weight matter less and the rest of life matter more"
+  },
+  {
+   "id": "p18",
+   "title": "Ending Well",
+   "goal": "Keep the gains, handle setbacks and know where to get help"
   }
  ],
  "sources": [
   {
    "title": "Publisher: the book",
    "url": "https://www.guilford.com/books/Overcoming-Binge-Eating/Christopher-Fairburn/9781572305618"
-  },
-  {
-   "title": "Chapter list (author's site)",
-   "url": "https://www.chrisfairburn.co/copy-of-work-and-career"
-  },
-  {
-   "title": "NHS workbook based on the book",
-   "url": "https://abuhb.nhs.wales/files/eating-disorder-service/self-guided-binge-eating-workbook-pdf/"
-  },
-  {
-   "title": "Case study following the book step by step",
-   "url": "https://www.cambridge.org/core/journals/the-cognitive-behaviour-therapist/article/emailassisted-guided-selfhelp-for-binge-eating-an-illustrative-case-study/37C37EDA230C6FDBBBBD40694BC9709D"
   }
  ]
 }

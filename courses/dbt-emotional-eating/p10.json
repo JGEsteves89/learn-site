@@ -1,72 +1,136 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "A new module",
    "bullets": [
-    "The chapter list and exercise names from a **clinician training about this book**, and the book's **own worksheets**. The full chapter text was not read."
+    "**Emotion regulation** helps manage distress, lower vulnerability and increase positive feelings",
+    "The aim is not to get rid of hard emotions, but to change how you respond"
    ]
   },
   {
-   "title": "Start of the emotion module",
+   "title": "First and second emotions",
    "bullets": [
-    "Become more aware of what you feel",
-    "**Accept** it instead of pushing it away"
+    "A **primary emotion** is the first reaction, such as fear",
+    "A **secondary emotion** is a reaction to it, such as shame about being afraid",
+    "Naming the first emotion can calm the body",
+    "Blocking or judging it raises arousal",
+    "The Buddha's image: do not shoot yourself with a **second arrow**"
    ]
   },
   {
-   "title": "Exercises",
+   "title": "Mindfulness of current emotion",
    "bullets": [
-    "Be mindful of the feeling you have now",
-    "Name the feeling you find **hardest to accept**",
-    "**Radical acceptance**, first imagined, then on a real situation"
+    "Step back and watch the feeling as separate from you",
+    "Picture a river you watch from the bank, a wave, or an object with size and color",
+    "Do not push it away, cling to it or try to fix it",
+    "All emotions shift and change",
+    "John found sadness beneath his anger this way"
    ]
   },
   {
-   "title": "Radical acceptance",
-   "bullets": [
-    "In DBT in general (not read in this book): accepting that something is as it is right now. It does not mean you like it or approve of it."
-   ]
+   "t": "key",
+   "term": "Radical acceptance",
+   "def": "Accepting deeply what you cannot change right now, including painful feelings. It does not mean liking or approving."
   },
   {
-   "t": "think",
-   "q": "Why name your feeling in a word?",
-   "options": [
-    "Naming it makes it vanish at once",
-    "It shows the feeling is wrong",
-    "Naming it is the start of handling it"
+   "t": "flow",
+   "title": "Pain and suffering",
+   "items": [
+    "Pain happens",
+    "Fighting or escaping it",
+    "Added suffering"
    ],
-   "answer": 2,
-   "why": "First name, then accept, then choose."
+   "caption": "Acceptance leaves the pain but cuts the extra struggle."
+  },
+  {
+   "title": "Pictures that help",
+   "bullets": [
+    "A **finger trap** tightens when you pull and loosens when you stop fighting",
+    "A car with an oil leak: accept the leak so you can fix it",
+    "A crying child calms sooner when comforted than when scolded",
+    "Angela accepted her anger about a past hurt and could then talk about it"
+   ]
   },
   {
    "title": "Try this",
    "bullets": [
-    "Name your feeling right now in one word."
+    "Sit, breathe slowly, recall a **mild** emotion, name it and watch it like a wave",
+    "Name the emotion you find hardest to accept",
+    "Imagine rain on a special outdoor event and accept your reaction",
+    "Then take a harder real situation and accept the feeling over 10 breaths",
+    "This week: watch emotions daily; practise acceptance at least three times"
    ]
+  },
+  {
+   "t": "think",
+   "q": "Someone feels angry, then calls themselves childish and feels ashamed. What is the shame?",
+   "options": [
+    "The primary emotion",
+    "A secondary emotion",
+    "Radical acceptance"
+   ],
+   "answer": 1,
+   "why": "It is a reaction to the first feeling."
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Which emotion is hardest for you to accept?",
-    "Is acceptance the same as resignation?"
+    "What is the difference between acceptance and giving up?",
+    "Which emotions are often treated as not allowed, and why?",
+    "Which image, river, wave or finger trap, seems most useful?"
    ]
   }
  ],
  "summary": [
-  "**Name** the feeling",
-  "**Accept** before you change"
+  "Watch emotions without blocking or clinging.",
+  "Self-judgment adds a second layer of distress.",
+  "Radical acceptance reduces suffering, not all pain.",
+  "Practise on mild feelings first."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "What does radical acceptance mean?",
+   "q": "A friend says acceptance means approving of what hurt them. What is correct?",
    "options": [
-    "Approving of everything that happened",
-    "Giving up on any change",
-    "Stopping the fight with reality"
+    "Acceptance means seeing reality as it is, without needing to approve",
+    "Yes, approval is required",
+    "Acceptance means forgetting it"
+   ],
+   "answer": 0,
+   "why": "Approval and forgiveness are not required."
+  },
+  {
+   "type": "mc",
+   "q": "What is a good way to start practising with emotions?",
+   "options": [
+    "With the most overwhelming memory",
+    "With a mild but noticeable emotion",
+    "By suppressing all feelings first"
+   ],
+   "answer": 1,
+   "why": "Build confidence first."
+  },
+  {
+   "type": "mc",
+   "q": "On the river image, what is the aim?",
+   "options": [
+    "Dam the river",
+    "Jump in to feel it fully",
+    "Sit on the bank and watch it flow"
    ],
    "answer": 2,
-   "why": "You accept what is real before you change it."
+   "why": "Observe without being swept away."
+  },
+  {
+   "type": "mc",
+   "q": "Why does fighting an emotion tend to backfire?",
+   "options": [
+    "It raises arousal and urges to escape through food",
+    "It makes the feeling vanish too fast",
+    "It improves self-awareness"
+   ],
+   "answer": 0,
+   "why": "Struggle adds suffering."
   }
  ]
 }

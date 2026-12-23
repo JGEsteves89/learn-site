@@ -1,100 +1,140 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Weight facts",
    "bullets": [
-    "A published **case study of a patient working through this book**, step by step. The questions about motivation come from the NHS workbook."
+    "Adults are about **60% water**",
+    "Weight moves by 1 to 3 pounds (0.5 to 1.5 kg) within and between days, mostly from **hydration** (body water)",
+    "Short-term changes are not changes in fat"
    ]
   },
   {
-   "title": "Before you start",
+   "title": "Diet facts",
    "bullets": [
-    "The reader is asked to read **Part I** (the facts) first",
-    "Then \"Getting Ready\", then Step 1"
+    "There is no single healthy diet",
+    "Weight-loss diets are **not** healthy-eating diets and are only for people who are overweight",
+    "Losing and keeping weight off need different plans",
+    "Eat a wide variety; go easy on salt, sugar, saturated and trans fats",
+    "Guidelines should be flexible; you need not eat perfectly"
    ]
   },
   {
-   "title": "Step 1 has two jobs",
+   "title": "Bingeing and dieting",
    "bullets": [
-    "**Self-monitoring:** write what you eat and drink, and mark binges, as it happens",
-    "**Weekly weighing:** once a week, not every day",
-    "Writing may make you think more about food at first. The workbook says this passes."
+    "Very full stomach, sometimes pain or breathlessness",
+    "Severe pain can signal a rare emergency",
+    "Stopping binges usually changes weight little on average",
+    "Dieting can disturb periods; repeated loss and regain may make later weight loss harder"
    ]
   },
   {
-   "title": "What to write",
+   "title": "Purging",
    "bullets": [
-    "Time",
-    "Food and drink",
-    "Place",
-    "Context: what was happening, how you felt"
+    "Vomiting wears tooth enamel, swells salivary glands, hurts throat and hands",
+    "**Electrolytes** are body salts such as potassium; low potassium can upset the heartbeat",
+    "Laxatives and diuretics disturb fluids; stopping may cause brief water retention",
+    "That temporary gain is water, not fat"
    ]
   },
   {
-   "t": "key",
-   "term": "Review session",
-   "def": "At least **once a week** you sit down, read your records, look for patterns and decide if you are ready for the next step."
+   "title": "Being underweight",
+   "bullets": [
+    "Affects brain, heart, hormones, bones, gut, muscles, skin, temperature and sleep"
+   ]
   },
   {
-   "title": "Pros and cons (workbook)",
+   "title": "Fertility and pregnancy",
    "bullets": [
-    "Advantages of stopping",
-    "Disadvantages of stopping",
-    "Same two for **not** stopping"
+    "Fertility can fall; this is usually reversible",
+    "Binges often ease during pregnancy but may return strongly after birth",
+    "Strict dieting after birth raises the risk",
+    "Both dieting hard and giving up control in pregnancy carry risks"
    ]
   },
   {
    "t": "think",
-   "q": "When is the best time to write your food record?",
+   "q": "Someone stops long-term laxative use and the scale goes up within days. What is most likely?",
    "options": [
-    "From memory at night",
-    "At the moment you eat",
-    "Once at the end of the week"
+    "Temporary water retention that will pass",
+    "A rapid gain of body fat",
+    "Proof that laxatives were stopping calories"
    ],
-   "answer": 1,
-   "why": "Records written at the time are more exact."
+   "answer": 0,
+   "why": "Laxatives hardly affect calorie absorption; the change is water."
   },
   {
    "title": "Try this",
    "bullets": [
-    "Write down today's eating, with place and feeling."
+    "Read short-term scale changes as water, not fat",
+    "If you have abdominal pain while bingeing, stop; if it is extreme, get help",
+    "Get medical advice for blood in vomit or an irregular or very slow heartbeat",
+    "Never try to treat an electrolyte problem yourself"
    ]
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Did writing everything down help you or annoy you?",
-    "Why weekly weighing and not daily?"
+    "Which fact about weight fluctuation could change how someone reacts to the scales?",
+    "Why might diet fashions keep changing?",
+    "Why is the time after childbirth a risky period?"
    ]
   }
  ],
  "summary": [
-  "**Write it down** as it happens",
-  "Weigh **once a week**",
-  "**Review** every week"
+  "Day-to-day weight change is mostly water.",
+  "Weight-loss diets are not the same as healthy eating.",
+  "Purging harms the body and does little to control calories.",
+  "Being underweight affects almost every body system.",
+  "Some warning signs need a doctor."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "How often is weighing?",
+   "q": "The scale is 1 kg higher than yesterday. What is the best explanation?",
    "options": [
-    "Once a week",
-    "After every meal",
-    "Never"
+    "A change in body water",
+    "A kilogram of new fat",
+    "A broken metabolism",
+    "The effect of one vegetable"
    ],
    "answer": 0,
-   "why": "Weekly weighing is part of Step 1."
+   "why": "Short-term shifts mostly reflect hydration."
   },
   {
    "type": "mc",
-   "q": "When should you write your records?",
+   "q": "What do laxatives do to calorie absorption?",
    "options": [
-    "Once a month",
-    "At the time you eat",
-    "Only after good days"
+    "Block most of it",
+    "Block about half",
+    "Have little effect",
+    "Increase it greatly"
+   ],
+   "answer": 2,
+   "why": "They act lower in the gut than where calories are absorbed."
+  },
+  {
+   "type": "mc",
+   "q": "Which sign calls for medical advice?",
+   "options": [
+    "Feeling a bit full after dinner",
+    "A normal daily change in weight",
+    "Liking sweet food",
+    "A significant amount of fresh blood in vomit"
+   ],
+   "answer": 3,
+   "why": "This may mean injury to the oesophagus (food pipe)."
+  },
+  {
+   "type": "mc",
+   "q": "A new mother starts a strict diet right away to regain her old weight. What risk does the chapter point to?",
+   "options": [
+    "None, early dieting is protective",
+    "A return of binge eating",
+    "Permanent immunity to bingeing",
+    "Loss of all food cravings"
    ],
    "answer": 1,
-   "why": "Memory changes the story."
+   "why": "Strict dieting makes people prone to binge, especially at a stressful time."
   }
  ]
 }

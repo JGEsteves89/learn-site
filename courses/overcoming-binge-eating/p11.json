@@ -1,67 +1,146 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Two tasks",
    "bullets": [
-    "A published **case study of a patient working through this book**, step by step, and the author's website. **Their detailed exercises were not found.**"
+    "**Self-monitoring** (writing down your eating as it happens)",
+    "**Weekly weighing**",
+    "Do not change your eating yet"
    ]
   },
   {
-   "title": "Why they exist",
+   "title": "Why monitor",
    "bullets": [
-    "They treat two things that can **keep binges going**",
-    "Not everyone needs both"
+    "Shows what, when and why you binge",
+    "Shows that 'automatic' behaviour is not really automatic",
+    "Creates room to choose something else",
+    "Extra food thoughts at first soon fade"
    ]
   },
   {
-   "title": "Dieting",
+   "title": "What goes in the record",
    "bullets": [
-    "About strict dieting and food rules",
-    "In the case study, weight loss came **after** a period without binges, with a doctor's support, and a diet that is not too strict"
+    "Time, and exactly what you ate and drank (no calories)",
+    "Brackets round meals",
+    "Where you were",
+    "A star for food that felt excessive",
+    "Vomiting or laxative use",
+    "Notes: triggers, feelings, weight"
    ]
   },
   {
-   "title": "Body Image",
+   "title": "Weekly weighing",
    "bullets": [
-    "About judging yourself mainly by **shape and weight**",
-    "The book's index mentions **shape checking** and **shape avoiding**",
-    "The 2nd edition has a newer, fuller version"
+    "One fixed morning, preferably a weekday",
+    "Not in between; hide the scale if needed",
+    "Look at the **trend** over several weeks, not one reading",
+    "Both constant weighing and avoiding weighing are unhelpful"
    ]
+  },
+  {
+   "title": "Summary sheet",
+   "bullets": [
+    "Filled in weekly: binges, purging, weight, notes and **change days**",
+    "A change day is a day you did your best to follow the programme",
+    "At this step: accurate records and weekly weighing, whether or not you binged"
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "Moving on",
+   "items": [
+    "Monitor 3 to 4 days",
+    "First review",
+    "3 to 4 more days",
+    "Second review",
+    "6 or 7 change days: go to Step 2"
+   ],
+   "caption": "With fewer change days, work out why and stay a little longer."
   },
   {
    "t": "think",
-   "q": "Why notice which food rule you break most often?",
+   "q": "A person kept perfect records all week but binged three times. Do those days count as change days at Step 1?",
    "options": [
-    "So you can make the rule stricter",
-    "So you can skip more meals",
-    "Strict rules that break often start a binge"
+    "No, any binge cancels the day",
+    "Only days with no food eaten count",
+    "Yes, what counts is following the step"
    ],
    "answer": 2,
-   "why": "Stop the binges first, then think about weight."
+   "why": "Change days measure effort to follow the programme, not absence of binges."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Use a new sheet each day, on paper, and carry it with you",
+    "Write things down straight away, even by stepping out between courses",
+    "Include every binge; be honest",
+    "Keep sheets private and together",
+    "At reviews ask: Did I monitor? Can it be better? Did I weigh once? What patterns do I see?"
+   ]
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "What does the book say about food you \"must never eat\"?",
-    "Which body image exercise helped?"
+    "Why might writing things down 'in real time' work better than remembering later?",
+    "Which reservation about monitoring seems most common, and how would you answer it?",
+    "Why are phone food logs seen as less useful here?"
    ]
   }
  ],
  "summary": [
-  "Binges **first**, weight loss later",
-  "Shape and weight worries can **keep it going**"
+  "Step 1 is monitoring and weekly weighing, without changing eating yet.",
+  "Real-time records reveal patterns and help change them.",
+  "Judge weight by trends, not single readings.",
+  "Move on after six or seven change days in a week."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "In the case study, when did dieting come?",
+   "q": "When is the best time to record what you eat?",
    "options": [
-    "On day one",
-    "After binges had stopped for a while, with support",
-    "Instead of regular eating"
+    "At the end of the week",
+    "The next morning",
+    "As close as possible to when it happens",
+    "Only after binges"
+   ],
+   "answer": 2,
+   "why": "Later memory is unreliable and helps less."
+  },
+  {
+   "type": "mc",
+   "q": "What should not be written on the record?",
+   "options": [
+    "Calorie counts",
+    "The place",
+    "Feelings around a binge",
+    "Vomiting"
+   ],
+   "answer": 0,
+   "why": "The record uses simple descriptions, not calories."
+  },
+  {
+   "type": "mc",
+   "q": "A person's weight is up a little this week. What should they do?",
+   "options": [
+    "Start eating less at once",
+    "Weigh every day to check",
+    "Wait and look at the trend over several weeks",
+    "Stop weighing altogether"
+   ],
+   "answer": 2,
+   "why": "One reading can be a peak in normal fluctuation."
+  },
+  {
+   "type": "mc",
+   "q": "What does the column for notes mainly help to find?",
+   "options": [
+    "Calorie totals",
+    "Triggers of eating that felt excessive",
+    "Recipes",
+    "Exercise targets"
    ],
    "answer": 1,
-   "why": "To lower the risk of relapse."
+   "why": "It works like a diary of influences."
   }
  ]
 }

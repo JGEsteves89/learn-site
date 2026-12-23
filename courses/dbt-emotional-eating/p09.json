@@ -1,73 +1,127 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Binge eating is mindless",
    "bullets": [
-    "The chapter list and exercise names from a **clinician training about this book**, and the book's **own worksheets**. The full chapter text was not read."
+    "Mindfulness adds awareness; bingeing shuts it down",
+    "Tasting intensely is not enough: values and consequences are shut out too",
+    "Many describe coming out of a \"fog\" afterwards"
    ]
   },
   {
-   "title": "Big idea",
+   "t": "key",
+   "term": "Mindful eating",
+   "def": "Eating with full attention to each bite, without judging, while staying in touch with hunger, fullness and your values."
+  },
+  {
+   "title": "Using mindful eating",
    "bullets": [
-    "You can **feel an urge without acting** on it",
-    "Urge surfing comes from DBT for substance problems"
+    "Practise first with mild foods, when calm, like a rehearsal",
+    "At a tense meal, eat a few bites mindfully, then join the talk",
+    "Fullness often takes at least **20 minutes** to register",
+    "Move to tempting foods slowly, first **in imagination**"
    ]
   },
   {
-   "title": "Exercises",
-   "bullets": [
-    "Question: **can a binge be mindful?**",
-    "Mindful eating, real and imagined",
-    "Practise urge surfing",
-    "Plan how to use both to prevent a binge"
-   ]
-  },
-  {
+   "t": "flow",
    "title": "Urge surfing",
-   "bullets": [
-    "In DBT in general (not read in this book): you watch the urge like a wave that rises, peaks and falls, without fighting it or obeying it."
-   ]
+   "items": [
+    "An urge starts",
+    "Picture it as a wave",
+    "Watch it rise and fall without judging",
+    "It passes without acting"
+   ],
+   "caption": "Urges often last about 20 minutes."
   },
   {
-   "t": "think",
-   "q": "An urge arrives. What does urge surfing look like?",
-   "options": [
-    "Watch how it feels and changes, without acting",
-    "Obey it quickly so it goes away",
-    "Fight it by pretending it is not there"
-   ],
-   "answer": 0,
-   "why": "Urges do not have to be obeyed."
+   "title": "Why surfing works",
+   "bullets": [
+    "Each time you give in, the link between urge and action grows",
+    "Each time you ride it out, the link weakens",
+    "Having an urge does not mean you must act",
+    "Angela began with mild urges, such as checking her phone, then managed a food urge"
+   ]
   },
   {
    "title": "Try this",
    "bullets": [
-    "Next urge, wait and watch it for 10 minutes."
+    "**Raisin practice:** look, smell, place in mouth, chew very slowly, notice the urge to swallow (another food or tea is fine)",
+    "**Imagined eating:** picture a binge food, starting with a less tempting one",
+    "**Surfing:** observe the food or object without acting, then let wise mind decide",
+    "Plan ahead for a risky event",
+    "This week: mindful eating daily and urge surfing at least three times"
    ]
+  },
+  {
+   "t": "think",
+   "q": "A strong urge hits after a hard day and keeps growing. What should a surfer do?",
+   "options": [
+    "Watch it rise and fall without acting or judging",
+    "Give in at the peak, since it will never drop",
+    "Scold themselves until it stops"
+   ],
+   "answer": 0,
+   "why": "The wave comes down if you stay on it."
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Can you binge and be fully mindful? What did you find?",
-    "How long does your urge last?"
+    "Is it possible to feel very aware of taste and still be mindless?",
+    "Which non-food urge would be a fair first practice?",
+    "What makes mindful eating hard at shared meals, and what small version could work?"
    ]
   }
  ],
  "summary": [
-  "Urges **do not have to be obeyed**",
-  "Eat with **attention**"
+  "Mindfulness and bingeing do not fit together.",
+  "Mindful eating slows things down and helps wise mind.",
+  "Urges rise and fall like waves.",
+  "Start easy and build up."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "Urge surfing means:",
+   "q": "Someone finds every food too tempting for practice outside meals. What fits?",
    "options": [
-    "Noticing an urge without acting on it",
-    "Eating until it goes",
-    "Shouting at it"
+    "Skip the skill",
+    "Practise during a planned meal or in imagination",
+    "Begin with their favorite binge food"
+   ],
+   "answer": 1,
+   "why": "Choose a safe way to start."
+  },
+  {
+   "type": "mc",
+   "q": "What is the point of imagined mindful eating?",
+   "options": [
+    "To replace real meals",
+    "To raise cravings on purpose",
+    "To rehearse safely before facing a tempting food"
+   ],
+   "answer": 2,
+   "why": "It builds confidence."
+  },
+  {
+   "type": "mc",
+   "q": "How does urge surfing change the habit?",
+   "options": [
+    "It weakens the link between having an urge and acting",
+    "It removes all urges forever at once",
+    "It pushes urges out of awareness"
    ],
    "answer": 0,
-   "why": "Watch it rise and fall."
+   "why": "The brain learns urges can pass."
+  },
+  {
+   "type": "mc",
+   "q": "A person relished every taste during a binge and calls it mindful. What is the reply?",
+   "options": [
+    "It was mindful",
+    "Awareness of consequences and values was shut out",
+    "Only the food choice was wrong"
+   ],
+   "answer": 1,
+   "why": "Mindfulness includes wise mind."
   }
  ]
 }

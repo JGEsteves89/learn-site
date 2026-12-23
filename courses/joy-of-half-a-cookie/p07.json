@@ -1,64 +1,130 @@
 {
  "slides": [
   {
-   "title": "Where this part comes from",
+   "title": "Three base practices",
    "bullets": [
-    "The author's **own research program (MB-EAT)** that the book is built on. **The chapter text was not found.** Chapter 6's tools were **not found**."
+    "**Breath meditation**, **mini-meditations** and a first mindful eating exercise.",
+    "They train attention to come to the present and notice without judging.",
+    "Then you can respond instead of reacting."
    ]
   },
   {
-   "title": "In the author's program",
+   "title": "Why the breath",
    "bullets": [
-    "**Meditation**, about 20 minutes with audio",
-    "The **raisin exercise**: eat one raisin with full attention",
-    "A **mini-meditation** before meals",
-    "One meal or snack a day eaten mindfully, then more"
+    "It is always with you and needs no equipment.",
+    "It links mind and body: slow, deep breaths calm you.",
+    "Its rhythm helps quiet a busy mind.",
+    "A **mantra** (a repeated word) relaxes too, but may block out what you want to observe."
    ]
   },
   {
-   "title": "Free book audio",
+   "t": "flow",
+   "title": "Breath meditation",
+   "items": [
+    "Sit tall and comfortable, chair or cushion",
+    "Take a few deep belly breaths, then breathe normally",
+    "Follow the air in and out",
+    "Mind wanders: notice it and return"
+   ],
+   "caption": "Start with 10 minutes, later 20. Missing a day is fine."
+  },
+  {
+   "title": "When it is hard",
    "bullets": [
-    "The author's site mb-eat.com has short meditations for the book"
+    "Wandering is normal. Each return **is** the training.",
+    "Try counting breaths, a short word, or naming thoughts: 'planning', 'worrying'.",
+    "Treat noises as things to observe.",
+    "If painful memories keep coming, shorter practice or a therapist can help."
    ]
+  },
+  {
+   "t": "key",
+   "term": "Mini-meditation",
+   "def": "A pause of seconds or a minute or two, anywhere, eyes open or closed, to check thoughts, feelings and hunger. Very useful **before and during meals**."
   },
   {
    "t": "think",
-   "q": "Which practice habit tends to work better?",
+   "q": "During meditation you keep realizing you are planning dinner. What does this mean?",
    "options": [
-    "Short and often, such as three breaths before a meal",
-    "One very long session once in a while",
-    "Only practising when upset"
+    "You are failing and should stop",
+    "You are noticing, which is the practice working",
+    "You must force your mind blank"
    ],
-   "answer": 0,
-   "why": "Small and often beats long and rare."
+   "answer": 1,
+   "why": "The goal is not an empty mind. Notice and return."
   },
   {
    "title": "Try this",
    "bullets": [
-    "Pause for three breaths before your next meal."
+    "Follow your breath for 10 minutes a day. Aim first for 20 breaths.",
+    "Do a mini-meditation before meals. Use a sticker as a reminder.",
+    "**Four raisins**: look, smell, hold, chew slowly. Before the fourth, decide if you want it.",
+    "Notice your thoughts while you decide."
    ]
   },
   {
    "title": "Talk about it with another reader",
    "bullets": [
-    "Did meditation matter, or only the eating exercises?"
+    "What time of day could you protect for practice?",
+    "With the fourth raisin, what would push you to eat it: wish, habit or 'do not waste'?",
+    "Which place or person would need an imaginary reminder sticker?"
    ]
   }
  ],
  "summary": [
-  "**Meditate**, then bring it to **meals**"
+  "Attention can be trained by following the breath.",
+  "Wandering is normal; returning without judgment builds the skill.",
+  "Mini-meditations bring awareness into daily life and meals.",
+  "Slow raisin eating shows how much we usually miss."
  ],
  "test": [
   {
    "type": "mc",
-   "q": "What food starts the program's first exercise?",
+   "q": "What is the goal of mindfulness meditation here?",
    "options": [
-    "A pizza",
-    "A raisin",
-    "A salad"
+    "To stop all thoughts",
+    "To fall into a trance",
+    "To observe experience without reacting or judging",
+    "To fall asleep faster"
+   ],
+   "answer": 2,
+   "why": "It is about being awake and aware."
+  },
+  {
+   "type": "mc",
+   "q": "A woman's restless dog disturbs her sitting. What did the author suggest?",
+   "options": [
+    "Follow what the dog is doing with full awareness",
+    "Give up until the dog is asleep",
+    "Use a louder audio",
+    "Fight the irritation"
+   ],
+   "answer": 0,
+   "why": "Observe what already holds your attention."
+  },
+  {
+   "type": "mc",
+   "q": "Why decide about the fourth raisin only after eating three?",
+   "options": [
+    "Raisins are too rich for four",
+    "To follow a strict portion rule",
+    "To test memory",
+    "To make a choice in the moment and watch how you make it"
+   ],
+   "answer": 3,
+   "why": "It reveals thoughts and habits behind eating more."
+  },
+  {
+   "type": "mc",
+   "q": "When are mini-meditations especially advised?",
+   "options": [
+    "Only in the morning",
+    "Before and during meals",
+    "Only after overeating",
+    "Only in a silent room"
    ],
    "answer": 1,
-   "why": "Slow, full attention."
+   "why": "They help you check in at the moment of choice."
   }
  ]
 }
