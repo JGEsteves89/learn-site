@@ -11,8 +11,15 @@
   },
   {
    "t": "think",
-   "q": "Think of one thing someone keeps doing that annoys you. What did you do the last times? Did it stop?",
-   "a": "Most people nag or get angry. It often works a little, then the habit comes back. This course shows a calmer way that lasts."
+   "q": "Someone keeps doing an annoying thing, and you keep nagging. What usually happens?",
+   "options": [
+    "It disappears for good after a few times",
+    "Nagging teaches the right behaviour",
+    "The person stops hearing anything you say, forever",
+    "It may work for a moment, then the habit comes back"
+   ],
+   "answer": 3,
+   "why": "This course shows a calmer way that lasts."
   },
   {
    "t": "key",
@@ -75,10 +82,16 @@
    "why": "'Sits at the door' is something you can watch. The other options are guesses about feelings or character."
   },
   {
-   "type": "tf",
-   "q": "A reward given after good behaviour is the same thing as a bribe.",
-   "answer": false,
-   "why": "A bribe comes before, to stop trouble. A reward comes after, to make good behaviour happen again."
+   "type": "mc",
+   "q": "What is the difference between a reward and a bribe?",
+   "options": [
+    "A bribe is food; a reward is praise",
+    "A reward is bigger than a bribe",
+    "A bribe comes before, to stop trouble; a reward comes after",
+    "There is no real difference"
+   ],
+   "answer": 2,
+   "why": "A reward comes after and makes good behaviour happen again."
   },
   {
    "type": "mc",
@@ -117,9 +130,16 @@
    "why": "A reward comes after the behaviour, close in time."
   },
   {
-   "type": "recall",
-   "q": "In your own words: why does what happens right after a behaviour matter?",
-   "model": "Because the learner links the behaviour to the result. Good results make the behaviour more likely. Nothing makes it fade."
+   "type": "mc",
+   "q": "Why does what happens right after a behaviour matter so much?",
+   "options": [
+    "The learner forgets everything else at once",
+    "It shows the learner who is in charge",
+    "The learner links the behaviour to that result",
+    "Only punishment is ever remembered"
+   ],
+   "answer": 2,
+   "why": "Good results make a behaviour more likely. Nothing makes it fade."
   }
  ]
 }

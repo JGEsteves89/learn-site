@@ -50,8 +50,15 @@
   },
   {
    "t": "think",
-   "q": "Which of the eight is the easiest for a busy parent to start with today?",
-   "a": "Most people find methods 4 and 5 (stop rewarding, and reward the opposite) simple to start."
+   "q": "A busy parent wants to start today with a teaching method. Which is a simple one?",
+   "options": [
+    "A long punishment list",
+    "Reward the opposite of the bad behaviour",
+    "Sending the learner away for good",
+    "Shouting until it stops"
+   ],
+   "answer": 1,
+   "why": "It is simple, and it shows what to do instead."
   },
   {
    "t": "text",
@@ -83,10 +90,16 @@
    "why": "He cannot lie quietly and bark at once."
   },
   {
-   "type": "tf",
-   "q": "Methods 5 to 8 usually teach the learner something new.",
-   "answer": true,
-   "why": "They give a replacement or a new reason to behave well."
+   "type": "mc",
+   "q": "What do methods 5 to 8 usually have that methods 1 to 4 lack?",
+   "options": [
+    "They use stronger punishment",
+    "They work without any effort",
+    "They give a new behaviour or a new reason to behave well",
+    "They remove the learner"
+   ],
+   "answer": 2,
+   "why": "They teach something new."
   },
   {
    "type": "mc",
@@ -126,9 +139,16 @@
    "review": "Part 10"
   },
   {
-   "type": "recall",
-   "q": "Name two of the eight methods and say if they teach something new.",
-   "model": "For example: punishment (does not teach what to do) and rewarding the opposite behaviour (teaches a new habit)."
+   "type": "mc",
+   "q": "Which of these methods teaches a new habit?",
+   "options": [
+    "Punishment",
+    "Removing the learner",
+    "Negative reinforcement",
+    "Rewarding an opposite behaviour"
+   ],
+   "answer": 3,
+   "why": "The first methods do not show what to do instead."
   }
  ]
 }

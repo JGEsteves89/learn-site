@@ -37,7 +37,14 @@
   {
    "t": "think",
    "q": "Who is easier to notice: the dog that is calm, or the dog that barks? What do we usually reward?",
-   "a": "We notice the bark and react. We forget the calm. Catch them being good."
+   "options": [
+    "We react to the barking and forget the calm one",
+    "We reward the calm one far too often",
+    "We ignore both of them equally",
+    "We notice the calm one first"
+   ],
+   "answer": 0,
+   "why": "Catch them being good."
   },
   {
    "t": "flow",
@@ -91,10 +98,16 @@
    "why": "A quick, specific thank you follows the behaviour right away. A gift tomorrow is too late."
   },
   {
-   "type": "tf",
-   "q": "A reward that the learner does not care about still works.",
-   "answer": false,
-   "why": "A reinforcer is defined by its effect. If behaviour does not grow, it was not a reinforcer for them."
+   "type": "mc",
+   "q": "You give a reward the learner does not care about. What happens?",
+   "options": [
+    "It works the same, because it is a reward",
+    "It works if you give it with a serious face",
+    "The behaviour does not grow, so it was not a reinforcer",
+    "It works later, once they are older"
+   ],
+   "answer": 2,
+   "why": "A reinforcer is defined by its effect."
   },
   {
    "type": "mc",
@@ -109,15 +122,28 @@
    "why": "Positive reinforcement ADDS something good. Taking something away is a different tool (Part 9). The other three add something good after the behaviour."
   },
   {
-   "type": "tf",
-   "q": "Positive reinforcement means adding something the learner likes right after a behaviour.",
-   "answer": true,
-   "why": "'Positive' means adding. The learner must like it."
+   "type": "mc",
+   "q": "In \"positive reinforcement\", what does \"positive\" mean?",
+   "options": [
+    "Adding something the learner likes",
+    "Staying cheerful while you train",
+    "Taking away something unpleasant",
+    "Being sure that it will work"
+   ],
+   "answer": 0,
+   "why": "Positive means adding, right after the behaviour."
   },
   {
-   "type": "recall",
-   "q": "Give one example of positive reinforcement with Ringo or a child.",
-   "model": "For example: Ringo sits, you give a treat at once. Or a child puts shoes away and gets a thank you and a hug."
+   "type": "mc",
+   "q": "Which is an example of positive reinforcement?",
+   "options": [
+    "A child puts shoes away and gets a thank you and a hug",
+    "A child stops a chore when they shout loudly enough",
+    "A dog is scolded for jumping",
+    "A child is promised a sweet to stop crying"
+   ],
+   "answer": 0,
+   "why": "Something good is added right after the wanted behaviour."
   }
  ]
 }

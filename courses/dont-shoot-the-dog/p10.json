@@ -35,7 +35,14 @@
   {
    "t": "think",
    "q": "Ringo barks at the table for food. You decide never to feed him there. What happens first?",
-   "a": "He barks more, louder. This is the burst. Stay calm, and do not give in."
+   "options": [
+    "The barking stops at once",
+    "The barking gets stronger for a while",
+    "The dog stops asking for attention forever",
+    "Nothing changes in any way"
+   ],
+   "answer": 1,
+   "why": "This is the burst. Do not give in."
   },
   {
    "t": "text",
@@ -76,10 +83,16 @@
    "why": "It is normal. It usually passes if you stay calm and consistent."
   },
   {
-   "type": "tf",
-   "q": "If you give in during an extinction burst, the behaviour gets stronger.",
-   "answer": true,
-   "why": "The learner learns that trying harder works."
+   "type": "mc",
+   "q": "During an extinction burst you give in once. What does the learner learn?",
+   "options": [
+    "The behaviour never pays",
+    "You will ignore it next time",
+    "Calm behaviour is rewarded",
+    "Trying harder works"
+   ],
+   "answer": 3,
+   "why": "The behaviour gets stronger."
   },
   {
    "type": "mc",
@@ -106,16 +119,29 @@
    "why": "The behaviour no longer pays, every time, so it fades."
   },
   {
-   "type": "tf",
-   "q": "A variable reward makes a habit last longer.",
-   "answer": true,
-   "why": "If the bad habit sometimes pays, it is hard to remove.",
-   "review": "Part 5"
+   "review": "Part 5",
+   "type": "mc",
+   "q": "Why is a bad habit that pays off only sometimes hard to remove?",
+   "options": [
+    "It is rewarded every single time",
+    "The learner keeps trying, expecting the next time to pay",
+    "The learner cannot remember it",
+    "It has no reward behind it"
+   ],
+   "answer": 1,
+   "why": "Variable rewards make habits last."
   },
   {
-   "type": "recall",
-   "q": "What do you do when a behaviour gets worse after you stop rewarding it?",
-   "model": "Stay calm and keep not rewarding it. It is an extinction burst. Reward a better behaviour instead."
+   "type": "mc",
+   "q": "You stopped rewarding a behaviour and it got worse. What should you do?",
+   "options": [
+    "Give in once to calm things down",
+    "Start shouting at it",
+    "Stay calm, keep not rewarding, and reward a better behaviour",
+    "Decide the method failed and reward it"
+   ],
+   "answer": 2,
+   "why": "This is an extinction burst. It passes if it does not pay."
   }
  ]
 }

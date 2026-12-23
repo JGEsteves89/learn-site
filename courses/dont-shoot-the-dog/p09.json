@@ -32,7 +32,14 @@
   {
    "t": "think",
    "q": "Think of a punishment that stopped a behaviour for a day, but it came back. Why?",
-   "a": "The learner learned to avoid you, not to change. When the threat was gone, the old habit returned."
+   "options": [
+    "The punishment was a reward in disguise every time",
+    "The learner learned to avoid the threat, not to change",
+    "Habits can never be changed",
+    "The learner forgot who you are"
+   ],
+   "answer": 1,
+   "why": "When the threat was gone, the old habit returned."
   },
   {
    "t": "example",
@@ -75,10 +82,16 @@
    "why": "Remove the bad thing and the behaviour grows. It is not the same as punishment."
   },
   {
-   "type": "tf",
-   "q": "Punishment tells the learner what to do instead.",
-   "answer": false,
-   "why": "It only says what not to do, so you still must teach the good behaviour."
+   "type": "mc",
+   "q": "What does punishment fail to do?",
+   "options": [
+    "Cause any feeling in the learner",
+    "Stop anything even for a moment",
+    "Happen after a behaviour",
+    "Show the learner what to do instead"
+   ],
+   "answer": 3,
+   "why": "You still have to teach the good behaviour."
   },
   {
    "type": "mc",
@@ -118,10 +131,17 @@
    "review": "Part 2"
   },
   {
-   "type": "recall",
+   "review": "Part 2",
+   "type": "mc",
    "q": "Why is a reward usually better than punishment?",
-   "model": "It teaches what to do, builds trust, and the good behaviour lasts. Punishment teaches fear or avoidance.",
-   "review": "Part 2"
+   "options": [
+    "It never needs good timing",
+    "It teaches what to do and builds trust",
+    "It works without the learner noticing",
+    "It is always cheaper"
+   ],
+   "answer": 1,
+   "why": "Punishment tends to teach fear or avoidance."
   }
  ]
 }

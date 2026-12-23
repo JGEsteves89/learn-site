@@ -33,8 +33,15 @@
   },
   {
    "t": "think",
-   "q": "Which behaviour in yourself would you like to shape? What is the first small step?",
-   "a": "The best step is easy enough to do on your worst day."
+   "q": "What makes a good first step for changing your own habit?",
+   "options": [
+    "Hard enough to feel impressive",
+    "Something you can only do on holidays",
+    "The final goal, done once",
+    "Easy enough to do on your worst day"
+   ],
+   "answer": 3,
+   "why": "Small wins keep you going."
   },
   {
    "t": "text",
@@ -85,9 +92,15 @@
    "why": "It names the exact behaviour."
   },
   {
-   "type": "tf",
-   "q": "You can shape your own habits with small steps and quick rewards.",
-   "answer": true,
+   "type": "mc",
+   "q": "Does shaping work on your own habits?",
+   "options": [
+    "No, you cannot reward yourself",
+    "Only if someone punishes you too",
+    "Yes, with small steps and quick rewards",
+    "Only for habits you already like"
+   ],
+   "answer": 2,
    "why": "Shaping works on any learner, including you."
   },
   {
@@ -129,9 +142,16 @@
    "review": "Part 10"
   },
   {
-   "type": "recall",
-   "q": "Pick a habit for yourself and describe the first step and the reward.",
-   "model": "For example: walk 10 minutes after breakfast; reward a coffee afterward. Raise the time each week."
+   "type": "mc",
+   "q": "You want to start walking every day. What is the best first plan?",
+   "options": [
+    "A two hour walk every day from Monday",
+    "A 10 minute walk after breakfast, then a coffee you enjoy",
+    "A reward at the end of the year",
+    "Scolding yourself on the days you skip"
+   ],
+   "answer": 1,
+   "why": "Start small, reward quickly, raise it slowly."
   }
  ]
 }

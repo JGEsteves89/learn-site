@@ -1,19 +1,144 @@
-{"slides":[
-{"t":"text","title":"Order matters","bullets":["**1. Safety first:** emergency fund of about 3 to 6 months of costs in a safe account.","**2. Pay off high-interest debt** (like cards).","**3. Then invest** money you will not need for 5+ years."]},
-{"t":"key","term":"Asset allocation","def":"How you split your money between stocks, bonds and cash. It is the main choice that sets your risk.","note":"Example: 70% stocks, 30% bonds. More stocks means more growth and bigger falls."},
-{"t":"text","title":"How to choose the split","bullets":["**Time:** money needed soon should be safer.","**Ability to cope:** if a 40% fall would make you sell, own fewer stocks.","**Need:** do not take more risk than you need to reach your goal."]},
-{"t":"key","term":"Rebalancing","def":"Moving back to your planned split. Stocks went up, so you now hold more than planned: sell a bit, buy the others.","note":"Once or twice a year is enough. It keeps your risk where you chose it."},
-{"t":"example","title":"A rebalance","problem":"Plan: 70% stocks, 30% bonds. After a stock rise you hold 8,000 stocks and 2,000 bonds. What do you do?","steps":["Total: 10,000.","Target stocks: 7,000. Target bonds: 3,000.","Move 1,000 from stocks to bonds."],"answer":"Sell 1,000 of stocks, buy 1,000 of bonds."},
-{"t":"key","term":"Dollar-cost averaging","def":"Investing the same amount on a regular schedule, for example every month.","note":"When you have a lump sum, putting it in at once has often done better in history, but regular investing is easier to keep doing."},
-{"t":"text","title":"A short checklist","bullets":["Low-cost, broad index funds.","A written plan: amounts, split, when to rebalance.","Taxes depend on your country: check the rules and any tax-free accounts.","Do not invest money you cannot leave alone.","Be careful with anything that promises high returns without risk."]},
-{"t":"think","q":"If you could only keep three ideas from this course, which would you pick?","a":"A common set: **(1)** compounding rewards time and low costs, **(2)** higher return means more risk, so only take what you can hold through, **(3)** test ideas honestly and expect your own mind to be the weak point."}
-],
-"summary":["Emergency fund first, high-interest debt next, then invest.","Asset allocation (stocks / bonds / cash) mainly sets your risk.","Rebalance once or twice a year. Invest regularly.","Keep costs low, keep a written plan, check your local tax rules."],
-"test":[
-{"type":"mc","q":"You have no savings and a 20% interest card debt. What do you do first?","options":["Buy stocks","Build a small safety fund and pay off the card","Try a trading strategy","Buy bonds"],"answer":1,"why":"Safety and paying a 20% debt come first. They are sure and large 'returns'."},
-{"type":"num","q":"Plan: 60% stocks, 40% bonds. You now hold 7,000 stocks and 3,000 bonds. How much stock must you sell to rebalance?","answer":1000,"tol":1,"unit":"","why":"Total 10,000. Target stocks 6,000. You hold 7,000, so sell 1,000 and buy bonds."},
-{"type":"tf","q":"Rebalancing means checking prices every day and trading on news.","answer":false,"why":"It means going back to your planned split, usually once or twice a year."},
-{"type":"mc","q":"Which describes asset allocation?","options":["Which single stock you buy","How you split money between stocks, bonds and cash","The fee on a fund","The price of a share"],"answer":1,"why":"It sets the overall mix and so most of your risk."},
-{"type":"mc","q":"Review from Part 6: all else equal, which is the better long-term holding?","options":["A fund with a 1.2% fee","A similar fund with a 0.1% fee","The one with the best past year","The one a friend likes"],"answer":1,"why":"Fees compound against you every year. The cheaper one keeps more return.","review":"Part 6"},
-{"type":"mc","q":"Review from Part 9: a friend shows a backtest with a huge return and no mention of costs. What should you ask first?","options":["How many trades, what costs, and was it tested on new data?","Which colour is the chart","How fast is the computer","Nothing, the numbers speak for themselves"],"answer":0,"why":"Costs, trade count and out-of-sample results show whether the result is real.","review":"Part 9"}
-]}
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "Order matters",
+   "bullets": [
+    "**1. Safety first:** emergency fund of about 3 to 6 months of costs in a safe account.",
+    "**2. Pay off high-interest debt** (like cards).",
+    "**3. Then invest** money you will not need for 5+ years."
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Asset allocation",
+   "def": "How you split your money between stocks, bonds and cash. It is the main choice that sets your risk.",
+   "note": "Example: 70% stocks, 30% bonds. More stocks means more growth and bigger falls."
+  },
+  {
+   "t": "text",
+   "title": "How to choose the split",
+   "bullets": [
+    "**Time:** money needed soon should be safer.",
+    "**Ability to cope:** if a 40% fall would make you sell, own fewer stocks.",
+    "**Need:** do not take more risk than you need to reach your goal."
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Rebalancing",
+   "def": "Moving back to your planned split. Stocks went up, so you now hold more than planned: sell a bit, buy the others.",
+   "note": "Once or twice a year is enough. It keeps your risk where you chose it."
+  },
+  {
+   "t": "example",
+   "title": "A rebalance",
+   "problem": "Plan: 70% stocks, 30% bonds. After a stock rise you hold 8,000 stocks and 2,000 bonds. What do you do?",
+   "steps": [
+    "Total: 10,000.",
+    "Target stocks: 7,000. Target bonds: 3,000.",
+    "Move 1,000 from stocks to bonds."
+   ],
+   "answer": "Sell 1,000 of stocks, buy 1,000 of bonds."
+  },
+  {
+   "t": "key",
+   "term": "Dollar-cost averaging",
+   "def": "Investing the same amount on a regular schedule, for example every month.",
+   "note": "When you have a lump sum, putting it in at once has often done better in history, but regular investing is easier to keep doing."
+  },
+  {
+   "t": "text",
+   "title": "A short checklist",
+   "bullets": [
+    "Low-cost, broad index funds.",
+    "A written plan: amounts, split, when to rebalance.",
+    "Taxes depend on your country: check the rules and any tax-free accounts.",
+    "Do not invest money you cannot leave alone.",
+    "Be careful with anything that promises high returns without risk."
+   ]
+  },
+  {
+   "t": "think",
+   "q": "If you could only keep three ideas from this course, which would you pick?",
+   "options": [
+    "Hot tips, fast trading, checking prices hourly",
+    "Past winners, high fees, no written plan",
+    "Low costs and time, risk you can hold, honest testing",
+    "Borrow to invest, one share, sell on every fall"
+   ],
+   "answer": 2,
+   "why": "These three ideas run through the whole course."
+  }
+ ],
+ "summary": [
+  "Emergency fund first, high-interest debt next, then invest.",
+  "Asset allocation (stocks / bonds / cash) mainly sets your risk.",
+  "Rebalance once or twice a year. Invest regularly.",
+  "Keep costs low, keep a written plan, check your local tax rules."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "You have no savings and a 20% interest card debt. What do you do first?",
+   "options": [
+    "Buy stocks",
+    "Build a small safety fund and pay off the card",
+    "Try a trading strategy",
+    "Buy bonds"
+   ],
+   "answer": 1,
+   "why": "Safety and paying a 20% debt come first. They are sure and large 'returns'."
+  },
+  {
+   "type": "mc",
+   "q": "What does rebalancing mean?",
+   "options": [
+    "Checking prices every day and trading on news",
+    "Moving everything into last year's winner",
+    "Going back to your planned split of stocks, bonds and cash",
+    "Selling all your shares after a fall"
+   ],
+   "answer": 2,
+   "why": "Once or twice a year is usually enough."
+  },
+  {
+   "type": "mc",
+   "q": "Which describes asset allocation?",
+   "options": [
+    "Which single stock you buy",
+    "How you split money between stocks, bonds and cash",
+    "The fee on a fund",
+    "The price of a share"
+   ],
+   "answer": 1,
+   "why": "It sets the overall mix and so most of your risk."
+  },
+  {
+   "type": "mc",
+   "q": "Review from Part 6: all else equal, which is the better long-term holding?",
+   "options": [
+    "A fund with a 1.2% fee",
+    "A similar fund with a 0.1% fee",
+    "The one with the best past year",
+    "The one a friend likes"
+   ],
+   "answer": 1,
+   "why": "Fees compound against you every year. The cheaper one keeps more return.",
+   "review": "Part 6"
+  },
+  {
+   "type": "mc",
+   "q": "Review from Part 9: a friend shows a backtest with a huge return and no mention of costs. What should you ask first?",
+   "options": [
+    "How many trades, what costs, and was it tested on new data?",
+    "Which colour is the chart",
+    "How fast is the computer",
+    "Nothing, the numbers speak for themselves"
+   ],
+   "answer": 0,
+   "why": "Costs, trade count and out-of-sample results show whether the result is real.",
+   "review": "Part 9"
+  }
+ ]
+}

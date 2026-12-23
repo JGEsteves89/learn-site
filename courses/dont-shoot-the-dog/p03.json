@@ -43,7 +43,14 @@
   {
    "t": "think",
    "q": "Why is a marker better than saying 'good boy' a few seconds late?",
-   "a": "The marker is short and exact. It points to one moment. Late words point to whatever he is doing then."
+   "options": [
+    "The marker points to one exact moment",
+    "The marker sounds friendlier than words",
+    "Dogs cannot hear spoken words",
+    "The marker replaces the reward"
+   ],
+   "answer": 0,
+   "why": "Late words point to whatever the learner is doing by then."
   },
   {
    "t": "text",
@@ -87,10 +94,16 @@
    "why": "The click says 'that exact thing was right', then a reward follows."
   },
   {
-   "type": "tf",
-   "q": "The treat must come at the exact same instant as the click.",
-   "answer": false,
-   "why": "The click bridges the gap. The treat can follow a moment later, as long as it does come."
+   "type": "mc",
+   "q": "After a click, when does the treat need to come?",
+   "options": [
+    "It can follow a moment later, as long as it does come",
+    "At the very same instant, or the click is useless",
+    "At the end of the day",
+    "It never needs to come"
+   ],
+   "answer": 0,
+   "why": "The click bridges the gap."
   },
   {
    "type": "mc",
@@ -118,9 +131,16 @@
    "review": "Part 2"
   },
   {
-   "type": "recall",
-   "q": "Explain why timing matters, with an example.",
-   "model": "The learner links the reward to what it was doing right then. A late reward can reward the wrong action, like praise after the dog stood up instead of when he sat."
+   "type": "mc",
+   "q": "You praise your dog for sitting, but only after it has stood up again. What did you most likely reward?",
+   "options": [
+    "Sitting",
+    "Nothing at all",
+    "Coming when called",
+    "Standing up"
+   ],
+   "answer": 3,
+   "why": "The learner links the reward to what it is doing right then."
   }
  ]
 }

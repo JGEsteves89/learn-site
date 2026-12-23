@@ -39,7 +39,14 @@
   {
    "t": "think",
    "q": "What did you reward by accident this week?",
-   "a": "Common ones: whining, interrupting, loud play. Notice them."
+   "options": [
+    "Count only the things you punished",
+    "Notice what the behaviour got: attention, a snack or a win",
+    "Assume you reward only good behaviour",
+    "Wait for the behaviour to stop alone"
+   ],
+   "answer": 1,
+   "why": "Whining, interrupting and loud play often get rewarded this way."
   },
   {
    "t": "flow",
@@ -81,9 +88,15 @@
    "why": "The treat came after barking, so it can reward barking."
   },
   {
-   "type": "tf",
-   "q": "Attention, even scolding, can be a reward.",
-   "answer": true,
+   "type": "mc",
+   "q": "A child is scolded for interrupting, and interrupts even more. Why?",
+   "options": [
+    "Scolding is never heard",
+    "The attention works as a reward",
+    "The child wants to be punished less",
+    "Interrupting cannot be changed"
+   ],
+   "answer": 1,
    "why": "For many learners any attention is better than none."
   },
   {
@@ -124,10 +137,17 @@
    "review": "Part 10"
   },
   {
-   "type": "recall",
-   "q": "Give one example of accidental reinforcement at home.",
-   "model": "For example: giving a snack to stop a child's whining teaches the child to whine for snacks.",
-   "review": "Part 10"
+   "review": "Part 10",
+   "type": "mc",
+   "q": "Which is accidental reinforcement?",
+   "options": [
+    "Thanking a child for asking calmly",
+    "Ignoring whining every time",
+    "Giving a snack to stop a child from whining",
+    "Praising a dog for lying quietly"
+   ],
+   "answer": 2,
+   "why": "The snack teaches the child to whine for snacks."
   }
  ]
 }

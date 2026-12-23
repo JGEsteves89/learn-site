@@ -22,8 +22,15 @@
   },
   {
    "t": "think",
-   "q": "Name 3 things Ringo would work for. Name 3 things each child would.",
-   "a": "Good rewards are specific. Watch what they choose when they are free."
+   "q": "Who decides what counts as a good reward?",
+   "options": [
+    "The trainer, by what seems fair",
+    "The shop, by what is sold as a treat",
+    "The learner, by what they choose and work for",
+    "The family, by a vote"
+   ],
+   "answer": 2,
+   "why": "Watch what they choose when they are free."
   },
   {
    "t": "flow",
@@ -111,16 +118,29 @@
    "review": "Part 2"
   },
   {
-   "type": "tf",
-   "q": "Small treats let you do more practice tries in one session.",
-   "answer": true,
-   "why": "Small and quick rewards keep motivation and avoid a full dog.",
-   "review": "Part 3"
+   "review": "Part 3",
+   "type": "mc",
+   "q": "Why do small treats help a training session?",
+   "options": [
+    "Small treats are always tastier",
+    "You get many tries before the learner is full",
+    "Big treats teach bad manners",
+    "Small treats remove the need for a marker"
+   ],
+   "answer": 1,
+   "why": "Small and quick rewards keep motivation up."
   },
   {
-   "type": "recall",
+   "type": "mc",
    "q": "How do you find out what is a good reward for someone?",
-   "model": "Watch what they choose and enjoy. Try a few small things. If the behaviour grows, it works."
+   "options": [
+    "Choose what you would like yourself",
+    "Use the most expensive thing",
+    "Watch what they choose, try it, and see if the behaviour grows",
+    "Use the same reward that works for everyone"
+   ],
+   "answer": 2,
+   "why": "The learner decides what is rewarding."
   }
  ]
 }

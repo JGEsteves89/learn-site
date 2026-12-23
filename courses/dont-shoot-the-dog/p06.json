@@ -40,7 +40,14 @@
   {
    "t": "think",
    "q": "Why not wait for the full behaviour and reward only that?",
-   "a": "It may never happen. Or it takes so long that the learner gives up. Small steps keep success and fun alive."
+   "options": [
+    "Rewards only work on small behaviours",
+    "The full behaviour cannot be rewarded",
+    "It may never happen, and the learner gives up",
+    "It would take too many treats at once"
+   ],
+   "answer": 2,
+   "why": "Small steps keep success and fun alive."
   },
   {
    "t": "text",
@@ -93,10 +100,16 @@
    "why": "Start with what he can already do and move closer."
   },
   {
-   "type": "tf",
-   "q": "In shaping, you must wait for the final behaviour before giving any reward.",
-   "answer": false,
-   "why": "You reward the small steps on the way. That is the point of shaping."
+   "type": "mc",
+   "q": "In shaping, when do you give rewards?",
+   "options": [
+    "Only when the final behaviour is perfect",
+    "At each small step that gets closer to the goal",
+    "Before the learner does anything",
+    "Only at the end of the week"
+   ],
+   "answer": 1,
+   "why": "Rewarding the steps is the point of shaping."
   },
   {
    "type": "mc",
@@ -124,9 +137,16 @@
    "review": "Part 5"
   },
   {
-   "type": "recall",
-   "q": "Describe how you would shape a messy child to put clothes in the basket.",
-   "model": "Praise holding the clothes, then walking toward the basket, then dropping one item in, then all items. Reward each step, then ask for a bit more."
+   "type": "mc",
+   "q": "You want a child to put clothes in the basket. What is a good first step to reward?",
+   "options": [
+    "Tidying the whole room perfectly",
+    "Picking up one piece of clothing",
+    "Promising to be tidy",
+    "Doing the laundry alone"
+   ],
+   "answer": 1,
+   "why": "Start with an easy step they can win, then ask for a bit more."
   }
  ]
 }

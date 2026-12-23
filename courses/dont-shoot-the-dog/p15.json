@@ -46,7 +46,14 @@
   {
    "t": "think",
    "q": "Which one behaviour will you start with this week?",
-   "a": "Pick the one that annoys you most and has an easy first step."
+   "options": [
+    "All of them at the same time",
+    "One annoying behaviour with an easy first step",
+    "The hardest one, with no steps",
+    "None until you have more free time"
+   ],
+   "answer": 1,
+   "why": "One at a time, with an easy start."
   },
   {
    "t": "text",
@@ -100,11 +107,17 @@
    "review": "Part 8"
   },
   {
-   "type": "tf",
-   "q": "If a plan fails, you should check if you rewarded the old habit by accident.",
-   "answer": true,
-   "why": "This is a common hidden cause.",
-   "review": "Part 13"
+   "review": "Part 13",
+   "type": "mc",
+   "q": "A plan is not working. Which hidden cause should you check?",
+   "options": [
+    "Whether the learner is just bad",
+    "Whether you punished enough",
+    "Whether the old habit still gets rewarded by accident",
+    "Whether the cue was repeated enough times"
+   ],
+   "answer": 2,
+   "why": "Also check the reward and the size of the step."
   },
   {
    "type": "mc",
@@ -133,9 +146,16 @@
    "review": "Part 8"
   },
   {
-   "type": "recall",
-   "q": "Write a one-line plan for a behaviour at home.",
-   "model": "Behaviour, reward, first small step, cue. For example: Ringo sits at the door, treat, 1 second first, cue 'sit'."
+   "type": "mc",
+   "q": "Which is the most complete plan for one behaviour?",
+   "options": [
+    "Dog should be better behaved from now on",
+    "Fix all the bad habits this week",
+    "Dog sits at the door: treat, 1 second first, then add the cue \"sit\"",
+    "Say \"sit\" often and hope it learns"
+   ],
+   "answer": 2,
+   "why": "Name the behaviour, the reward, the first small step and the cue."
   }
  ]
 }

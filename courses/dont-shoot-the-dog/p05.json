@@ -43,8 +43,15 @@
   },
   {
    "t": "think",
-   "q": "Which makes the child check the door more: a door that opens every time, or one that opens sometimes?",
-   "a": "The sometimes-door. Not knowing keeps them trying. This is why variable rewards are powerful."
+   "q": "A child checks two doors for a surprise. One opens every time, one only sometimes. Which keeps them trying longer after both stop opening?",
+   "options": [
+    "The one that opened sometimes",
+    "The one that opened every time",
+    "Both exactly the same",
+    "Neither, they stop at once"
+   ],
+   "answer": 0,
+   "why": "Not knowing keeps them trying."
   },
   {
    "t": "text",
@@ -88,10 +95,16 @@
    "why": "Sometimes-rewards are the strongest. Giving in now and then teaches 'keep trying'."
   },
   {
-   "type": "tf",
-   "q": "A jackpot is a surprise bigger reward for an unusually good try.",
-   "answer": true,
-   "why": "It adds excitement and effort. Use it rarely."
+   "type": "mc",
+   "q": "What is a jackpot?",
+   "options": [
+    "A surprise bigger reward for an unusually good try",
+    "A reward given every single time",
+    "A big reward promised before the task",
+    "A prize taken away after a mistake"
+   ],
+   "answer": 0,
+   "why": "It adds excitement. Use it rarely."
   },
   {
    "type": "mc",
@@ -119,9 +132,16 @@
    "review": "Part 4"
   },
   {
-   "type": "recall",
-   "q": "Why is a variable reward stronger than a reward every time?",
-   "model": "The learner never knows when it will come, so they keep trying. Habits last longer."
+   "type": "mc",
+   "q": "Why is a reward that comes only sometimes so powerful for keeping a habit?",
+   "options": [
+    "The learner never knows when it will come, so keeps trying",
+    "The learner gets more rewards in total",
+    "The learner can predict exactly when it comes",
+    "Rare rewards are always bigger"
+   ],
+   "answer": 0,
+   "why": "Variable rewards make habits last, good or bad ones."
   }
  ]
 }

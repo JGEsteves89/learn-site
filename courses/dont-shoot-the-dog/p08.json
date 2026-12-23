@@ -36,7 +36,14 @@
   {
    "t": "think",
    "q": "Why shouldn't you repeat a cue again and again?",
-   "a": "The learner learns that the first ones can be ignored. Say it once. Wait. Help if needed."
+   "options": [
+    "The learner cannot hear a word twice",
+    "Repeating turns a cue into a reward",
+    "The learner learns the first ones can be ignored",
+    "It makes the behaviour happen too fast"
+   ],
+   "answer": 2,
+   "why": "Say it once, wait, and help if needed."
   },
   {
    "t": "text",
@@ -89,9 +96,15 @@
    "why": "Repeating teaches that the early cues do not matter."
   },
   {
-   "type": "tf",
-   "q": "A cue should be said once and then you wait.",
-   "answer": true,
+   "type": "mc",
+   "q": "How should you give a cue?",
+   "options": [
+    "Repeat it until they move",
+    "Say it louder each time",
+    "Say it once, then wait",
+    "Say a different word each time"
+   ],
+   "answer": 2,
    "why": "Repeating makes the cue weaker."
   },
   {
@@ -120,9 +133,16 @@
    "review": "Part 3"
   },
   {
-   "type": "recall",
-   "q": "How do you add a cue to a behaviour Ringo already does?",
-   "model": "Say the cue as he starts the behaviour, reward. Repeat. Then say the cue before and reward if he does it."
+   "type": "mc",
+   "q": "Your dog already sits now and then. How do you add the cue \"sit\"?",
+   "options": [
+    "Shout it while the dog runs around",
+    "Say it many times before any sitting",
+    "Say it only when the dog fails",
+    "Say it as the dog starts to sit, then reward"
+   ],
+   "answer": 3,
+   "why": "The word gets linked to the action. Later you say it first."
   }
  ]
 }

@@ -1,19 +1,154 @@
-{"slides":[
-{"t":"text","title":"What is money for?","bullets":["**A way to swap things.** You do not need to find someone who wants your eggs and has shoes.","**A way to measure value.** Everything gets a price.","**A way to store value.** You can keep it for later."]},
-{"t":"key","term":"Inflation","def":"Prices going up over time. Each unit of money buys a little less.","note":"Example: bread cost 2.00 last year and 2.06 now. That is 3% inflation."},
-{"t":"key","term":"Purchasing power","def":"What your money can actually buy. When inflation goes up, purchasing power goes down.","note":"Cash in a drawer keeps its number but loses its power."},
-{"t":"example","title":"100 in a drawer for 10 years","problem":"Inflation is 3% every year. What can 100 buy after 10 years, in today's terms?","steps":["Prices grow by 1.03 each year.","After 10 years prices are 1.03 to the power 10 = about 1.344 times higher.","So 100 buys what 100 ÷ 1.344 buys today."],"answer":"About 74. You lost about a quarter of the power."},
-{"t":"bars","title":"What 100 is worth after 10 years at 3% inflation","data":[["Today",100],["After 5 years",86],["After 10 years",74],["After 20 years",55]],"unit":"","caption":"It loses value slowly, so people do not notice."},
-{"t":"text","title":"Why is some inflation normal?","bullets":["Many central banks aim for **about 2%** a year (for example the US Federal Reserve).","A little inflation encourages spending and investing.","Falling prices (deflation) can make people wait to buy, and the economy slows."]},
-{"t":"think","q":"Your savings account pays 1% a year. Inflation is 3%. Are you gaining or losing buying power?","a":"Losing. Your balance grows 1%, but prices grow 3%. Your real gain is about **-2%** a year."},
-{"t":"key","term":"Real vs nominal","def":"**Nominal** is the number you see. **Real** is the number after inflation. Real return is about nominal minus inflation."}
-],
-"summary":["Money swaps, measures and stores value.","Inflation is prices rising, so money buys less.","100 at 3% inflation buys what about 74 buys today, after 10 years.","Always ask: what is the return **after** inflation (the real return)?"],
-"test":[
-{"type":"mc","q":"What does inflation do to your money in a drawer?","options":["Nothing, the number stays the same so it is safe","It keeps the same number but buys less","It makes the number smaller","It makes it buy more"],"answer":1,"why":"The number is the same, but each unit buys less. That is lost purchasing power."},
-{"type":"tf","q":"Most central banks aim for zero inflation.","answer":false,"why":"Many aim for about 2% a year, because a little inflation is seen as healthy."},
-{"type":"num","q":"Your account earns 5% a year. Inflation is 3%. What is your real return, roughly (in %)?","answer":2,"tol":0.3,"unit":"% per year","why":"Real return is about nominal minus inflation: 5 - 3 = 2. (Exactly: 1.05 / 1.03 - 1 = 1.94%.)"},
-{"type":"mc","q":"A savings account pays 2%. Inflation is 4%. After one year, you can buy...","options":["More than before","The same as before","Less than before","It depends on the bank name"],"answer":2,"why":"Your money grew 2% but prices grew 4%, so you can buy about 2% less."},
-{"type":"recall","q":"In your own words: what is the difference between nominal and real return?","model":"Nominal is the number before inflation. Real is after inflation (roughly nominal minus inflation). Real tells you how much more you can actually buy."},
-{"type":"num","q":"Inflation is 3% a year. About how much is 100 worth in today's terms after 10 years?","answer":74,"tol":2,"unit":"","why":"1.03 to the power 10 = 1.344. 100 ÷ 1.344 = 74.4."}
-]}
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "What is money for?",
+   "bullets": [
+    "**A way to swap things.** You do not need to find someone who wants your eggs and has shoes.",
+    "**A way to measure value.** Everything gets a price.",
+    "**A way to store value.** You can keep it for later."
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Inflation",
+   "def": "Prices going up over time. Each unit of money buys a little less.",
+   "note": "Example: bread cost 2.00 last year and 2.06 now. That is 3% inflation."
+  },
+  {
+   "t": "key",
+   "term": "Purchasing power",
+   "def": "What your money can actually buy. When inflation goes up, purchasing power goes down.",
+   "note": "Cash in a drawer keeps its number but loses its power."
+  },
+  {
+   "t": "example",
+   "title": "100 in a drawer for 10 years",
+   "problem": "Inflation is 3% every year. What can 100 buy after 10 years, in today's terms?",
+   "steps": [
+    "Prices grow by 1.03 each year.",
+    "After 10 years prices are 1.03 to the power 10 = about 1.344 times higher.",
+    "So 100 buys what 100 ÷ 1.344 buys today."
+   ],
+   "answer": "About 74. You lost about a quarter of the power."
+  },
+  {
+   "t": "bars",
+   "title": "What 100 is worth after 10 years at 3% inflation",
+   "data": [
+    [
+     "Today",
+     100
+    ],
+    [
+     "After 5 years",
+     86
+    ],
+    [
+     "After 10 years",
+     74
+    ],
+    [
+     "After 20 years",
+     55
+    ]
+   ],
+   "unit": "",
+   "caption": "It loses value slowly, so people do not notice."
+  },
+  {
+   "t": "text",
+   "title": "Why is some inflation normal?",
+   "bullets": [
+    "Many central banks aim for **about 2%** a year (for example the US Federal Reserve).",
+    "A little inflation encourages spending and investing.",
+    "Falling prices (deflation) can make people wait to buy, and the economy slows."
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Your savings account pays 1% a year. Inflation is 3%. Are you gaining or losing buying power?",
+   "options": [
+    "Losing: prices rise faster than your balance",
+    "Gaining: the balance is bigger than before",
+    "Neither: interest always covers inflation",
+    "Gaining, as long as you do not spend it"
+   ],
+   "answer": 0,
+   "why": "What counts is what the money can buy, not the number on the screen."
+  },
+  {
+   "t": "key",
+   "term": "Real vs nominal",
+   "def": "**Nominal** is the number you see. **Real** is the number after inflation. Real return is about nominal minus inflation."
+  }
+ ],
+ "summary": [
+  "Money swaps, measures and stores value.",
+  "Inflation is prices rising, so money buys less.",
+  "100 at 3% inflation buys what about 74 buys today, after 10 years.",
+  "Always ask: what is the return **after** inflation (the real return)?"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What does inflation do to your money in a drawer?",
+   "options": [
+    "Nothing, the number stays the same so it is safe",
+    "It keeps the same number but buys less",
+    "It makes the number smaller",
+    "It makes it buy more"
+   ],
+   "answer": 1,
+   "why": "The number is the same, but each unit buys less. That is lost purchasing power."
+  },
+  {
+   "type": "mc",
+   "q": "What do most central banks aim for with inflation?",
+   "options": [
+    "No rise in prices at all",
+    "Prices falling a little each year",
+    "Fast rises, so people spend more",
+    "A small, steady rise in prices"
+   ],
+   "answer": 3,
+   "why": "Many aim for about 2% a year. A little inflation is seen as healthy."
+  },
+  {
+   "type": "mc",
+   "q": "A savings account pays 2%. Inflation is 4%. After one year, you can buy...",
+   "options": [
+    "More than before",
+    "The same as before",
+    "Less than before",
+    "It depends on the bank name"
+   ],
+   "answer": 2,
+   "why": "Your money grew 2% but prices grew 4%, so you can buy about 2% less."
+  },
+  {
+   "type": "mc",
+   "q": "Your account balance grows every year, but the things you buy get more expensive even faster. What is true?",
+   "options": [
+    "Your nominal return is positive and your real return is negative",
+    "Your real return is positive because the balance grew",
+    "Your nominal and real return are the same",
+    "Your nominal return is negative and your real return is positive"
+   ],
+   "answer": 0,
+   "why": "Nominal is the number before inflation. Real is what you can actually buy."
+  },
+  {
+   "type": "mc",
+   "q": "Money is used to swap, to measure and to store value. Which job does inflation damage most?",
+   "options": [
+    "Swapping it for goods",
+    "Measuring a price on one day",
+    "Storing value",
+    "Counting how many coins you have"
+   ],
+   "answer": 2,
+   "why": "With inflation, money kept for later buys less than it did."
+  }
+ ]
+}

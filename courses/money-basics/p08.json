@@ -1,19 +1,147 @@
-{"slides":[
-{"t":"text","title":"The hard part is you","bullets":["Investing needs few facts. It needs calm behaviour.","Most people lose money by acting at the wrong time, not by picking the wrong asset.","Knowing the traps helps a little. Having rules helps more."]},
-{"t":"key","term":"Loss aversion","def":"A loss feels stronger than a gain of the same size. Kahneman and Tversky (1979) found people feel it roughly twice as strongly.","note":"So people sell winners too early to lock in a gain, and hold losers too long to avoid facing a loss."},
-{"t":"key","term":"Overconfidence","def":"Believing you know more than you do. Frequent traders often trade too much, and pay costs on each trade."},
-{"t":"key","term":"Herding and FOMO","def":"Following the crowd, and fear of missing out. People buy when everyone is excited (prices high) and sell when everyone is afraid (prices low)."},
-{"t":"key","term":"Recency bias","def":"Thinking that what happened lately will keep happening. After a rise, people expect more rises. After a fall, they expect more falls.","note":"Markets move in cycles. The last month tells you little about the next."},
-{"t":"flow","title":"The classic mistake","items":["Market rises, headlines are happy","You buy near the top","Market falls, headlines are scary","You sell near the bottom"],"caption":"Buy high, sell low. The opposite of the plan."},
-{"t":"text","title":"What helps","bullets":["**Write rules before the stress**: how much, how often, when to rebalance.","**Automate:** a fixed amount every month (dollar-cost averaging).","**Look less:** checking prices daily raises worry.","**Keep a decision diary:** why you bought, what would change your mind."]},
-{"t":"think","q":"Your fund is down 25% in a month. You feel the urge to sell everything. What should you ask yourself?","a":"Did the **reason** I bought change, or only the price? Did I need this money soon? What did my written plan say? A plan made when calm beats a choice made when afraid."}
-],
-"summary":["Behaviour often matters more than the asset you pick.","Loss aversion, overconfidence, herding and recency bias push you to buy high and sell low.","Rules written in advance and automatic investing reduce emotional choices."],
-"test":[
-{"type":"mc","q":"After a market fall you sell everything out of fear. Which bias is mostly at work?","options":["Diversification","Loss aversion and herding","Compounding","Liquidity"],"answer":1,"why":"Fear of further loss and the urge to follow others both push people to sell low."},
-{"type":"tf","q":"Trading often is a good sign of a skilled investor.","answer":false,"why":"Overconfidence makes people trade too much. Every trade pays spread and costs."},
-{"type":"mc","q":"Which is the best defence against emotional decisions?","options":["Check the price every hour","Follow the crowd","Written rules and automatic regular investing","Wait for a hot tip"],"answer":2,"why":"A plan made while calm removes the need to decide while scared or excited."},
-{"type":"mc","q":"A stock you own has risen for six months. You assume it will keep rising. What is this?","options":["Recency bias","Diversification","Inflation","A limit order"],"answer":0,"why":"Recency bias: giving too much weight to recent events."},
-{"type":"mc","q":"Your investment is down and you refuse to sell, hoping to get back to even. Which feeling is behind this?","options":["Loss aversion","Compounding","Liquidity","Rebalancing"],"answer":0,"why":"Selling makes the loss real, which feels bad, so people hold losers too long even when the reason to hold is gone."},
-{"type":"recall","q":"Write one rule you could set today to protect yourself from panic selling.","model":"Example answers: invest a fixed amount every month; decide in advance the stock/bond mix and only rebalance once a year; do not sell because of a price move alone, only if the reason for owning it changed."}
-]}
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "The hard part is you",
+   "bullets": [
+    "Investing needs few facts. It needs calm behaviour.",
+    "Most people lose money by acting at the wrong time, not by picking the wrong asset.",
+    "Knowing the traps helps a little. Having rules helps more."
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Loss aversion",
+   "def": "A loss feels stronger than a gain of the same size. Kahneman and Tversky (1979) found people feel it roughly twice as strongly.",
+   "note": "So people sell winners too early to lock in a gain, and hold losers too long to avoid facing a loss."
+  },
+  {
+   "t": "key",
+   "term": "Overconfidence",
+   "def": "Believing you know more than you do. Frequent traders often trade too much, and pay costs on each trade."
+  },
+  {
+   "t": "key",
+   "term": "Herding and FOMO",
+   "def": "Following the crowd, and fear of missing out. People buy when everyone is excited (prices high) and sell when everyone is afraid (prices low)."
+  },
+  {
+   "t": "key",
+   "term": "Recency bias",
+   "def": "Thinking that what happened lately will keep happening. After a rise, people expect more rises. After a fall, they expect more falls.",
+   "note": "Markets move in cycles. The last month tells you little about the next."
+  },
+  {
+   "t": "flow",
+   "title": "The classic mistake",
+   "items": [
+    "Market rises, headlines are happy",
+    "You buy near the top",
+    "Market falls, headlines are scary",
+    "You sell near the bottom"
+   ],
+   "caption": "Buy high, sell low. The opposite of the plan."
+  },
+  {
+   "t": "text",
+   "title": "What helps",
+   "bullets": [
+    "**Write rules before the stress**: how much, how often, when to rebalance.",
+    "**Automate:** a fixed amount every month (dollar-cost averaging).",
+    "**Look less:** checking prices daily raises worry.",
+    "**Keep a decision diary:** why you bought, what would change your mind."
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Your fund is down 25% in a month. You feel the urge to sell everything. What should you ask yourself?",
+   "options": [
+    "How fast can I sell before others do?",
+    "What are people online doing right now?",
+    "Which fund rose the most last month?",
+    "Has my reason for owning it changed, or only the price?"
+   ],
+   "answer": 3,
+   "why": "Also ask if you need the money soon, and what your written plan says."
+  }
+ ],
+ "summary": [
+  "Behaviour often matters more than the asset you pick.",
+  "Loss aversion, overconfidence, herding and recency bias push you to buy high and sell low.",
+  "Rules written in advance and automatic investing reduce emotional choices."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "After a market fall you sell everything out of fear. Which bias is mostly at work?",
+   "options": [
+    "Diversification",
+    "Loss aversion and herding",
+    "Compounding",
+    "Liquidity"
+   ],
+   "answer": 1,
+   "why": "Fear of further loss and the urge to follow others both push people to sell low."
+  },
+  {
+   "type": "mc",
+   "q": "What does trading very often usually show?",
+   "options": [
+    "A skill that lowers all costs",
+    "Overconfidence, which adds costs",
+    "A safe way to avoid losses",
+    "Good diversification"
+   ],
+   "answer": 1,
+   "why": "Every trade pays spread and costs."
+  },
+  {
+   "type": "mc",
+   "q": "Which is the best defence against emotional decisions?",
+   "options": [
+    "Check the price every hour",
+    "Follow the crowd",
+    "Written rules and automatic regular investing",
+    "Wait for a hot tip"
+   ],
+   "answer": 2,
+   "why": "A plan made while calm removes the need to decide while scared or excited."
+  },
+  {
+   "type": "mc",
+   "q": "A stock you own has risen for six months. You assume it will keep rising. What is this?",
+   "options": [
+    "Recency bias",
+    "Diversification",
+    "Inflation",
+    "A limit order"
+   ],
+   "answer": 0,
+   "why": "Recency bias: giving too much weight to recent events."
+  },
+  {
+   "type": "mc",
+   "q": "Your investment is down and you refuse to sell, hoping to get back to even. Which feeling is behind this?",
+   "options": [
+    "Loss aversion",
+    "Compounding",
+    "Liquidity",
+    "Rebalancing"
+   ],
+   "answer": 0,
+   "why": "Selling makes the loss real, which feels bad, so people hold losers too long even when the reason to hold is gone."
+  },
+  {
+   "type": "mc",
+   "q": "Which rule, written today, best protects you from panic selling?",
+   "options": [
+    "Sell as soon as the price drops",
+    "Sell only if my reason for owning it has changed",
+    "Check the price every hour and react",
+    "Do what most people are doing"
+   ],
+   "answer": 1,
+   "why": "A rule made when calm beats a choice made when afraid."
+  }
+ ]
+}

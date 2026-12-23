@@ -49,7 +49,14 @@
   {
    "t": "think",
    "q": "Ringo fails 'stay' three times in a row at 10 seconds. What do you do?",
-   "a": "Go back to a length where he wins, then build up in smaller steps."
+   "options": [
+    "Go back to a shorter time they can manage, then build up",
+    "Repeat 10 seconds until it works",
+    "Move to 20 seconds so 10 feels easy",
+    "Stop teaching \"stay\" for good"
+   ],
+   "answer": 0,
+   "why": "Rebuild success in smaller steps."
   },
   {
    "t": "text",
@@ -94,10 +101,16 @@
    "why": "One change per step keeps it clear for the learner."
   },
   {
-   "type": "tf",
-   "q": "Longer sessions are always better for learning.",
-   "answer": false,
-   "why": "Short sessions keep focus. End on a good try."
+   "type": "mc",
+   "q": "What is a good way to end a training session?",
+   "options": [
+    "Keep it short and end on a success",
+    "Go on until the learner is tired out",
+    "End on the hardest step, even if they fail",
+    "Stop only after they make a mistake"
+   ],
+   "answer": 0,
+   "why": "Short sessions keep focus."
   },
   {
    "type": "mc",
@@ -113,16 +126,29 @@
    "review": "Part 6"
   },
   {
-   "type": "tf",
-   "q": "If the learner fails at a step, stay on it and repeat louder.",
-   "answer": false,
-   "why": "Go back a step, so they win again.",
-   "review": "Part 6"
+   "review": "Part 6",
+   "type": "mc",
+   "q": "The learner fails at a new step again and again. What should you do?",
+   "options": [
+    "Go back a step so they can win again",
+    "Stay on it and repeat louder",
+    "Skip to an even harder step",
+    "Punish each failed try"
+   ],
+   "answer": 0,
+   "why": "Success keeps the learner in the game."
   },
   {
-   "type": "recall",
-   "q": "Name three rules of shaping.",
-   "model": "Any three of: one thing at a time, small steps, stay until easy, go back if they fail, short sessions, end on a win."
+   "type": "mc",
+   "q": "Which plan follows the rules of shaping?",
+   "options": [
+    "Raise everything at once to save time",
+    "Change one thing at a time, in small steps",
+    "Keep going until they fail, then stop",
+    "Move on before the step is easy"
+   ],
+   "answer": 1,
+   "why": "Small steps, one thing at a time, and step back after failures."
   }
  ]
 }
