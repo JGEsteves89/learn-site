@@ -1,0 +1,70 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The **book's own worksheet**, plus The author's **own research program (MB-EAT)** that the book is built on. **The chapter text was not found.**"
+   ]
+  },
+  {
+   "title": "Worksheet columns",
+   "bullets": [
+    [
+     "Day and time",
+     "Situation",
+     "Feeling",
+     "Desire to eat, 1 to 10, and which food",
+     "What you ate, or did instead",
+     "Notes and surprises"
+    ]
+   ]
+  },
+  {
+   "title": "Also note",
+   "bullets": [
+    [
+     "Times you felt an emotion and did **not** want to eat",
+     "Mild stress too, not only big events"
+    ]
+   ]
+  },
+  {
+   "title": "From the program",
+   "bullets": [
+    [
+     "**Binge triggers meditation**",
+     "**Forgiveness** meditation: drop harsh self-judgement"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: fill in one row for today.",
+   "a": "Curiosity, not blame."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "What did you do instead of eating that worked?",
+    "Why forgiveness?"
+   ]
+  }
+ ],
+ "summary": [
+  "**Track** feeling and desire",
+  "**Forgive** and go on"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "The worksheet also asks you to record:",
+   "options": [
+    "Only binges",
+    "Emotions that did not lead to wanting food",
+    "Your weight"
+   ],
+   "answer": 1,
+   "why": "Those show what already works."
+  }
+ ]
+}

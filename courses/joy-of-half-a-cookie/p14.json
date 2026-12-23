@@ -1,0 +1,68 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The **book's Keep It Off Checklist**. The chapter text was not found."
+   ]
+  },
+  {
+   "title": "Do more (rate your week)",
+   "bullets": [
+    [
+     "Noticed real hunger",
+     "Stopped at comfortably full",
+     "Stopped when taste faded",
+     "Ate slowly",
+     "Skipped a food: \"I can have it another time\"",
+     "Savoured a meal"
+    ]
+   ]
+  },
+  {
+   "title": "Do less",
+   "bullets": [
+    [
+     "Overate when upset",
+     "Kept going because \"I already blew it\""
+    ]
+   ]
+  },
+  {
+   "title": "Program's last session",
+   "bullets": [
+    [
+     "Plan for **relapse**, keep practising, the tools are for life"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: score your last 7 days on these.",
+   "a": "Pick **one** to raise next week."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Which checklist line is easiest and hardest?"
+   ]
+  }
+ ],
+ "summary": [
+  "**Check weekly**",
+  "Long habits take **months**"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "\"I already blew it\" is something to do:",
+   "options": [
+    "More often",
+    "Daily",
+    "Less often"
+   ],
+   "answer": 2,
+   "why": "It is on the less-often list."
+  }
+ ]
+}

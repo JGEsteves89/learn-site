@@ -110,3 +110,11 @@ Rules (cognitive load theory and Mayer's multimedia principles):
 - Jane Street, socratic-tutor skill (ask first, strict checking, spaced review, skill levels). https://github.com/janestreet/agent_skills
 
 To save a question and answer for a course: see `QUESTIONS-GUIDE.md`.
+
+## Book courses: the real content first (Jose, 23 Dec 2026)
+
+- A book course is a **full course**: at least one part per chapter (or chapter group), never a single overview part.
+- First find what is really inside: contents page, publisher samples, worksheets, author material, long summaries. No pirated copies.
+- Each part says where it comes from. The course description says what was **not found**. Never fill a gap with a guess.
+- Every part ends with "Talk about it with another reader".
+- **Tell Jose** what was not found. If too little was found to make a real course, tell him before publishing.

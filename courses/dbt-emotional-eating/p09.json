@@ -1,0 +1,67 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The chapter list and exercise names from a **clinician training about this book**, and the book's **own worksheets**. The full chapter text was not read."
+   ]
+  },
+  {
+   "title": "Big idea",
+   "bullets": [
+    [
+     "You can **feel an urge without acting** on it",
+     "Urge surfing comes from DBT for substance problems"
+    ]
+   ]
+  },
+  {
+   "title": "Exercises",
+   "bullets": [
+    [
+     "Question: **can a binge be mindful?**",
+     "Mindful eating, real and imagined",
+     "Practise urge surfing",
+     "Plan how to use both to prevent a binge"
+    ]
+   ]
+  },
+  {
+   "title": "Urge surfing",
+   "bullets": [
+    [
+     "In DBT in general (not read in this book): you watch the urge like a wave that rises, peaks and falls, without fighting it or obeying it."
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: next urge, wait and watch it for 10 minutes.",
+   "a": "Where do you feel it in the body? Does it change?"
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Can you binge and be fully mindful? What did you find?",
+    "How long does your urge last?"
+   ]
+  }
+ ],
+ "summary": [
+  "Urges **do not have to be obeyed**",
+  "Eat with **attention**"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Urge surfing means:",
+   "options": [
+    "Noticing an urge without acting on it",
+    "Eating until it goes",
+    "Shouting at it"
+   ],
+   "answer": 0,
+   "why": "Watch it rise and fall."
+  }
+ ]
+}

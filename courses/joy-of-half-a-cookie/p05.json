@@ -1,0 +1,53 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The chapter title, plus The author's **own research program (MB-EAT)** that the book is built on. **The chapter text was not found.**"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Taste satiety",
+   "def": "The pleasure of a food **drops** as you keep eating it. Taste gets tired after a few bites."
+  },
+  {
+   "title": "So",
+   "bullets": [
+    [
+     "You can be **full and still not satisfied** if you did not taste it",
+     "Aim for **quality over quantity**",
+     "Why go on if you no longer enjoy it?"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: eat something you like and note the bite where pleasure drops.",
+   "a": "That is a natural stop point."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Have you ever finished something and not remembered tasting it?"
+   ]
+  }
+ ],
+ "summary": [
+  "Pleasure **drops** with more bites",
+  "Attention gives **satisfaction**"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Taste satiety is:",
+   "options": [
+    "A full stomach",
+    "Pleasure dropping as you keep eating",
+    "Liking salty food"
+   ],
+   "answer": 1,
+   "why": "It is about taste."
+  }
+ ]
+}

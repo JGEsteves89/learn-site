@@ -1,0 +1,69 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "An **NHS self-help workbook that is based on this book**. Not the book's own text. Details that are only in chapters 1 and 2 were not found."
+   ]
+  },
+  {
+   "t": "key",
+   "term": "A binge",
+   "def": "Two things together: an amount of food **clearly larger** than most people would eat in that time, **and** a feeling of **lost control**."
+  },
+  {
+   "title": "What goes with it",
+   "bullets": [
+    [
+     "It is very personal: what feels like a binge to one person may not to another",
+     "Often followed by **guilt and shame**",
+     "Purging (vomiting, laxatives) happens in some people, **not all**"
+    ]
+   ]
+  },
+  {
+   "title": "Weight is not the test",
+   "bullets": [
+    [
+     "People of any weight can have binge eating",
+     "Not everyone with extra weight binges"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Think of your last episode. Was it a large amount, a loss of control, or both?",
+   "a": "The definition needs **both**."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Is losing control or the amount the harder part?",
+    "Does the book's definition fit what people call \"a binge\" at home?"
+   ]
+  }
+ ],
+ "summary": [
+  "Binge = **large amount + lost control**",
+  "Weight does not decide it"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What two things make a binge?",
+   "options": [
+    "A large amount and loss of control",
+    "Sweet food and night time",
+    "Eating fast and alone"
+   ],
+   "answer": 0,
+   "why": "Both are needed."
+  },
+  {
+   "type": "tf",
+   "q": "Only people who are overweight binge.",
+   "answer": false,
+   "why": "People of any weight can."
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The chapter list and exercise names from a **clinician training about this book**"
+   ]
+  },
+  {
+   "title": "Two kinds of skills",
+   "bullets": [
+    [
+     "**Acceptance:** for example **half-smiling**",
+     "**Crisis survival:** get through without making it worse"
+    ]
+   ]
+  },
+  {
+   "title": "Crisis survival exercises",
+   "bullets": [
+    [
+     "**Distraction**",
+     "**Self-soothing**",
+     "**Pros and cons**",
+     "Make a card with the ones that work for you"
+    ]
+   ]
+  },
+  {
+   "title": "Half-smiling",
+   "bullets": [
+    [
+     "In DBT in general (not read in this book): relaxing the face into a very slight smile to make accepting a moment a little easier."
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: write your crisis card, 3 things.",
+   "a": "Put it where the binge usually starts."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Which crisis skill actually works at night?"
+   ]
+  }
+ ],
+ "summary": [
+  "**Distract, soothe, weigh pros and cons**",
+  "Keep a **card**"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "The aim of crisis skills is to:",
+   "options": [
+    "Get through without making it worse",
+    "Solve the whole problem",
+    "Feel nothing"
+   ],
+   "answer": 0,
+   "why": "Solving comes later."
+  }
+ ]
+}

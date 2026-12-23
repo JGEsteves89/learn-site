@@ -1,19 +1,100 @@
 {
  "id": "joy-of-half-a-cookie",
  "title": "The Joy of Half a Cookie",
- "description": "By Jean Kristeller (with Alisa Bowman). Book 3 of 3 on binge eating. Mindful eating: noticing hunger, taste and fullness. Based on the author's MB-EAT program. 2015.",
- "note": "This is for learning, not medical advice. Short key ideas in our own words: read the book for the full program. For help with binge eating, talk to a doctor or psychologist.",
+ "description": "By Jean Kristeller with Alisa Bowman. Mindful eating. How complete this is: the weakest of the three. Real book material was found only for chapter 2 (excerpt) and three worksheets. Other parts use the author's research program and interview, and say so. Not found: the text of chapters 1 and 3 to 14 (chapters 6, 12 and 14 are especially thin).",
+ "note": "This is for learning, not medical advice. Written in our own words from the sources below, not from the full book. For help with binge eating, talk to a doctor or psychologist.",
  "parts": [
   {
    "id": "p01",
    "title": "Why this book, and its key ideas",
    "goal": "The main ideas in a few minutes"
+  },
+  {
+   "id": "p02",
+   "title": "Chapter 1: an introduction to mindful eating",
+   "goal": "Where the idea comes from"
+  },
+  {
+   "id": "p03",
+   "title": "Chapter 2: the habit of mindful eating",
+   "goal": "Nine principles"
+  },
+  {
+   "id": "p04",
+   "title": "Chapter 3: what leads you to the first bite",
+   "goal": "Hunger or something else"
+  },
+  {
+   "id": "p05",
+   "title": "Chapter 4: full of food, empty of satisfaction",
+   "goal": "Why the next bite"
+  },
+  {
+   "id": "p06",
+   "title": "Chapter 5: outer wisdom",
+   "goal": "Knowledge that frees you"
+  },
+  {
+   "id": "p07",
+   "title": "Chapters 6 and 7: tools and mindfulness 101",
+   "goal": "How to practise"
+  },
+  {
+   "id": "p08",
+   "title": "Chapter 8: feeling true hunger",
+   "goal": "Physical or emotional"
+  },
+  {
+   "id": "p09",
+   "title": "Chapter 9: your inner gourmet",
+   "goal": "Taste like an expert"
+  },
+  {
+   "id": "p10",
+   "title": "Chapter 10: eating just the right amount",
+   "goal": "Fullness"
+  },
+  {
+   "id": "p11",
+   "title": "Chapter 11: calories without panic",
+   "goal": "The 500-calorie challenge"
+  },
+  {
+   "id": "p12",
+   "title": "Chapter 12: your power of choice",
+   "goal": "Little was found"
+  },
+  {
+   "id": "p13",
+   "title": "Chapter 13: emotional eating",
+   "goal": "Balance it"
+  },
+  {
+   "id": "p14",
+   "title": "Chapter 14: deepening the relationship",
+   "goal": "Keeping it"
   }
  ],
  "sources": [
   {
-   "title": "Goodreads: editions of the book",
-   "url": "https://www.goodreads.com/work/editions/44222783-the-joy-of-half-a-cookie-using-mindfulness-to-lose-weight-and-end-the-s"
+   "title": "Chapter list",
+   "url": "https://search.schlowlibrary.org/Record/381571/TOC"
+  },
+  {
+   "title": "Book excerpt: nine principles",
+   "url": "https://www.themindfulword.org/principles-mindful-eating/"
+  },
+  {
+   "title": "Author's site: book audio and worksheets",
+   "url": "https://www.mb-eat.com/"
+  },
+  {
+   "title": "Author's study with the program sessions",
+   "url": "https://www.mb-eat.com/wp-content/uploads/2018/08/kristeller-wolever-sheets-bed-in-mindfulness-2013.pdf"
+  },
+  {
+   "title": "Interview with the author",
+   "url": "https://www.kpbs.org/news/health/2015/12/30/the-joy-of-half-a-cookie-and-other-mindful-mantras-for-weight-loss"
   }
  ]
 }

@@ -1,0 +1,64 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "A published **case study of a patient working through this book**, step by step"
+   ]
+  },
+  {
+   "title": "The last step",
+   "bullets": [
+    [
+     "Take stock of your progress",
+     "Plan how to deal with **setbacks**"
+    ]
+   ]
+  },
+  {
+   "title": "Give it time",
+   "bullets": [
+    [
+     "The last steps can take **many months**",
+     "Keep using the parts that helped you most",
+     "Recovery often continues after the program ends"
+    ]
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Lapse",
+   "def": "A slip back. **Notice it early**, then restart records and regular eating."
+  },
+  {
+   "t": "think",
+   "q": "Exercise: write what you will do the day after a binge.",
+   "a": "A written plan beats deciding while upset."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "What is your early warning sign?",
+    "Which one habit would you never drop?"
+   ]
+  }
+ ],
+ "summary": [
+  "Plan for **setbacks**",
+  "Spot them **early**",
+  "Change takes **months**"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What should you do at a lapse?",
+   "options": [
+    "Give up",
+    "Hide it and diet hard",
+    "Notice it early and restart what helped"
+   ],
+   "answer": 2,
+   "why": "Monitoring and regular eating come back first."
+  }
+ ]
+}

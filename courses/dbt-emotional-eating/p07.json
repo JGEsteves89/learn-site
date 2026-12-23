@@ -1,0 +1,57 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The chapter list and exercise names from a **clinician training about this book**, and the book's **own worksheets**. The full chapter text was not read."
+   ]
+  },
+  {
+   "title": "Three \"how\" skills",
+   "bullets": [
+    [
+     "**Non-judgmental:** drop good/bad labels",
+     "**One thing at a time**",
+     "**Effective:** do what works, not what feels \"right\""
+    ]
+   ]
+  },
+  {
+   "title": "Exercises",
+   "bullets": [
+    [
+     "Watch judgements pass **like on a conveyor belt**",
+     "Practise for a week on a real situation"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: eat one thing while doing nothing else.",
+   "a": "Notice judgements and **let them go by**."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Which judgement about yourself comes up most?",
+    "When is being \"right\" not effective?"
+   ]
+  }
+ ],
+ "summary": [
+  "**No judging, one thing, what works**"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What does \"effective\" mean here?",
+   "options": [
+    "Winning the argument",
+    "Doing what works",
+    "Being strict"
+   ],
+   "answer": 1,
+   "why": "Aim at your goal."
+  }
+ ]
+}

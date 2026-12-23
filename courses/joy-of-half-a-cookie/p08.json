@@ -1,0 +1,50 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The chapter title, plus The author's **own research program (MB-EAT)** that the book is built on. **The chapter text was not found.**"
+   ]
+  },
+  {
+   "title": "Practice",
+   "bullets": [
+    [
+     "A **hunger meditation**",
+     "Compare **body** hunger with **emotion** hunger",
+     "Home practice: **eat when physically hungry**"
+    ]
+   ]
+  },
+  {
+   "title": "Note",
+   "bullets": [
+    [
+     "You can be stressed **and** hungry at the same time. Both are real"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: check your hunger 3 times today.",
+   "a": "Morning, afternoon, evening."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Where in your body do you feel true hunger?"
+   ]
+  }
+ ],
+ "summary": [
+  "Learn **your** hunger signal"
+ ],
+ "test": [
+  {
+   "type": "tf",
+   "q": "Stress and real hunger can happen together.",
+   "answer": true,
+   "why": "The author's worksheet says they do."
+  }
+ ]
+}

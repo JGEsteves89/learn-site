@@ -1,0 +1,56 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The author's **own research program (MB-EAT)** that the book is built on. **The chapter text was not found.** Chapter 6's tools were **not found**."
+   ]
+  },
+  {
+   "title": "In the author's program",
+   "bullets": [
+    [
+     "**Meditation**, about 20 minutes with audio",
+     "The **raisin exercise**: eat one raisin with full attention",
+     "A **mini-meditation** before meals",
+     "One meal or snack a day eaten mindfully, then more"
+    ]
+   ]
+  },
+  {
+   "title": "Free book audio",
+   "bullets": [
+    [
+     "The author's site mb-eat.com has short meditations for the book"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: pause for three breaths before your next meal.",
+   "a": "Small and often beats long and rare."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Did meditation matter, or only the eating exercises?"
+   ]
+  }
+ ],
+ "summary": [
+  "**Meditate**, then bring it to **meals**"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What food starts the program's first exercise?",
+   "options": [
+    "A pizza",
+    "A raisin",
+    "A salad"
+   ],
+   "answer": 1,
+   "why": "Slow, full attention."
+  }
+ ]
+}

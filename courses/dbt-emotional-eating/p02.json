@@ -1,0 +1,88 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The **publisher's free copy of chapter 1**, read in full"
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "The binge model (A to E)",
+   "items": [
+    "A: something happens",
+    "B: a feeling you cannot handle",
+    "C: you try to escape it",
+    "D: binge",
+    "E: short relief, then shame"
+   ],
+   "caption": "The shame can be the next A."
+  },
+  {
+   "title": "Why it repeats",
+   "bullets": [
+    [
+     "Bingeing **numbs** feelings for a short time",
+     "It works only **sometimes**, and that keeps you trying",
+     "A learned habit **can be unlearned**"
+    ]
+   ]
+  },
+  {
+   "title": "Biosocial theory",
+   "bullets": [
+    [
+     "Some people feel emotions **more strongly, faster and longer**",
+     "Some brains react more to food (**hedonic eating**: wanting without hunger)",
+     "An **invalidating environment** (your feelings are brushed off) means you never learn to handle them"
+    ]
+   ]
+  },
+  {
+   "title": "Three example people",
+   "bullets": [
+    [
+     "Angela: angry at her boss, then fast food, then cake",
+     "John: restless on the sofa, then ice cream",
+     "Leticia: broke her diet at a family meal: \"I already blew it\""
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: fill in A to E for your last episode.",
+   "a": "The book also asks you to **rate 1 to 10** how well the model fits you."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Which of the three people is closest to you?",
+    "Is the problem the feeling, or what we do with it? The authors say: what we do."
+   ]
+  }
+ ],
+ "summary": [
+  "The feeling is not the problem, the **way of coping** is",
+  "Relief is **short**, shame is **long**",
+  "Sensitivity + surroundings"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "In the model, what happens right after the feeling you cannot handle?",
+   "options": [
+    "You sleep",
+    "You try to escape or avoid it",
+    "You weigh yourself"
+   ],
+   "answer": 1,
+   "why": "That leads to the binge."
+  },
+  {
+   "type": "tf",
+   "q": "Strong desire for food can be the emotion that starts it.",
+   "answer": true,
+   "why": "Leticia's story shows this."
+  }
+ ]
+}

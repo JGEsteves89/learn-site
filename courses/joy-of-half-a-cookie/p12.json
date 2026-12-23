@@ -1,0 +1,47 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The chapter title and the author's website. **The chapter content was not found.**"
+   ]
+  },
+  {
+   "title": "What the site says about choosing",
+   "bullets": [
+    [
+     "Choose for **satisfaction and health**",
+     "Drop the **food police**, use gentle self-acceptance",
+     "Some foods or places call you more loudly than others: notice it"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: at your next meal, say why you chose it.",
+   "a": "A choice, not an autopilot."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "What does chapter 12 add about choice? Ask the other reader."
+   ]
+  }
+ ],
+ "summary": [
+  "Choose **on purpose**"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Was the chapter 12 text found?",
+   "options": [
+    "Yes, all of it",
+    "It does not exist",
+    "No, only its title and general ideas"
+   ],
+   "answer": 2,
+   "why": "Do not trust more than that."
+  }
+ ]
+}

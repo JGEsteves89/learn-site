@@ -1,0 +1,67 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "A published **case study of a patient working through this book**, step by step, and the author's website. **Their detailed exercises were not found.**"
+   ]
+  },
+  {
+   "title": "Why they exist",
+   "bullets": [
+    [
+     "They treat two things that can **keep binges going**",
+     "Not everyone needs both"
+    ]
+   ]
+  },
+  {
+   "title": "Dieting",
+   "bullets": [
+    [
+     "About strict dieting and food rules",
+     "In the case study, weight loss came **after** a period without binges, with a doctor's support, and a diet that is not too strict"
+    ]
+   ]
+  },
+  {
+   "title": "Body Image",
+   "bullets": [
+    [
+     "About judging yourself mainly by **shape and weight**",
+     "The book's index mentions **shape checking** and **shape avoiding**",
+     "The 2nd edition has a newer, fuller version"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Which food rule do you break most often?",
+   "a": "Strict rules that break are a common start of a binge."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "What does the book say about food you \"must never eat\"?",
+    "Which body image exercise helped?"
+   ]
+  }
+ ],
+ "summary": [
+  "Binges **first**, weight loss later",
+  "Shape and weight worries can **keep it going**"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "In the case study, when did dieting come?",
+   "options": [
+    "On day one",
+    "After binges had stopped for a while, with support",
+    "Instead of regular eating"
+   ],
+   "answer": 1,
+   "why": "To lower the risk of relapse."
+  }
+ ]
+}

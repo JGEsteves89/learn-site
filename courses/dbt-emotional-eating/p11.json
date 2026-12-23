@@ -1,0 +1,60 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The chapter list and exercise names from a **clinician training about this book**, and the book's **own worksheets**. The full chapter text was not read."
+   ]
+  },
+  {
+   "title": "Six areas",
+   "bullets": [
+    [
+     "Treat **illness**",
+     "**Balanced eating**",
+     "Avoid mood-changing substances",
+     "Balanced **sleep**",
+     "**Exercise**",
+     "**Mastery:** do things that make you feel capable"
+    ]
+   ]
+  },
+  {
+   "title": "Important warning in this chapter",
+   "bullets": [
+    [
+     "**Hard dieting and focus on weight loss** at this stage works against the first goal: stopping binge eating"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: pick the weakest of the six and write one plan.",
+   "a": "Track the days you did it."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Do you agree weight loss should wait?",
+    "Which of the six affects your eating most?"
+   ]
+  }
+ ],
+ "summary": [
+  "Tired, ill or hungry means **more binge risk**",
+  "**Stop binges before** chasing weight"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "At this stage, strict dieting:",
+   "options": [
+    "Is required",
+    "Has no effect",
+    "Gets in the way of stopping binges"
+   ],
+   "answer": 2,
+   "why": "The goals conflict."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The chapter list and exercise names from a **clinician training about this book**, and the book's **own worksheets**. The full chapter text was not read."
+   ]
+  },
+  {
+   "title": "Steps",
+   "bullets": [
+    [
+     "Plan **pleasant activities** every week",
+     "Set **long-term goals** linked to what you care about",
+     "Look after **relationships**",
+     "**Avoid avoiding:** face what you put off"
+    ]
+   ]
+  },
+  {
+   "title": "Enjoy it",
+   "bullets": [
+    [
+     "Notice when **guilt, worry or self-criticism** cut a good moment",
+     "Bring attention back to the good moment"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: plan one pleasant thing for this week that is not food.",
+   "a": "Then give it your full attention."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "How has binge eating affected your relationships?",
+    "What did you stop doing because of it?"
+   ]
+  }
+ ],
+ "summary": [
+  "**Plan** good moments",
+  "**Stay** in them",
+  "Do not avoid"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "\"Avoid avoiding\" means:",
+   "options": [
+    "Stay away from people",
+    "Face what you have been putting off",
+    "Skip meals"
+   ],
+   "answer": 1,
+   "why": "Avoided things pile up."
+  }
+ ]
+}

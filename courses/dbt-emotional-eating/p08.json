@@ -1,0 +1,58 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The chapter list and exercise names from a **clinician training about this book**"
+   ]
+  },
+  {
+   "title": "Halfway review",
+   "bullets": [
+    [
+     "Are you reading, doing homework, practising skills?",
+     "**Plot your binges over time:** up, down or same?",
+     "Use more of what already works"
+    ]
+   ]
+  },
+  {
+   "title": "Look at triggers",
+   "bullets": [
+    [
+     "Which prompting events are most common?",
+     "Which can you **control or avoid**?",
+     "Which can you not, and need a skill for?"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: draw your binge count for the last weeks.",
+   "a": "A trend is more useful than one bad day."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "What got in the way of using the program?"
+   ]
+  }
+ ],
+ "summary": [
+  "**Measure** the trend",
+  "Separate triggers you **can** and **cannot** control"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "If a trigger cannot be controlled, you need:",
+   "options": [
+    "A skill to handle it",
+    "To give up",
+    "To ignore it"
+   ],
+   "answer": 0,
+   "why": "That is what later chapters add."
+  }
+ ]
+}

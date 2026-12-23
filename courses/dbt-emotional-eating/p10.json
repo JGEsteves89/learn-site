@@ -1,0 +1,61 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The chapter list and exercise names from a **clinician training about this book**, and the book's **own worksheets**. The full chapter text was not read."
+   ]
+  },
+  {
+   "title": "Start of the emotion module",
+   "bullets": [
+    [
+     "Become more aware of what you feel",
+     "**Accept** it instead of pushing it away"
+    ]
+   ]
+  },
+  {
+   "title": "Exercises",
+   "bullets": [
+    [
+     "Be mindful of the feeling you have now",
+     "Name the feeling you find **hardest to accept**",
+     "**Radical acceptance**, first imagined, then on a real situation"
+    ]
+   ]
+  },
+  {
+   "title": "Radical acceptance",
+   "bullets": [
+    [
+     "In DBT in general (not read in this book): accepting that something is as it is right now. It does not mean you like it or approve of it."
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: name your feeling right now in one word.",
+   "a": "Naming is the start of handling it."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Which emotion is hardest for you to accept?",
+    "Is acceptance the same as resignation?"
+   ]
+  }
+ ],
+ "summary": [
+  "**Name** the feeling",
+  "**Accept** before you change"
+ ],
+ "test": [
+  {
+   "type": "tf",
+   "q": "Radical acceptance means you approve of what happened.",
+   "answer": false,
+   "why": "It means stopping the fight with reality."
+  }
+ ]
+}

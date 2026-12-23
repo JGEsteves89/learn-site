@@ -1,0 +1,81 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "An **excerpt of the book itself** (chapter 2)"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Mindful eating",
+   "def": "The **middle way** between mindless eating and strict, restricted eating."
+  },
+  {
+   "title": "Principles 1 to 3",
+   "bullets": [
+    [
+     "**Only you** know what your mind and body need",
+     "Use thoughts and feelings to **inform, not punish** yourself",
+     "**No bad foods**: nothing is completely off limits (unless it must be, for you)"
+    ]
+   ]
+  },
+  {
+   "title": "Principles 4 to 6",
+   "bullets": [
+    [
+     "**Calories do count**, like price tags in a budget",
+     "**Inner and outer wisdom** work together",
+     "**Willpower and guilt** lead to struggle; use curiosity instead"
+    ]
+   ]
+  },
+  {
+   "title": "Principles 7 to 9",
+   "bullets": [
+    [
+     "You will always have a **relationship with food**",
+     "**Joy** can be found in every bite",
+     "Your life is about **much more** than eating"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Which principle is hardest for you to believe?",
+   "a": "Start by **noticing**, not fixing."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "\"No bad foods\": helpful or risky?",
+    "What is the difference between inner and outer wisdom?"
+   ]
+  }
+ ],
+ "summary": [
+  "**Inner** wisdom: hunger, taste, fullness",
+  "**Outer** wisdom: food facts",
+  "**No guilt**, no forbidden food"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Mindful eating is the middle way between:",
+   "options": [
+    "Fast and slow food",
+    "Meat and vegetables",
+    "Mindless eating and restricted eating"
+   ],
+   "answer": 2,
+   "why": "That is how the book puts it."
+  },
+  {
+   "type": "tf",
+   "q": "The book says calories do not matter.",
+   "answer": false,
+   "why": "Calories count, without fear."
+  }
+ ]
+}

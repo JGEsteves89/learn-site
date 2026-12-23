@@ -1,0 +1,53 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The chapter title, plus The author's **own research program (MB-EAT)** that the book is built on. **The chapter text was not found.**"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Two kinds of fullness",
+   "def": "**Stomach fullness** is felt during the meal. **Body satiety** (enough nutrients) arrives later, so it is a poor stop signal."
+  },
+  {
+   "title": "Practice",
+   "bullets": [
+    [
+     "A **fullness meditation**",
+     "Stop when **moderately** full",
+     "Try it even at a **buffet**",
+     "\"Enough\" changes: less before exercise, more at a celebration"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: halfway through a meal, pause and rate fullness.",
+   "a": "Then decide."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Is leaving food hard for you? Why?"
+   ]
+  }
+ ],
+ "summary": [
+  "Stop at **moderately** full"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Which signal comes too late to stop a meal?",
+   "options": [
+    "Stomach fullness",
+    "Body satiety",
+    "Taste"
+   ],
+   "answer": 1,
+   "why": "Digestion takes time."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The chapter list and exercise names from a **clinician training about this book**, and the book's **own worksheets**. The full chapter text was not read."
+   ]
+  },
+  {
+   "title": "A binge is a chain",
+   "bullets": [
+    [
+     "**Vulnerability:** illness, bad sleep, strong feelings, stress",
+     "**Prompting event**",
+     "**Links:** actions, body feelings, thoughts, events, emotions",
+     "**Binge**",
+     "**Consequences**, now and later"
+    ]
+   ]
+  },
+  {
+   "title": "Then work on it",
+   "bullets": [
+    [
+     "Mark the **key link**",
+     "Write a **skill** you could use at each link",
+     "Plan how to repair harm and do it differently"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: do two chain analyses this week.",
+   "a": "Use many small links. \"I was sad, so I ate\" is **too short**."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Where is the easiest link to break?",
+    "What is the difference between a feeling and a thought in your chain?"
+   ]
+  }
+ ],
+ "summary": [
+  "Study the binge **link by link**",
+  "Put a **skill** at the weak link"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What makes a poor chain analysis?",
+   "options": [
+    "Too much detail",
+    "Too few links and no feelings",
+    "Writing it soon after"
+   ],
+   "answer": 1,
+   "why": "Detail shows where to act."
+  }
+ ]
+}

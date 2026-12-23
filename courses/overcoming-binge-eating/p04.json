@@ -1,0 +1,87 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "An **NHS self-help workbook that is based on this book**. Not the book's own text. The exact argument of chapter 6 was not read."
+   ]
+  },
+  {
+   "title": "No single cause",
+   "bullets": [
+    [
+     "Usually a mix of **physical, psychological and social** things",
+     "Not every dieter binges, and not every binge follows a diet"
+    ]
+   ]
+  },
+  {
+   "title": "Common roads into it",
+   "bullets": [
+    [
+     "Dieting, then losing control",
+     "Weight problem as a child, then dieting",
+     "Overeating as a child, then dieting",
+     "Painful feelings, with little or no dieting"
+    ]
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "What keeps it going",
+   "items": [
+    "Judging yourself by shape and weight",
+    "Strict dieting",
+    "Binge",
+    "Guilt and shame",
+    "Stricter rules"
+   ],
+   "caption": "Hard moods and events also feed straight into the binge."
+  },
+  {
+   "title": "Things that make it more likely",
+   "bullets": [
+    [
+     "All-or-nothing thinking and perfectionism",
+     "Low self-esteem, acting on impulse",
+     "Critical comments about weight, hard life events"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Which road sounds most like you, or is yours different?",
+   "a": "The workbook asks you to **draw your own path**."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Do you think dieting causes binges, or binges cause dieting?",
+    "Which matters more: how it started, or what keeps it going now?"
+   ]
+  }
+ ],
+ "summary": [
+  "Many causes, **no single one**",
+  "Strict rules and hard moods **keep it going**"
+ ],
+ "test": [
+  {
+   "type": "tf",
+   "q": "Every binge problem starts with a diet.",
+   "answer": false,
+   "why": "One road goes from painful feelings with little dieting."
+  },
+  {
+   "type": "mc",
+   "q": "Which thinking style feeds binges?",
+   "options": [
+    "Curiosity",
+    "Patience",
+    "All or nothing"
+   ],
+   "answer": 2,
+   "why": "One slip feels like total failure."
+  }
+ ]
+}

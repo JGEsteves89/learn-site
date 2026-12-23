@@ -24,7 +24,7 @@
   {
    "t": "key",
    "term": "Regular eating",
-   "def": "**3 meals and 2 or 3 planned snacks** a day, usually no more than about 4 hours apart. This comes before trying to lose weight."
+   "def": "**3 meals and 2 or 3 planned snacks** a day, planned ahead. This comes before trying to lose weight."
   },
   {
    "title": "The steps, one at a time",
@@ -64,7 +64,7 @@
    "type": "tf",
    "q": "Regular eating means leaving as long as you can between meals.",
    "answer": false,
-   "why": "It means planned meals and snacks, usually no more than about 4 hours apart."
+   "why": "It means planned meals and snacks, planned ahead."
   },
   {
    "type": "mc",

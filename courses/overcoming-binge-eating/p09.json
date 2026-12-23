@@ -1,0 +1,70 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "A published **case study of a patient working through this book**, step by step. **The book's exact problem-solving steps were not found**, so they are not listed here."
+   ]
+  },
+  {
+   "title": "Why this step",
+   "bullets": [
+    [
+     "Many binges start with an **unpleasant event**, like an argument",
+     "If you solve problems early, fewer of them end in food"
+    ]
+   ]
+  },
+  {
+   "title": "How to train it",
+   "bullets": [
+    [
+     "Practise on real problems, again and again",
+     "Afterwards, ask: **did my solution work?**",
+     "Aim to act **before** the problem grows"
+    ]
+   ]
+  },
+  {
+   "title": "A tool from the workbook: binge analysis",
+   "bullets": [
+    [
+     "Broke a food rule?",
+     "Lowered control (for example alcohol)?",
+     "Under-ate that day?",
+     "A bad event or mood?",
+     "Then: **what did I learn?**"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: do a binge analysis of your last episode.",
+   "a": "Look for the **first** thing that went wrong, not the last."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "What are the book's problem-solving steps? Ask the other reader.",
+    "What is your most common trigger event?"
+   ]
+  }
+ ],
+ "summary": [
+  "Events and moods can **set off** binges",
+  "**Practise** solving, then check the result"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Which is one of the four triggers in the binge analysis?",
+   "options": [
+    "Drinking water",
+    "Sleeping well",
+    "Under-eating that day"
+   ],
+   "answer": 2,
+   "why": "Skipped meals are a classic trigger."
+  }
+ ]
+}

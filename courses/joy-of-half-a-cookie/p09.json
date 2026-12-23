@@ -1,0 +1,57 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The chapter title, the author's website, plus The author's **own research program (MB-EAT)** that the book is built on. **The chapter text was not found.**"
+   ]
+  },
+  {
+   "title": "Inner gourmet",
+   "bullets": [
+    [
+     "Really **tasting** food, bite by bite",
+     "Notice flavour changing",
+     "Small **very good** chocolate may satisfy more than a big ordinary bar"
+    ]
+   ]
+  },
+  {
+   "title": "Practice",
+   "bullets": [
+    [
+     "A **taste satisfaction meditation**",
+     "Note enjoyment at meals",
+     "You may keep eating past the best point if that is your whole lunch. That is fine"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: compare bite 1 and bite 5.",
+   "a": "Choose what you **really** like."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Which food did you find you do not actually like much?"
+   ]
+  }
+ ],
+ "summary": [
+  "Choose **quality**, taste it"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "The inner gourmet helps you:",
+   "options": [
+    "Cook better",
+    "Eat faster",
+    "Enjoy food and notice when enjoyment fades"
+   ],
+   "answer": 2,
+   "why": "Taste guides amount."
+  }
+ ]
+}

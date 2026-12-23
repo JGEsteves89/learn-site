@@ -1,0 +1,96 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "A published **case study of a patient working through this book**, step by step. The questions about motivation come from the NHS workbook."
+   ]
+  },
+  {
+   "title": "Before you start",
+   "bullets": [
+    [
+     "The reader is asked to read **Part I** (the facts) first",
+     "Then \"Getting Ready\", then Step 1"
+    ]
+   ]
+  },
+  {
+   "title": "Step 1 has two jobs",
+   "bullets": [
+    [
+     "**Self-monitoring:** write what you eat and drink, and mark binges, as it happens",
+     "**Weekly weighing:** once a week, not every day"
+    ],
+    "Writing may make you think more about food at first. The workbook says this passes."
+   ]
+  },
+  {
+   "title": "What to write",
+   "bullets": [
+    [
+     "Time",
+     "Food and drink",
+     "Place",
+     "Context: what was happening, how you felt"
+    ]
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Review session",
+   "def": "At least **once a week** you sit down, read your records, look for patterns and decide if you are ready for the next step."
+  },
+  {
+   "title": "Pros and cons (workbook)",
+   "bullets": [
+    [
+     "Advantages of stopping",
+     "Disadvantages of stopping",
+     "Same two for **not** stopping"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: write down today's eating, with place and feeling.",
+   "a": "Do it **at the moment**, not from memory at night."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Did writing everything down help you or annoy you?",
+    "Why weekly weighing and not daily?"
+   ]
+  }
+ ],
+ "summary": [
+  "**Write it down** as it happens",
+  "Weigh **once a week**",
+  "**Review** every week"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "How often is weighing?",
+   "options": [
+    "Once a week",
+    "After every meal",
+    "Never"
+   ],
+   "answer": 0,
+   "why": "Weekly weighing is part of Step 1."
+  },
+  {
+   "type": "mc",
+   "q": "When should you write your records?",
+   "options": [
+    "Once a month",
+    "At the time you eat",
+    "Only after good days"
+   ],
+   "answer": 1,
+   "why": "Memory changes the story."
+  }
+ ]
+}

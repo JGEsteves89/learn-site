@@ -1,0 +1,49 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "Search results about the book. **The content of these two chapters was not found.** Ask the other reader."
+   ]
+  },
+  {
+   "title": "What we do know",
+   "bullets": [
+    [
+     "Chapter 7 discusses the idea that binge eating is an **addiction**, like alcohol",
+     "**Fairburn's conclusion was not found**, so we do not guess it",
+     "Chapter 8 is about treatments. UK health guidance (NICE, not the book) starts with **guided self-help**: a book like this plus short support visits"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Do you feel food works like an addiction for you?",
+   "a": "Note your answer, then check **chapter 7** in the book."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "What does Fairburn say: is binge eating an addiction? Why?",
+    "Which treatments does chapter 8 rate highest?"
+   ]
+  }
+ ],
+ "summary": [
+  "Chapter 7 and 8 content: **not found**",
+  "Guided self-help is a common **first step**"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What did we find about Fairburn's view on addiction?",
+   "options": [
+    "He says it is exactly like alcohol",
+    "He never mentions it",
+    "His conclusion was not found"
+   ],
+   "answer": 2,
+   "why": "The chapter exists, its conclusion was not readable."
+  }
+ ]
+}

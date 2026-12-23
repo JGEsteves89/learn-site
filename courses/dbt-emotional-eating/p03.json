@@ -1,0 +1,71 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The chapter list and exercise names from a **clinician training about this book**"
+   ]
+  },
+  {
+   "title": "Goal of the chapter",
+   "bullets": [
+    [
+     "Commit to **using the book** and to **stopping binge eating**"
+    ]
+   ]
+  },
+  {
+   "title": "Exercises",
+   "bullets": [
+    [
+     "What have you tried before, and why did it not last?",
+     "What helped, even for a while?",
+     "**Advantages and disadvantages** of binge eating",
+     "Pick your **5 most important values**",
+     "What would life be without binge eating?",
+     "**Write** your commitment"
+    ]
+   ]
+  },
+  {
+   "title": "Cards to carry",
+   "bullets": [
+    [
+     "Pros and cons card",
+     "Commitment card",
+     "Motivation card, and practise using them"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: which value does binge eating work against?",
+   "a": "Your values are your **reason** on hard days."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "What is one honest advantage of bingeing?",
+    "Which five values did you pick?"
+   ]
+  }
+ ],
+ "summary": [
+  "Look at **both sides** honestly",
+  "Link stopping to your **values**",
+  "Keep **cards** with you"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What goes on the cards?",
+   "options": [
+    "Your reasons and commitment",
+    "A calorie list",
+    "Your weight history"
+   ],
+   "answer": 0,
+   "why": "They are used in hard moments."
+  }
+ ]
+}

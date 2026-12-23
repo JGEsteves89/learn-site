@@ -1,0 +1,65 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "A published **case study of a patient working through this book**, step by step, and the NHS workbook's list"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Urges pass",
+   "def": "An urge to eat can be strong, but it **passes** if you wait it out."
+  },
+  {
+   "title": "Do something else",
+   "bullets": [
+    [
+     "Call or talk to someone",
+     "Go for a walk, or leave the house",
+     "Leave the kitchen",
+     "A hobby, music, puzzle, a shower or other soothing thing",
+     "Write down the urge instead of eating"
+    ]
+   ]
+  },
+  {
+   "title": "Also in this step",
+   "bullets": [
+    [
+     "How to understand normal **weight ups and downs**",
+     "How to read your weekly weight pattern"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: write your own list of 5 activities.",
+   "a": "Choose ones you can **really do at night**, and keep the list where you can see it."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Which alternative actually works, and which only sounds good?",
+    "What did your list look like?"
+   ]
+  }
+ ],
+ "summary": [
+  "Have a **ready list**",
+  "Urges **rise and pass**"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What is the list of alternatives for?",
+   "options": [
+    "Getting through an urge until it passes",
+    "Burning calories",
+    "Replacing meals"
+   ],
+   "answer": 0,
+   "why": "Meals stay as planned."
+  }
+ ]
+}

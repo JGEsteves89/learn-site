@@ -1,0 +1,67 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The chapter list and exercise names from a **clinician training about this book**, and the book's **own worksheets**. The full chapter text was not read."
+   ]
+  },
+  {
+   "title": "Review",
+   "bullets": [
+    [
+     "Which skills help most, and which to use more",
+     "Plot binges again since chapter 7",
+     "What you learned about triggers and links"
+    ]
+   ]
+  },
+  {
+   "title": "Cope ahead",
+   "bullets": [
+    [
+     "Plan for **high-risk situations** before they happen",
+     "Write what you will do if bingeing **comes back or gets worse**",
+     "Name what still blocks the life you want"
+    ]
+   ]
+  },
+  {
+   "title": "Not covered",
+   "bullets": [
+    [
+     "The book's appendix on the research was **not found**"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: imagine your riskiest evening, step by step, using a skill.",
+   "a": "That is **coping ahead**."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "What is your plan for a relapse?",
+    "What would you tell someone starting the book?"
+   ]
+  }
+ ],
+ "summary": [
+  "**Rehearse** hard moments",
+  "A lapse needs a **plan**, not shame"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Coping ahead means:",
+   "options": [
+    "Eating early",
+    "Ignoring risk",
+    "Planning a hard situation before it happens"
+   ],
+   "answer": 2,
+   "why": "Practise it in your head."
+  }
+ ]
+}

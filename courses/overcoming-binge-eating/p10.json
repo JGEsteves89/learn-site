@@ -1,0 +1,58 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "A published **case study of a patient working through this book**, step by step"
+   ]
+  },
+  {
+   "title": "Look back honestly",
+   "bullets": [
+    [
+     "What has changed in your eating?",
+     "What else got better?",
+     "What is **blocking** you?"
+    ]
+   ]
+  },
+  {
+   "title": "Then",
+   "bullets": [
+    [
+     "Re-read earlier parts",
+     "Keep practising regular eating and problem solving",
+     "Decide if the **Dieting** or **Body Image** module applies to you"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: name one thing that works and one that blocks you.",
+   "a": "If a step is not working, **stay on it** longer before adding more."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "How do you know when to move on?"
+   ]
+  }
+ ],
+ "summary": [
+  "**Review** before adding more",
+  "Choose the extra module **you need**"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What is Step 5 for?",
+   "options": [
+    "Starting a diet",
+    "Stopping the records",
+    "Reviewing progress and barriers"
+   ],
+   "answer": 2,
+   "why": "It is a check point."
+  }
+ ]
+}

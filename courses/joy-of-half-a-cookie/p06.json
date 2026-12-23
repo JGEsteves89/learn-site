@@ -1,0 +1,56 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The chapter title, the chapter 2 excerpt, and the author's website. The chapter text was not found."
+   ]
+  },
+  {
+   "title": "Outer wisdom",
+   "bullets": [
+    [
+     "Knowing the **energy and nutrition** in the foods **you** eat",
+     "Your own needs and health"
+    ]
+   ]
+  },
+  {
+   "title": "Attitude",
+   "bullets": [
+    [
+     "**Curiosity**, not fear",
+     "Some \"fattening\" foods are fine in small amounts",
+     "Some \"healthy\" ones add up fast, like granola or trail mix"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: look up one food you eat often.",
+   "a": "Were you surprised?"
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Does counting help you or trigger you?"
+   ]
+  }
+ ],
+ "summary": [
+  "Learn **your** foods, without the **food police**"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Outer wisdom is:",
+   "options": [
+    "Guessing hunger",
+    "Meditation only",
+    "Nutrition and energy knowledge"
+   ],
+   "answer": 2,
+   "why": "It works with inner wisdom."
+  }
+ ]
+}

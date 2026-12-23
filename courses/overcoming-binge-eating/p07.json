@@ -1,0 +1,79 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "A published **case study of a patient working through this book**, step by step, and the NHS workbook"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Regular eating",
+   "def": "**3 meals and 2 or 3 snacks**, planned ahead."
+  },
+  {
+   "title": "Why it works",
+   "bullets": [
+    [
+     "You do not get **over-hungry**",
+     "It stops grazing and picking",
+     "It gives the day a shape and steadies energy and mood"
+    ]
+   ]
+  },
+  {
+   "title": "How the patient did it",
+   "bullets": [
+    [
+     "Planned **the evening before** when to eat",
+     "Set a phone reminder",
+     "After a binge, **still ate the next planned snack**"
+    ]
+   ]
+  },
+  {
+   "title": "Also in this step",
+   "bullets": [
+    [
+     "Advice on stopping vomiting and laxative use, for those who do that"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: write tomorrow's eating times now.",
+   "a": "Plan **times** first. Do not skip the next one after a slip."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "What happens to your evening when you skip lunch?",
+    "Is it hard to eat the next snack after a binge? Why does the program ask it?"
+   ]
+  }
+ ],
+ "summary": [
+  "**3 meals + 2 or 3 snacks**",
+  "Plan the **day before**",
+  "After a slip, **go back to the plan**"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "After a binge, what should you do?",
+   "options": [
+    "Skip food until tomorrow",
+    "Eat the next planned meal or snack",
+    "Start a strict diet"
+   ],
+   "answer": 1,
+   "why": "Skipping sets up the next binge."
+  },
+  {
+   "type": "tf",
+   "q": "Regular eating is mainly about eating less.",
+   "answer": false,
+   "why": "It is about planned times, so hunger does not build up."
+  }
+ ]
+}

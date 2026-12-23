@@ -1,0 +1,67 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The **book's own worksheet** and an **author interview**"
+   ]
+  },
+  {
+   "title": "The challenge",
+   "bullets": [
+    [
+     "Find about **500 calories a day** of food you will not miss much",
+     "Pick one food per meal to cut or skip",
+     "Note how hard it was, 1 to 7",
+     "Try one to two weeks before keeping it"
+    ]
+   ]
+  },
+  {
+   "title": "Cut \"mindless calories\"",
+   "bullets": [
+    [
+     "No automatic second helping",
+     "Stop cleaning the plate when full",
+     "Swap for something you enjoy that has fewer"
+    ]
+   ]
+  },
+  {
+   "title": "Care",
+   "bullets": [
+    [
+     "With binge eating, work on the binges first and check any cut with a doctor"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: which food would you hardly miss?",
+   "a": "Start there."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Is 500 a day too much for someone who binges?"
+   ]
+  }
+ ],
+ "summary": [
+  "Cut what you **will not miss**",
+  "**Test**, do not force"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "The challenge is mainly about cutting:",
+   "options": [
+    "Whole meals",
+    "Calories you hardly notice or enjoy",
+    "All sweets"
+   ],
+   "answer": 1,
+   "why": "Sustainable, not strict."
+  }
+ ]
+}

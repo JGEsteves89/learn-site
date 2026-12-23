@@ -1,0 +1,58 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The chapter title, plus The author's **own research program (MB-EAT)** that the book is built on. **The chapter text was not found.**"
+   ]
+  },
+  {
+   "title": "Why do you start?",
+   "bullets": [
+    [
+     "Physical hunger",
+     "A strong emotion",
+     "A thought",
+     "Social pressure, or food just being there"
+    ]
+   ]
+  },
+  {
+   "title": "Ask first",
+   "bullets": [
+    [
+     "Am I **physically** hungry?",
+     "How strong is it?",
+     "How do I know?"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: before eating, rate your hunger 1 to 10.",
+   "a": "Also name any other reason."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "What usually starts your eating when you are not hungry?"
+   ]
+  }
+ ],
+ "summary": [
+  "Many things start eating, **not only hunger**"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Which is a non-hunger trigger?",
+   "options": [
+    "An empty stomach",
+    "Food simply being there",
+    "Low energy after sport"
+   ],
+   "answer": 1,
+   "why": "Notice the difference."
+  }
+ ]
+}

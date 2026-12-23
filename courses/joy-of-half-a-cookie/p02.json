@@ -1,0 +1,65 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "An **interview with the author** about the book. The chapter text was not found."
+   ]
+  },
+  {
+   "title": "Her own story",
+   "bullets": [
+    [
+     "She was caught in **under-eating by day, over-eating at night**",
+     "Allowing herself favourite foods and really tasting them helped her notice hunger, fullness and enjoyment"
+    ]
+   ]
+  },
+  {
+   "title": "The program",
+   "bullets": [
+    [
+     "**MB-EAT**: meditation + mindful eating + healthy eating choices",
+     "Tested in studies: less binge eating and more sense of control",
+     "The book turns the group program into a **do-it-yourself** plan"
+    ]
+   ]
+  },
+  {
+   "title": "Honest limit",
+   "bullets": [
+    [
+     "In her own words, weight loss was **modest** (about one pound a week, short term). Long-term weight loss is **not proven**"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Do your days and nights look like hers?",
+   "a": "Skipping in the day can feed the night."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Is this a diet? The author says no. Do you agree?"
+   ]
+  }
+ ],
+ "summary": [
+  "Born from **day restriction, night overeating**",
+  "Less struggle; weight change is **slow**"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What vicious cycle did the author describe?",
+   "options": [
+    "Exercising too much",
+    "Only eating sweets",
+    "Under-eating by day, over-eating at night"
+   ],
+   "answer": 2,
+   "why": "Mindfulness helped break it."
+  }
+ ]
+}

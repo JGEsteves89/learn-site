@@ -1,0 +1,63 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "The chapter list and exercise names from a **clinician training about this book**, with the book's example as quoted in that training"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Say AND",
+   "def": "Replace black-and-white with **and**: \"I ate more than planned **and** I can recommit right now.\""
+  },
+  {
+   "title": "More examples",
+   "bullets": [
+    [
+     "\"I can feel bad **and** not make it worse by eating on\"",
+     "Say what you would say to **someone you love**",
+     "Accept yourself **and** work to change",
+     "You can have mixed feelings about stopping"
+    ]
+   ]
+  },
+  {
+   "title": "Observe",
+   "bullets": [
+    [
+     "A first mindfulness skill: **just notice**, with an experiential exercise and a week of practice"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Exercise: take one all-or-nothing thought and add AND.",
+   "a": "Make a **card** with the sentence that works."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Is accepting yourself the same as giving up?",
+    "What is your \"point of no return\" thought?"
+   ]
+  }
+ ],
+ "summary": [
+  "**And**, not all or nothing",
+  "**Notice** before acting"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Which is dialectical thinking?",
+   "options": [
+    "I slipped and I can restart now",
+    "I slipped so the day is ruined",
+    "I never slip"
+   ],
+   "answer": 0,
+   "why": "Both facts stand together."
+  }
+ ]
+}

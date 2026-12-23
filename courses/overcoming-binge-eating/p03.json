@@ -1,0 +1,67 @@
+{
+ "slides": [
+  {
+   "title": "Where this part comes from",
+   "bullets": [
+    "An **NHS self-help workbook that is based on this book**. Not the book's own text. **Chapter 3 (Who binges?) was not found.** For chapters 4 and 5 we only have the workbook's lists."
+   ]
+  },
+  {
+   "title": "Mind and feelings",
+   "bullets": [
+    [
+     "Food on the mind, poor concentration",
+     "Irritability, low mood, anxiety",
+     "Shame, guilt, low self-esteem"
+    ]
+   ]
+  },
+  {
+   "title": "Body",
+   "bullets": [
+    [
+     "High blood pressure and cholesterol, type 2 diabetes",
+     "Sleep problems, bloating, joint pain"
+    ]
+   ]
+  },
+  {
+   "title": "Social life",
+   "bullets": [
+    [
+     "Hiding, avoiding meals with others",
+     "Strain at home and at work, money worries"
+    ]
+   ]
+  },
+  {
+   "t": "think",
+   "q": "Which of these effects would you most like to lose?",
+   "a": "That answer is your **reason to change**. Write it down."
+  },
+  {
+   "title": "Talk about it with another reader",
+   "bullets": [
+    "Which effects do people not see from outside?",
+    "Did the reader find chapter 3 (who binges) useful? It is missing here."
+   ]
+  }
+ ],
+ "summary": [
+  "Effects are **physical, mental and social**",
+  "Shame often keeps it **hidden**"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Which is listed as a social effect?",
+   "options": [
+    "Avoiding eating with other people",
+    "Better concentration",
+    "Liking cooking"
+   ],
+   "answer": 0,
+   "why": "Hiding is common."
+  }
+ ]
+}
