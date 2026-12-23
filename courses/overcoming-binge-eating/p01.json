@@ -1,0 +1,81 @@
+{
+ "slides": [
+  {
+   "title": "Why this book",
+   "bullets": [
+    "Author: **Christopher G. Fairburn**, professor of psychiatry at Oxford",
+    "It has the **strongest research** of the three: UK health guidance (NICE) puts this kind of guided self-help first",
+    "Good if you **skip meals or diet hard**, then lose control later",
+    "In Portuguese: **Vencendo a Compulsão Alimentar** (Brazil, Artmed)"
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "The circle that keeps binges going",
+   "items": [
+    "Strict rules about food",
+    "Long gaps, hunger, tension",
+    "One rule gets broken",
+    "\"I already failed\": binge",
+    "Guilt, then even stricter rules"
+   ],
+   "caption": "The program breaks the circle early, at the strict rules."
+  },
+  {
+   "t": "key",
+   "term": "Regular eating",
+   "def": "**3 meals and 2 or 3 planned snacks** a day, usually no more than about 4 hours apart. This comes before trying to lose weight."
+  },
+  {
+   "title": "The steps, one at a time",
+   "bullets": [
+    "**Write down** what you eat, when, and what was going on",
+    "Eat **regularly**",
+    "Have a list of **other things to do** when the urge comes",
+    "**Solve problems** that set off binges",
+    "Loosen **food rules**, then plan for bad days"
+   ]
+  },
+  {
+   "t": "think",
+   "q": "When in the day are you most likely to lose control, and what happened in the hours before?",
+   "a": "The book asks you to **write it down** for some days. The pattern (a long gap, a mood, a place) shows what to change first."
+  }
+ ],
+ "summary": [
+  "Strict dieting and long gaps **feed** binges",
+  "Start by **writing down**, then eat **regularly**",
+  "Work **one step at a time**",
+  "A slip is information, **not failure**"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "In this book, what often sets up a binge?",
+   "options": [
+    "Eating three meals",
+    "Strict rules and long gaps without food",
+    "Writing things down"
+   ],
+   "answer": 1,
+   "why": "Hunger plus a broken rule leads to all-or-nothing eating."
+  },
+  {
+   "type": "tf",
+   "q": "Regular eating means leaving as long as you can between meals.",
+   "answer": false,
+   "why": "It means planned meals and snacks, usually no more than about 4 hours apart."
+  },
+  {
+   "type": "mc",
+   "q": "What is one of the first steps?",
+   "options": [
+    "Write down what you eat and what was going on",
+    "Cut all sugar",
+    "Weigh yourself several times a day"
+   ],
+   "answer": 0,
+   "why": "Noticing the pattern comes first."
+  }
+ ]
+}

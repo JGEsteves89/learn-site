@@ -1,0 +1,78 @@
+{
+ "slides": [
+  {
+   "title": "Why this book",
+   "bullets": [
+    "Author: **Jean Kristeller**, psychologist, who built the MB-EAT mindful eating program",
+    "The program was **tested in a trial** and reduced binge eating",
+    "Good if you **want more even when full**, eat fast, or think in all-or-nothing",
+    "In English (and Chinese). We found no Portuguese edition"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Mindful eating",
+   "def": "Paying **calm attention** while you eat: how hungry you are, how it tastes, and how full you feel."
+  },
+  {
+   "title": "Two kinds of \"enough\"",
+   "bullets": [
+    "**Stomach full:** your body has had enough",
+    "**Taste full:** after some bites, the food gives **less pleasure**",
+    "Noticing both lets you stop without a fight"
+   ]
+  },
+  {
+   "t": "example",
+   "title": "The first bites",
+   "problem": "You want something sweet.",
+   "steps": [
+    "Rate your hunger from 1 to 10",
+    "Eat one bite slowly",
+    "Ask: is the next bite as good as the first?"
+   ],
+   "answer": "Stop when the pleasure drops. No food is forbidden."
+  },
+  {
+   "t": "think",
+   "q": "How hungry are you right now, from 1 to 10?",
+   "a": "Asking this **before eating** helps you tell hunger from habit, boredom or stress."
+  }
+ ],
+ "summary": [
+  "Check **hunger** before eating",
+  "Eat **slowly**, taste the first bites",
+  "Stop when **pleasure drops** or you are full enough",
+  "No forbidden foods, **no all-or-nothing**"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What is \"taste full\"?",
+   "options": [
+    "Your stomach hurts",
+    "The food now gives less pleasure",
+    "The plate is empty"
+   ],
+   "answer": 1,
+   "why": "Pleasure drops after some bites."
+  },
+  {
+   "type": "tf",
+   "q": "The book asks you to forbid your favourite foods.",
+   "answer": false,
+   "why": "It teaches you to enjoy smaller amounts with attention."
+  },
+  {
+   "type": "mc",
+   "q": "What helps before eating?",
+   "options": [
+    "Rating your hunger",
+    "Skipping the meal",
+    "Eating in front of a screen"
+   ],
+   "answer": 0,
+   "why": "It separates hunger from habit or mood."
+  }
+ ]
+}

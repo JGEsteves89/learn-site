@@ -1,0 +1,85 @@
+{
+ "slides": [
+  {
+   "title": "Why this book",
+   "bullets": [
+    "Authors: **Debra Safer, Sarah Adler, Philip Masson**",
+    "The authors studied this kind of **self-help program** for binge eating",
+    "Good if food is on your mind a lot, or urges come with **frustration, boredom or tension**",
+    "In English (also Italian). We found no Portuguese edition"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Emotional eating",
+   "def": "Using food to **change how you feel**. It helps for a few minutes, so the brain asks for it again."
+  },
+  {
+   "t": "flow",
+   "title": "Look at one binge like a chain",
+   "items": [
+    "What made you fragile (tired, hungry)",
+    "What happened",
+    "Thoughts and feelings",
+    "The urge",
+    "Eating",
+    "How you felt after"
+   ],
+   "caption": "Every link is a place where you can do something different next time."
+  },
+  {
+   "title": "Three groups of skills",
+   "bullets": [
+    "**Mindfulness:** notice an urge without obeying it",
+    "**Emotion regulation:** understand and soften feelings",
+    "**Distress tolerance:** get through a hard moment without food"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Dialectical abstinence",
+   "def": "**Fully commit** to stop bingeing, and if you slip, **be kind**, learn from it, and commit again right away."
+  },
+  {
+   "t": "think",
+   "q": "Which feeling most often comes just before you want food when you are not hungry?",
+   "a": "Naming the feeling is the first skill. Then you can choose a response that fits **that feeling**."
+  }
+ ],
+ "summary": [
+  "Urges often come from **feelings**, not hunger",
+  "An urge rises and **passes**",
+  "Study a binge as a **chain**",
+  "Commit fully, and **recover kindly** from slips"
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What is emotional eating?",
+   "options": [
+    "Enjoying a meal with friends",
+    "Using food to change how you feel",
+    "Eating on a schedule"
+   ],
+   "answer": 1,
+   "why": "Food gives short relief, so the habit repeats."
+  },
+  {
+   "type": "tf",
+   "q": "After a slip, the book says you have failed and should give up for the day.",
+   "answer": false,
+   "why": "Learn from it and commit again right away."
+  },
+  {
+   "type": "mc",
+   "q": "Why look at a binge as a chain?",
+   "options": [
+    "To find places to act differently",
+    "To count calories",
+    "To blame yourself"
+   ],
+   "answer": 0,
+   "why": "Each link is a chance to change what happens next."
+  }
+ ]
+}
