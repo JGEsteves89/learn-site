@@ -9,21 +9,17 @@
   {
    "title": "Halfway review",
    "bullets": [
-    [
-     "Are you reading, doing homework, practising skills?",
-     "**Plot your binges over time:** up, down or same?",
-     "Use more of what already works"
-    ]
+    "Are you reading, doing homework, practising skills?",
+    "**Plot your binges over time:** up, down or same?",
+    "Use more of what already works"
    ]
   },
   {
    "title": "Look at triggers",
    "bullets": [
-    [
-     "Which prompting events are most common?",
-     "Which can you **control or avoid**?",
-     "Which can you not, and need a skill for?"
-    ]
+    "Which prompting events are most common?",
+    "Which can you **control or avoid**?",
+    "Which can you not, and need a skill for?"
    ]
   },
   {
@@ -36,6 +32,12 @@
    ],
    "answer": 0,
    "why": "Look at the direction, not a single point."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Draw your binge count for the last weeks."
+   ]
   },
   {
    "title": "Talk about it with another reader",

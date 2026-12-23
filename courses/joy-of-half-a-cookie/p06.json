@@ -9,20 +9,16 @@
   {
    "title": "Outer wisdom",
    "bullets": [
-    [
-     "Knowing the **energy and nutrition** in the foods **you** eat",
-     "Your own needs and health"
-    ]
+    "Knowing the **energy and nutrition** in the foods **you** eat",
+    "Your own needs and health"
    ]
   },
   {
    "title": "Attitude",
    "bullets": [
-    [
-     "**Curiosity**, not fear",
-     "Some \"fattening\" foods are fine in small amounts",
-     "Some \"healthy\" ones add up fast, like granola or trail mix"
-    ]
+    "**Curiosity**, not fear",
+    "Some \"fattening\" foods are fine in small amounts",
+    "Some \"healthy\" ones add up fast, like granola or trail mix"
    ]
   },
   {
@@ -35,6 +31,12 @@
    ],
    "answer": 2,
    "why": "Learn your foods without the food police."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Look up one food you eat often."
+   ]
   },
   {
    "title": "Talk about it with another reader",

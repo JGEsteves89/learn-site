@@ -9,21 +9,17 @@
   {
    "title": "Look back honestly",
    "bullets": [
-    [
-     "What has changed in your eating?",
-     "What else got better?",
-     "What is **blocking** you?"
-    ]
+    "What has changed in your eating?",
+    "What else got better?",
+    "What is **blocking** you?"
    ]
   },
   {
    "title": "Then",
    "bullets": [
-    [
-     "Re-read earlier parts",
-     "Keep practising regular eating and problem solving",
-     "Decide if the **Dieting** or **Body Image** module applies to you"
-    ]
+    "Re-read earlier parts",
+    "Keep practising regular eating and problem solving",
+    "Decide if the **Dieting** or **Body Image** module applies to you"
    ]
   },
   {
@@ -36,6 +32,12 @@
    ],
    "answer": 1,
    "why": "Review before adding."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Name one thing that works and one that blocks you."
+   ]
   },
   {
    "title": "Talk about it with another reader",

@@ -14,12 +14,10 @@
   {
    "title": "Practice",
    "bullets": [
-    [
-     "A **fullness meditation**",
-     "Stop when **moderately** full",
-     "Try it even at a **buffet**",
-     "\"Enough\" changes: less before exercise, more at a celebration"
-    ]
+    "A **fullness meditation**",
+    "Stop when **moderately** full",
+    "Try it even at a **buffet**",
+    "\"Enough\" changes: less before exercise, more at a celebration"
    ]
   },
   {
@@ -32,6 +30,12 @@
    ],
    "answer": 1,
    "why": "Aim to stop at moderately full."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Halfway through a meal, pause and rate fullness."
+   ]
   },
   {
    "title": "Talk about it with another reader",

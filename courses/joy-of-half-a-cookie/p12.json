@@ -9,11 +9,9 @@
   {
    "title": "What the site says about choosing",
    "bullets": [
-    [
-     "Choose for **satisfaction and health**",
-     "Drop the **food police**, use gentle self-acceptance",
-     "Some foods or places call you more loudly than others: notice it"
-    ]
+    "Choose for **satisfaction and health**",
+    "Drop the **food police**, use gentle self-acceptance",
+    "Some foods or places call you more loudly than others: notice it"
    ]
   },
   {
@@ -26,6 +24,12 @@
    ],
    "answer": 0,
    "why": "Choose on purpose."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "At your next meal, say why you chose it."
+   ]
   },
   {
    "title": "Talk about it with another reader",

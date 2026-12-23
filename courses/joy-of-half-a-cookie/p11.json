@@ -9,30 +9,24 @@
   {
    "title": "The challenge",
    "bullets": [
-    [
-     "Find about **500 calories a day** of food you will not miss much",
-     "Pick one food per meal to cut or skip",
-     "Note how hard it was, 1 to 7",
-     "Try one to two weeks before keeping it"
-    ]
+    "Find about **500 calories a day** of food you will not miss much",
+    "Pick one food per meal to cut or skip",
+    "Note how hard it was, 1 to 7",
+    "Try one to two weeks before keeping it"
    ]
   },
   {
    "title": "Cut \"mindless calories\"",
    "bullets": [
-    [
-     "No automatic second helping",
-     "Stop cleaning the plate when full",
-     "Swap for something you enjoy that has fewer"
-    ]
+    "No automatic second helping",
+    "Stop cleaning the plate when full",
+    "Swap for something you enjoy that has fewer"
    ]
   },
   {
    "title": "Care",
    "bullets": [
-    [
-     "With binge eating, work on the binges first and check any cut with a doctor"
-    ]
+    "With binge eating, work on the binges first and check any cut with a doctor"
    ]
   },
   {
@@ -45,6 +39,12 @@
    ],
    "answer": 2,
    "why": "Test it, do not force it."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Which food would you hardly miss?"
+   ]
   },
   {
    "title": "Talk about it with another reader",

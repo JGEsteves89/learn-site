@@ -9,22 +9,18 @@
   {
    "title": "Six areas",
    "bullets": [
-    [
-     "Treat **illness**",
-     "**Balanced eating**",
-     "Avoid mood-changing substances",
-     "Balanced **sleep**",
-     "**Exercise**",
-     "**Mastery:** do things that make you feel capable"
-    ]
+    "Treat **illness**",
+    "**Balanced eating**",
+    "Avoid mood-changing substances",
+    "Balanced **sleep**",
+    "**Exercise**",
+    "**Mastery:** do things that make you feel capable"
    ]
   },
   {
    "title": "Important warning in this chapter",
    "bullets": [
-    [
-     "**Hard dieting and focus on weight loss** at this stage works against the first goal: stopping binge eating"
-    ]
+    "**Hard dieting and focus on weight loss** at this stage works against the first goal: stopping binge eating"
    ]
   },
   {
@@ -37,6 +33,12 @@
    ],
    "answer": 2,
    "why": "Being tired, ill or hungry raises binge risk."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Pick the weakest of the six and write one plan."
+   ]
   },
   {
    "title": "Talk about it with another reader",

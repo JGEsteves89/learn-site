@@ -9,21 +9,17 @@
   {
    "title": "Inner gourmet",
    "bullets": [
-    [
-     "Really **tasting** food, bite by bite",
-     "Notice flavour changing",
-     "Small **very good** chocolate may satisfy more than a big ordinary bar"
-    ]
+    "Really **tasting** food, bite by bite",
+    "Notice flavour changing",
+    "Small **very good** chocolate may satisfy more than a big ordinary bar"
    ]
   },
   {
    "title": "Practice",
    "bullets": [
-    [
-     "A **taste satisfaction meditation**",
-     "Note enjoyment at meals",
-     "You may keep eating past the best point if that is your whole lunch. That is fine"
-    ]
+    "A **taste satisfaction meditation**",
+    "Note enjoyment at meals",
+    "You may keep eating past the best point if that is your whole lunch. That is fine"
    ]
   },
   {
@@ -36,6 +32,12 @@
    ],
    "answer": 0,
    "why": "Choose quality, and taste it."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Compare bite 1 and bite 5."
+   ]
   },
   {
    "title": "Talk about it with another reader",

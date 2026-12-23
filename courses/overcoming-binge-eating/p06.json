@@ -9,31 +9,25 @@
   {
    "title": "Before you start",
    "bullets": [
-    [
-     "The reader is asked to read **Part I** (the facts) first",
-     "Then \"Getting Ready\", then Step 1"
-    ]
+    "The reader is asked to read **Part I** (the facts) first",
+    "Then \"Getting Ready\", then Step 1"
    ]
   },
   {
    "title": "Step 1 has two jobs",
    "bullets": [
-    [
-     "**Self-monitoring:** write what you eat and drink, and mark binges, as it happens",
-     "**Weekly weighing:** once a week, not every day"
-    ],
+    "**Self-monitoring:** write what you eat and drink, and mark binges, as it happens",
+    "**Weekly weighing:** once a week, not every day",
     "Writing may make you think more about food at first. The workbook says this passes."
    ]
   },
   {
    "title": "What to write",
    "bullets": [
-    [
-     "Time",
-     "Food and drink",
-     "Place",
-     "Context: what was happening, how you felt"
-    ]
+    "Time",
+    "Food and drink",
+    "Place",
+    "Context: what was happening, how you felt"
    ]
   },
   {
@@ -44,11 +38,9 @@
   {
    "title": "Pros and cons (workbook)",
    "bullets": [
-    [
-     "Advantages of stopping",
-     "Disadvantages of stopping",
-     "Same two for **not** stopping"
-    ]
+    "Advantages of stopping",
+    "Disadvantages of stopping",
+    "Same two for **not** stopping"
    ]
   },
   {
@@ -61,6 +53,12 @@
    ],
    "answer": 1,
    "why": "Records written at the time are more exact."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Write down today's eating, with place and feeling."
+   ]
   },
   {
    "title": "Talk about it with another reader",

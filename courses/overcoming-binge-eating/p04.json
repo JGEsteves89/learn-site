@@ -9,21 +9,17 @@
   {
    "title": "No single cause",
    "bullets": [
-    [
-     "Usually a mix of **physical, psychological and social** things",
-     "Not every dieter binges, and not every binge follows a diet"
-    ]
+    "Usually a mix of **physical, psychological and social** things",
+    "Not every dieter binges, and not every binge follows a diet"
    ]
   },
   {
    "title": "Common roads into it",
    "bullets": [
-    [
-     "Dieting, then losing control",
-     "Weight problem as a child, then dieting",
-     "Overeating as a child, then dieting",
-     "Painful feelings, with little or no dieting"
-    ]
+    "Dieting, then losing control",
+    "Weight problem as a child, then dieting",
+    "Overeating as a child, then dieting",
+    "Painful feelings, with little or no dieting"
    ]
   },
   {
@@ -41,16 +37,14 @@
   {
    "title": "Things that make it more likely",
    "bullets": [
-    [
-     "All-or-nothing thinking and perfectionism",
-     "Low self-esteem, acting on impulse",
-     "Critical comments about weight, hard life events"
-    ]
+    "All-or-nothing thinking and perfectionism",
+    "Low self-esteem, acting on impulse",
+    "Critical comments about weight, hard life events"
    ]
   },
   {
    "t": "think",
-   "q": "Your own story does not match either road exactly. What does the workbook ask?",
+   "q": "Your own story does not match any of the roads exactly. What does the workbook ask?",
    "options": [
     "Pick the closest road and ignore the rest",
     "Draw your own path",

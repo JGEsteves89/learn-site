@@ -14,11 +14,9 @@
   {
    "title": "So",
    "bullets": [
-    [
-     "You can be **full and still not satisfied** if you did not taste it",
-     "Aim for **quality over quantity**",
-     "Why go on if you no longer enjoy it?"
-    ]
+    "You can be **full and still not satisfied** if you did not taste it",
+    "Aim for **quality over quantity**",
+    "Why go on if you no longer enjoy it?"
    ]
   },
   {
@@ -31,6 +29,12 @@
    ],
    "answer": 2,
    "why": "Attention helps you notice it."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Eat something you like and note the bite where pleasure drops."
+   ]
   },
   {
    "title": "Talk about it with another reader",

@@ -9,31 +9,25 @@
   {
    "title": "Do more (rate your week)",
    "bullets": [
-    [
-     "Noticed real hunger",
-     "Stopped at comfortably full",
-     "Stopped when taste faded",
-     "Ate slowly",
-     "Skipped a food: \"I can have it another time\"",
-     "Savoured a meal"
-    ]
+    "Noticed real hunger",
+    "Stopped at comfortably full",
+    "Stopped when taste faded",
+    "Ate slowly",
+    "Skipped a food: \"I can have it another time\"",
+    "Savoured a meal"
    ]
   },
   {
    "title": "Do less",
    "bullets": [
-    [
-     "Overate when upset",
-     "Kept going because \"I already blew it\""
-    ]
+    "Overate when upset",
+    "Kept going because \"I already blew it\""
    ]
   },
   {
    "title": "Program's last session",
    "bullets": [
-    [
-     "Plan for **relapse**, keep practising, the tools are for life"
-    ]
+    "Plan for **relapse**, keep practising, the tools are for life"
    ]
   },
   {
@@ -46,6 +40,12 @@
    ],
    "answer": 0,
    "why": "Long habits take months."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Score your last 7 days on these."
+   ]
   },
   {
    "title": "Talk about it with another reader",

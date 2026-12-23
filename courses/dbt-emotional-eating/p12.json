@@ -9,21 +9,17 @@
   {
    "title": "Steps",
    "bullets": [
-    [
-     "Plan **pleasant activities** every week",
-     "Set **long-term goals** linked to what you care about",
-     "Look after **relationships**",
-     "**Avoid avoiding:** face what you put off"
-    ]
+    "Plan **pleasant activities** every week",
+    "Set **long-term goals** linked to what you care about",
+    "Look after **relationships**",
+    "**Avoid avoiding:** face what you put off"
    ]
   },
   {
    "title": "Enjoy it",
    "bullets": [
-    [
-     "Notice when **guilt, worry or self-criticism** cut a good moment",
-     "Bring attention back to the good moment"
-    ]
+    "Notice when **guilt, worry or self-criticism** cut a good moment",
+    "Bring attention back to the good moment"
    ]
   },
   {
@@ -36,6 +32,12 @@
    ],
    "answer": 0,
    "why": "Plan good moments, and stay in them."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Plan one pleasant thing for this week that is not food."
+   ]
   },
   {
    "title": "Talk about it with another reader",

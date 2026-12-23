@@ -9,23 +9,19 @@
   {
    "title": "A binge is a chain",
    "bullets": [
-    [
-     "**Vulnerability:** illness, bad sleep, strong feelings, stress",
-     "**Prompting event**",
-     "**Links:** actions, body feelings, thoughts, events, emotions",
-     "**Binge**",
-     "**Consequences**, now and later"
-    ]
+    "**Vulnerability:** illness, bad sleep, strong feelings, stress",
+    "**Prompting event**",
+    "**Links:** actions, body feelings, thoughts, events, emotions",
+    "**Binge**",
+    "**Consequences**, now and later"
    ]
   },
   {
    "title": "Then work on it",
    "bullets": [
-    [
-     "Mark the **key link**",
-     "Write a **skill** you could use at each link",
-     "Plan how to repair harm and do it differently"
-    ]
+    "Mark the **key link**",
+    "Write a **skill** you could use at each link",
+    "Plan how to repair harm and do it differently"
    ]
   },
   {
@@ -38,6 +34,12 @@
    ],
    "answer": 1,
    "why": "Small links show where a skill could go."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Do two chain analyses this week."
+   ]
   },
   {
    "title": "Talk about it with another reader",

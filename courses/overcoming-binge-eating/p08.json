@@ -14,22 +14,18 @@
   {
    "title": "Do something else",
    "bullets": [
-    [
-     "Call or talk to someone",
-     "Go for a walk, or leave the house",
-     "Leave the kitchen",
-     "A hobby, music, puzzle, a shower or other soothing thing",
-     "Write down the urge instead of eating"
-    ]
+    "Call or talk to someone",
+    "Go for a walk, or leave the house",
+    "Leave the kitchen",
+    "A hobby, music, puzzle, a shower or other soothing thing",
+    "Write down the urge instead of eating"
    ]
   },
   {
    "title": "Also in this step",
    "bullets": [
-    [
-     "How to understand normal **weight ups and downs**",
-     "How to read your weekly weight pattern"
-    ]
+    "How to understand normal **weight ups and downs**",
+    "How to read your weekly weight pattern"
    ]
   },
   {
@@ -42,6 +38,12 @@
    ],
    "answer": 1,
    "why": "Urges rise and pass."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Write your own list of 5 activities."
+   ]
   },
   {
    "title": "Talk about it with another reader",

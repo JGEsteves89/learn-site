@@ -9,22 +9,18 @@
   {
    "title": "Why do you start?",
    "bullets": [
-    [
-     "Physical hunger",
-     "A strong emotion",
-     "A thought",
-     "Social pressure, or food just being there"
-    ]
+    "Physical hunger",
+    "A strong emotion",
+    "A thought",
+    "Social pressure, or food just being there"
    ]
   },
   {
    "title": "Ask first",
    "bullets": [
-    [
-     "Am I **physically** hungry?",
-     "How strong is it?",
-     "How do I know?"
-    ]
+    "Am I **physically** hungry?",
+    "How strong is it?",
+    "How do I know?"
    ]
   },
   {
@@ -37,6 +33,12 @@
    ],
    "answer": 2,
    "why": "Many things start eating, not only hunger."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Before eating, rate your hunger 1 to 10."
+   ]
   },
   {
    "title": "Talk about it with another reader",

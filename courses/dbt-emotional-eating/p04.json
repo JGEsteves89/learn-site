@@ -9,39 +9,31 @@
   {
    "title": "Order of targets",
    "bullets": [
-    [
-     "First: anything that makes you stop or skip the program",
-     "Then: stopping binge eating"
-    ]
+    "First: anything that makes you stop or skip the program",
+    "Then: stopping binge eating"
    ]
   },
   {
    "title": "Diary card, every day",
    "bullets": [
-    [
-     "Urge to binge, 0 to 6",
-     "Large and small episodes",
-     "Feelings, 0 to 6",
-     "**Apparently irrelevant behaviours** (small choices that lead to a binge)",
-     "Which skills you used"
-    ]
+    "Urge to binge, 0 to 6",
+    "Large and small episodes",
+    "Feelings, 0 to 6",
+    "**Apparently irrelevant behaviours** (small choices that lead to a binge)",
+    "Which skills you used"
    ]
   },
   {
    "title": "Wise mind",
    "bullets": [
-    [
-     "Think of a time emotions ran you and it was **helpful**, and one you **regretted**",
-     "In DBT in general (not read in this book): wise mind is the balance between the emotional mind and the rational mind."
-    ]
+    "Think of a time emotions ran you and it was **helpful**, and one you **regretted**",
+    "In DBT in general (not read in this book): wise mind is the balance between the emotional mind and the rational mind."
    ]
   },
   {
    "title": "Breathing",
    "bullets": [
-    [
-     "**Diaphragmatic (belly) breathing**, practised twice a day"
-    ]
+    "**Diaphragmatic (belly) breathing**, practised twice a day"
    ]
   },
   {
@@ -54,6 +46,12 @@
    ],
    "answer": 2,
    "why": "A skill practised in calm moments is easier to use in hard ones."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Breathe slowly into your belly for 2 minutes now."
+   ]
   },
   {
    "title": "Talk about it with another reader",

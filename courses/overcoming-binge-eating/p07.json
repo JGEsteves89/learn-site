@@ -14,29 +14,23 @@
   {
    "title": "Why it works",
    "bullets": [
-    [
-     "You do not get **over-hungry**",
-     "It stops grazing and picking",
-     "It gives the day a shape and steadies energy and mood"
-    ]
+    "You do not get **over-hungry**",
+    "It stops grazing and picking",
+    "It gives the day a shape and steadies energy and mood"
    ]
   },
   {
    "title": "How the patient did it",
    "bullets": [
-    [
-     "Planned **the evening before** when to eat",
-     "Set a phone reminder",
-     "After a binge, **still ate the next planned snack**"
-    ]
+    "Planned **the evening before** when to eat",
+    "Set a phone reminder",
+    "After a binge, **still ate the next planned snack**"
    ]
   },
   {
    "title": "Also in this step",
    "bullets": [
-    [
-     "Advice on stopping vomiting and laxative use, for those who do that"
-    ]
+    "Advice on stopping vomiting and laxative use, for those who do that"
    ]
   },
   {
@@ -49,6 +43,12 @@
    ],
    "answer": 1,
    "why": "After a slip, go back to the plan."
+  },
+  {
+   "title": "Try this",
+   "bullets": [
+    "Write tomorrow's eating times now."
+   ]
   },
   {
    "title": "Talk about it with another reader",

@@ -9,23 +9,10 @@
   {
    "title": "What we do know",
    "bullets": [
-    [
-     "Chapter 7 discusses the idea that binge eating is an **addiction**, like alcohol",
-     "**Fairburn's conclusion was not found**, so we do not guess it",
-     "Chapter 8 is about treatments. UK health guidance (NICE, not the book) starts with **guided self-help**: a book like this plus short support visits"
-    ]
+    "Chapter 7 discusses the idea that binge eating is an **addiction**, like alcohol",
+    "**Fairburn's conclusion was not found**, so we do not guess it",
+    "Chapter 8 is about treatments. UK health guidance (NICE, not the book) starts with **guided self-help**: a book like this plus short support visits"
    ]
-  },
-  {
-   "t": "think",
-   "q": "The course could not find the book's text on food and addiction. What should you do?",
-   "options": [
-    "Check the book itself before relying on an answer",
-    "Assume food is a drug",
-    "Assume the book says nothing matters"
-   ],
-   "answer": 0,
-   "why": "Missing content is not the same as a conclusion."
   },
   {
    "title": "Talk about it with another reader",
