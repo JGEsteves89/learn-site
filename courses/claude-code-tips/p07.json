@@ -62,7 +62,14 @@
   {
    "t": "think",
    "q": "Why share the project file but not the local one?",
-   "a": "The project one helps everyone, so write once and share. The local one holds personal choices."
+   "options": [
+    "The local file is secret code that cannot be shared",
+    "The project file is never read by Claude",
+    "The project file helps everyone; the local one is personal",
+    "Only one person may own a CLAUDE.md"
+   ],
+   "answer": 2,
+   "why": "Write once and share what helps the team."
   }
  ],
  "summary": [
@@ -85,16 +92,28 @@
    "why": "It goes into the first message of each session."
   },
   {
-   "type": "tf",
-   "q": "A long CLAUDE.md is always better.",
-   "answer": false,
-   "why": "It uses a lot of context. Keep it short."
+   "type": "mc",
+   "q": "Is a longer CLAUDE.md always better?",
+   "options": [
+    "Yes: more text always gives better results",
+    "No: it uses up context, so keep it short",
+    "Yes: it is only read when needed",
+    "No: because Claude can never read long files"
+   ],
+   "answer": 1,
+   "why": "Short and useful is best."
   },
   {
-   "type": "recall",
-   "q": "What kinds of things belong in CLAUDE.md?",
-   "model": "Common commands, style rules, important files and architecture decisions. Anything needed to work in the code.",
-   "why": "Compare with the model answer."
+   "type": "mc",
+   "q": "What belongs in CLAUDE.md?",
+   "options": [
+    "Every line of the code, copied in full",
+    "Passwords and private keys",
+    "Common commands, style rules, key files, design choices",
+    "A diary of all past chats"
+   ],
+   "answer": 2,
+   "why": "Anything needed to work in the code."
   },
   {
    "type": "mc",
@@ -122,11 +141,17 @@
    "review": "Part 6"
   },
   {
-   "type": "recall",
+   "review": "Part 4",
+   "type": "mc",
    "q": "From Part 4: why ask for a plan before a big feature?",
-   "model": "A wrong idea is cheap to fix in the plan, but expensive to fix after thousands of lines of code.",
-   "why": "Compare with the model answer.",
-   "review": "Part 4"
+   "options": [
+    "A wrong idea is cheap to fix in the plan",
+    "A plan makes Claude type faster",
+    "Code cannot be changed once written",
+    "A plan replaces the need for tests"
+   ],
+   "answer": 0,
+   "why": "Fixing thousands of wrong lines costs much more."
   }
  ]
 }

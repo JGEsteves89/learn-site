@@ -43,14 +43,21 @@
    "problem": "About 80% of technical staff use it every day. In a team of 200 technical people, how many?",
    "steps": [
     "80% = 0.8.",
-    "0.8 \u00d7 200 = 160."
+    "0.8 × 200 = 160."
    ],
    "answer": "160 people."
   },
   {
    "t": "think",
    "q": "What is the risk of many sessions in one folder?",
-   "a": "They may edit the same files. Separate checkouts or work trees keep them apart."
+   "options": [
+    "Claude forgets how to read files",
+    "They may edit the same files and clash",
+    "Git stops working forever",
+    "The sessions merge into one model"
+   ],
+   "answer": 1,
+   "why": "Separate checkouts or work trees keep them apart."
   },
   {
    "t": "text",
@@ -82,24 +89,28 @@
    "why": "Each session gets its own copy."
   },
   {
-   "type": "num",
-   "q": "80% of 250 technical people use it daily. How many?",
-   "answer": 200,
-   "tol": 0,
-   "unit": "people",
-   "why": "0.8 \u00d7 250 = 200."
-  },
-  {
-   "type": "recall",
+   "type": "mc",
    "q": "Why is bash safety hard?",
-   "model": "Bash can change the system in surprising ways, but asking about every command is too slow. So they mix safe read-only commands, checks and tiered allow and block lists.",
-   "why": "Compare with the model answer."
+   "options": [
+    "Bash cannot change anything, so checks are useless",
+    "Commands can change a lot, but asking every time is too slow",
+    "Only the company may type commands",
+    "Commands are always safe when they are short"
+   ],
+   "answer": 1,
+   "why": "So it mixes read-only rules, checks and allow and block lists."
   },
   {
-   "type": "tf",
-   "q": "The speaker said IDEs will certainly disappear.",
-   "answer": false,
-   "why": "He said there was a good chance, as an opinion about the future."
+   "type": "mc",
+   "q": "What did the speaker say about the future of code editors?",
+   "options": [
+    "That editors will certainly disappear",
+    "That there was a good chance, as an opinion",
+    "That editors will never change",
+    "That editors are already gone"
+   ],
+   "answer": 1,
+   "why": "It was a view about the future, not a fact."
   },
   {
    "type": "mc",

@@ -51,7 +51,14 @@
   {
    "t": "think",
    "q": "When would you use Shift+Tab?",
-   "a": "When Claude is on the right track and you trust the edits, for example while it iterates on tests."
+   "options": [
+    "When it is on the right track and you trust the edits",
+    "When you are not sure what it is doing",
+    "When you want it to stop at once",
+    "When you want to see the full output"
+   ],
+   "answer": 0,
+   "why": "For example while it keeps working on tests."
   },
   {
    "t": "text",
@@ -83,16 +90,28 @@
    "why": "It is always safe and does not corrupt the session."
   },
   {
-   "type": "tf",
-   "q": "In auto-accept mode, bash commands are accepted without asking too.",
-   "answer": false,
-   "why": "Edits are auto-accepted. Bash commands still need approval."
+   "type": "mc",
+   "q": "In auto-accept mode, do terminal commands also run without asking?",
+   "options": [
+    "No: edits are accepted, commands still ask",
+    "Yes: everything runs without asking",
+    "No: nothing is accepted at all",
+    "Yes, but only on weekends"
+   ],
+   "answer": 0,
+   "why": "Commands still need your approval."
   },
   {
-   "type": "recall",
-   "q": "Which keys or flags continue an old session?",
-   "model": "The flags --resume (pick a session) and --continue (the latest one).",
-   "why": "Compare with the model answer."
+   "type": "mc",
+   "q": "Which flags return to an old session?",
+   "options": [
+    "Escape twice to pick one, Escape for the latest",
+    "! to pick one, / for the latest",
+    "--resume to pick one, --continue for the latest",
+    "-p to pick one, -a for the latest"
+   ],
+   "answer": 2,
+   "why": "Both flags bring back an old session."
   },
   {
    "type": "mc",

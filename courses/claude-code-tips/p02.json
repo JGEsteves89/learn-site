@@ -50,7 +50,14 @@
   {
    "t": "think",
    "q": "Why do you think the allowed-tools list saves so much time?",
-   "a": "If you approve the same safe action 50 times a day, the list lets it go through. You only stop for things that matter."
+   "options": [
+    "It makes the model think faster",
+    "Safe actions you repeat no longer stop you",
+    "It removes every check on every command",
+    "It writes your prompts for you"
+   ],
+   "answer": 1,
+   "why": "You only stop for things that matter."
   },
   {
    "t": "text",
@@ -82,16 +89,28 @@
    "why": "It lets you use Shift+Enter instead of backslashes for new lines."
   },
   {
-   "type": "tf",
-   "q": "The allowed-tools list lets you skip the question for actions you chose.",
-   "answer": true,
-   "why": "That is the point: fewer repeated questions for actions you already trust."
+   "type": "mc",
+   "q": "You add an action to the allowed tools. What changes?",
+   "options": [
+    "Claude may then do any action at all",
+    "Those actions are blocked forever",
+    "Those actions run without asking you each time",
+    "The list only changes the colours"
+   ],
+   "answer": 2,
+   "why": "Fewer repeated questions for actions you already trust."
   },
   {
-   "type": "recall",
-   "q": "Name three setup steps from this part.",
-   "model": "For example: terminal setup, choose a theme, install the GitHub app, customize allowed tools, turn on dictation.",
-   "why": "Compare with the model answer."
+   "type": "mc",
+   "q": "Which list matches the setup steps from this part?",
+   "options": [
+    "Index the code, train the model, pick a server",
+    "Terminal setup, theme, GitHub app, allowed tools",
+    "Write every rule by hand before the first prompt",
+    "Delete old editors and install a new terminal"
+   ],
+   "answer": 1,
+   "why": "Dictation is a useful extra too."
   },
   {
    "type": "mc",

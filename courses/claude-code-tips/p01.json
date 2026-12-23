@@ -52,7 +52,14 @@
   {
    "t": "think",
    "q": "Claude Code shows only an empty prompt bar. Why do you think its makers did not add a fixed workflow?",
-   "a": "It is a power tool for many jobs. An engineer should use it the way they want, so it does not push one path."
+   "options": [
+    "Because it can only do one kind of job",
+    "Because workflows are not possible in a terminal",
+    "So that you must buy a plugin first",
+    "So each engineer can use it their own way"
+   ],
+   "answer": 3,
+   "why": "It is a power tool for many jobs, so it does not push one path."
   },
   {
    "t": "text",
@@ -84,16 +91,28 @@
    "why": "Agentic means it acts in steps: look, decide, edit, check."
   },
   {
-   "type": "tf",
-   "q": "Claude Code only works if you use one specific editor.",
-   "answer": false,
-   "why": "It works with every terminal and many editors, such as VS Code, Xcode and JetBrains."
+   "type": "mc",
+   "q": "Do you need one specific editor to use Claude Code?",
+   "options": [
+    "Yes: only with its own editor",
+    "Yes: only with VS Code",
+    "No: it works with any terminal and many editors",
+    "No: but it needs a web browser instead"
+   ],
+   "answer": 2,
+   "why": "It works with every terminal and editors such as VS Code, Xcode and JetBrains."
   },
   {
-   "type": "recall",
-   "q": "In your own words: how is Claude Code different from line autocomplete?",
-   "model": "Autocomplete finishes a line or a few lines. Claude Code is agentic: it takes a whole task, like a feature or a bug fix, and works through it in steps.",
-   "why": "Compare with the model answer."
+   "type": "mc",
+   "q": "How is Claude Code different from line autocomplete?",
+   "options": [
+    "It finishes each line a bit faster",
+    "It takes a whole task and works through it in steps",
+    "It only checks spelling in code",
+    "It waits for you to type every command"
+   ],
+   "answer": 1,
+   "why": "Autocomplete finishes lines. Claude Code builds features and fixes bugs."
   },
   {
    "type": "mc",

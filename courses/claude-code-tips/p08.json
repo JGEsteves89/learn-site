@@ -60,7 +60,14 @@
   {
    "t": "think",
    "q": "Why block a URL at company level instead of asking each person?",
-   "a": "A company rule cannot be changed by one person, so it keeps the code safe."
+   "options": [
+    "Asking each person is not possible in a terminal",
+    "Project files cannot mention web addresses",
+    "One person cannot change or skip a company rule",
+    "It makes the model answer faster"
+   ],
+   "answer": 2,
+   "why": "That keeps the code safe."
   }
  ],
  "summary": [
@@ -83,16 +90,28 @@
    "why": "It is a saved prompt, kept in a commands folder."
   },
   {
-   "type": "tf",
-   "q": "An employee can override a company-level block on a web address.",
-   "answer": false,
-   "why": "The talk says it cannot be overridden."
+   "type": "mc",
+   "q": "Can an employee override a company-level block?",
+   "options": [
+    "No: it cannot be overridden",
+    "Yes: with a personal setting",
+    "Yes: with a project setting",
+    "Yes: by asking Claude politely"
+   ],
+   "answer": 0,
+   "why": "A company block stays."
   },
   {
-   "type": "recall",
-   "q": "Name the three levels of settings.",
-   "model": "Enterprise (company), project (one code folder) and user (just you).",
-   "why": "Compare with the model answer."
+   "type": "mc",
+   "q": "What are the three levels of settings?",
+   "options": [
+    "Morning, noon and night",
+    "Editor, terminal and browser",
+    "Free, paid and trial",
+    "Company, project and user"
+   ],
+   "answer": 3,
+   "why": "Enterprise (company), project (one code folder) and user (just you)."
   },
   {
    "type": "mc",

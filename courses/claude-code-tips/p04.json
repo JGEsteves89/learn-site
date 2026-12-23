@@ -43,8 +43,15 @@
   },
   {
    "t": "think",
-   "q": "A 3,000 line result is wrong. Which was cheaper: fixing the plan or fixing the code?",
-   "a": "The plan. Wrong code needs many changes. A wrong plan needs one sentence."
+   "q": "Claude may build the wrong big thing. Where is it cheapest to catch that?",
+   "options": [
+    "Fixing the code: plans cannot be changed",
+    "Both cost exactly the same",
+    "Fixing the plan: a sentence instead of many changes",
+    "Neither: wrong results fix themselves"
+   ],
+   "answer": 2,
+   "why": "A wrong idea is cheap to fix in the plan."
   },
   {
    "t": "text",
@@ -85,16 +92,28 @@
    "why": "A plan lets you fix the idea before any code exists."
   },
   {
-   "type": "tf",
-   "q": "You must use a special mode to ask for a plan.",
-   "answer": false,
-   "why": "The talk says you only ask in plain words, for example: before you write code, make a plan."
+   "type": "mc",
+   "q": "How do you get a plan before code?",
+   "options": [
+    "Switch to a special planning program",
+    "Restart with a secret code",
+    "Write the plan yourself and hide it",
+    "Just ask in plain words to plan first"
+   ],
+   "answer": 3,
+   "why": "For example: before you write code, make a plan."
   },
   {
-   "type": "recall",
-   "q": "Name the three kinds of tool that Claude Code uses to work.",
-   "model": "Search files, run bash commands and edit files. It combines them by itself.",
-   "why": "Compare with the model answer."
+   "type": "mc",
+   "q": "Which set of tools does it mainly work with?",
+   "options": [
+    "Send emails, make calls, print pages",
+    "Search files, run commands, edit files",
+    "Draw images, play sound, record video",
+    "Autocomplete, spell check, colour themes"
+   ],
+   "answer": 1,
+   "why": "It combines these by itself."
   },
   {
    "type": "mc",

@@ -53,7 +53,14 @@
   {
    "t": "think",
    "q": "Why give Claude all the tools your team already uses?",
-   "a": "Then it can do the same work as a team member: look things up, run checks and act for you."
+   "options": [
+    "It then needs no instructions ever",
+    "Tools make prompts shorter for the model",
+    "It stops asking you anything at all",
+    "It can then look things up, check and act like a teammate"
+   ],
+   "answer": 3,
+   "why": "Give it what your team already uses."
   },
   {
    "t": "text",
@@ -85,16 +92,28 @@
    "why": "The talk suggests telling it to use --help to learn the tool."
   },
   {
-   "type": "tf",
-   "q": "MCP is a way to connect extra tools to Claude Code.",
-   "answer": true,
-   "why": "Yes. You add an MCP tool and tell Claude how to use it."
+   "type": "mc",
+   "q": "What is MCP for?",
+   "options": [
+    "To change the colour theme",
+    "To make the model smaller",
+    "To block every outside tool",
+    "To connect extra tools and services to Claude Code"
+   ],
+   "answer": 3,
+   "why": "You add an MCP tool and tell Claude how to use it."
   },
   {
-   "type": "recall",
-   "q": "How do you make Claude remember a tool for future sessions?",
-   "model": "Write it in the CLAUDE.md file, because it is read at the start of every session.",
-   "why": "Compare with the model answer."
+   "type": "mc",
+   "q": "How do you make Claude remember a tool in future sessions?",
+   "options": [
+    "Write it in the CLAUDE.md file",
+    "Say it louder in the chat",
+    "Keep the same window open forever",
+    "Rename the tool to \"claude\""
+   ],
+   "answer": 0,
+   "why": "CLAUDE.md is read at the start of every session."
   },
   {
    "type": "mc",

@@ -57,7 +57,14 @@
   {
    "t": "think",
    "q": "Which is better: one big try, or three tries with a check each time?",
-   "a": "Three tries with checks. Each check shows the mistakes, so each try is better."
+   "options": [
+    "One big try: checks only slow it down",
+    "Three tries with a check: each check shows what to fix",
+    "Three tries with no checks at all",
+    "They always end the same"
+   ],
+   "answer": 1,
+   "why": "Two or three rounds often reach a very good result."
   },
   {
    "t": "text",
@@ -89,16 +96,28 @@
    "why": "A feedback loop lets it find and fix its own mistakes."
   },
   {
-   "type": "tf",
-   "q": "Claude Code can only read text, not pictures.",
-   "answer": false,
-   "why": "It is fully multimodal: you can drag in an image, give a path or paste it."
+   "type": "mc",
+   "q": "Can you show Claude Code a picture of a design?",
+   "options": [
+    "Yes: drag it in, give a path or paste it",
+    "No: only plain text",
+    "Only after turning it into code",
+    "Only on phones"
+   ],
+   "answer": 0,
+   "why": "It can read images."
   },
   {
-   "type": "recall",
-   "q": "Describe the feedback loop in four short steps.",
-   "model": "Build, check with a tool such as tests or a screenshot, compare with the goal, fix and repeat.",
-   "why": "Compare with the model answer."
+   "type": "mc",
+   "q": "Which is the feedback loop?",
+   "options": [
+    "Ask, wait, accept, forget",
+    "Build, check, compare with the goal, fix and repeat",
+    "Plan, build once, ship without looking",
+    "Build, delete, start again from zero"
+   ],
+   "answer": 1,
+   "why": "A way to check lets it fix its own mistakes."
   },
   {
    "type": "mc",

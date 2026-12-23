@@ -68,7 +68,14 @@
   {
    "t": "think",
    "q": "Why start with questions and not with edits?",
-   "a": "Questions are low risk. You learn what Claude Code does well and where you need to guide it."
+   "options": [
+    "Low risk, and you learn where it is strong",
+    "Claude cannot edit files at all",
+    "Edits are only allowed after a week",
+    "Questions make the code run faster"
+   ],
+   "answer": 0,
+   "why": "Questions show you where you need to guide it."
   }
  ],
  "summary": [
@@ -91,16 +98,28 @@
    "why": "Q&A first. It is safe and it teaches you how to prompt."
   },
   {
-   "type": "tf",
-   "q": "Claude Code needs a long indexing step before you can ask questions.",
-   "answer": false,
-   "why": "The talk says there is no indexing and no wait."
+   "type": "mc",
+   "q": "Must you wait for indexing before asking about your code?",
+   "options": [
+    "Yes: a long one before each session",
+    "No: there is no indexing and no wait",
+    "Yes: once a week",
+    "Yes: your code is first uploaded to be indexed"
+   ],
+   "answer": 1,
+   "why": "Your code stays local."
   },
   {
-   "type": "recall",
-   "q": "Name two kinds of question you can ask about code.",
-   "model": "For example: how is this code used, how do I create this class, why does this function have so many arguments (using git history), what did I ship this week.",
-   "why": "Compare with the model answer."
+   "type": "mc",
+   "q": "Which question can it answer from your project?",
+   "options": [
+    "\"What will my users want next year?\"",
+    "\"What did I ship this week?\"",
+    "\"What is my colleague thinking right now?\"",
+    "\"Which lottery number will win?\""
+   ],
+   "answer": 1,
+   "why": "It can read git history to answer questions about the code and your work."
   },
   {
    "type": "mc",
@@ -116,15 +135,15 @@
   },
   {
    "type": "mc",
-   "q": "Onboarding at Anthropic went from about 2 to 3 weeks to about...",
+   "q": "What happened to onboarding at Anthropic, and why?",
    "options": [
-    "2 to 3 days",
-    "1 hour",
-    "5 weeks",
-    "It did not change"
+    "New people no longer need to understand the code",
+    "Onboarding got slower but more careful",
+    "Only senior people can onboard with it",
+    "New people can ask about the code and learn much faster"
    ],
-   "answer": 0,
-   "why": "The talk says about 2 to 3 days."
+   "answer": 3,
+   "why": "Questions about the codebase shorten onboarding a lot."
   }
  ]
 }

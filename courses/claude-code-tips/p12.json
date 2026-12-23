@@ -50,8 +50,15 @@
   },
   {
    "t": "think",
-   "q": "Which single tip would help your own work most, and why?",
-   "a": "Your answer. A good one names the tip and the job where it would save time."
+   "q": "A teammate gets poor results on big tasks. Which tip would help most?",
+   "options": [
+    "Give Claude a way to check its own work",
+    "Always accept the first result",
+    "Write longer prompts and skip tests",
+    "Run every session in the same folder"
+   ],
+   "answer": 0,
+   "why": "With tests or screenshots it fixes itself."
   },
   {
    "t": "text",
@@ -80,10 +87,16 @@
  ],
  "test": [
   {
-   "type": "recall",
-   "q": "In what order would you use these ideas in the first week?",
-   "model": "Set up, ask questions about the code, plan then edit, add your tools and CLAUDE.md, add feedback with tests or screenshots, then share setup with the team.",
-   "why": "Compare with the model answer."
+   "type": "mc",
+   "q": "Which order fits the first week?",
+   "options": [
+    "Add company rules, then automate, then learn the basics",
+    "Edit big features first, then ask questions if it fails",
+    "Ask questions, then plan and edit, then add tools and checks",
+    "Automate everything, then read what it does"
+   ],
+   "answer": 2,
+   "why": "Then share the setup with the team."
   },
   {
    "type": "mc",
@@ -112,11 +125,17 @@
    "review": "Part 6"
   },
   {
-   "type": "tf",
-   "q": "A long CLAUDE.md is the best way to give context.",
-   "answer": false,
-   "why": "Keep it short.",
-   "review": "Part 7"
+   "review": "Part 7",
+   "type": "mc",
+   "q": "What is the best way to use CLAUDE.md?",
+   "options": [
+    "Make it as long as possible",
+    "Keep it short and useful",
+    "Leave it empty on purpose",
+    "Copy the whole code base into it"
+   ],
+   "answer": 1,
+   "why": "A long file uses up context."
   },
   {
    "type": "mc",
@@ -132,11 +151,17 @@
    "review": "Part 10"
   },
   {
-   "type": "recall",
-   "q": "Name one rule that a company can set that employees cannot change.",
-   "model": "A block on a web address that Claude must never fetch, set in the enterprise settings.",
-   "why": "Compare with the model answer.",
-   "review": "Part 8"
+   "review": "Part 8",
+   "type": "mc",
+   "q": "Which is a rule a company can set that employees cannot change?",
+   "options": [
+    "Which colour theme each person sees",
+    "Which words a person may type",
+    "What time each person starts work",
+    "A block on a web address Claude must never fetch"
+   ],
+   "answer": 3,
+   "why": "Set in the company settings, people cannot override it."
   }
  ]
 }

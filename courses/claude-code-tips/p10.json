@@ -55,7 +55,14 @@
   {
    "t": "think",
    "q": "What is new about this compared with an old script?",
-   "a": "The tool can understand text, not only match patterns."
+   "options": [
+    "It never needs a prompt",
+    "It can understand text, not only match patterns",
+    "It can only run when a person is watching",
+    "It works without any input"
+   ],
+   "answer": 1,
+   "why": "That is the difference from a classic script."
   },
   {
    "t": "text",
@@ -87,16 +94,28 @@
    "why": "It is the non-chat way, and the same SDK that Claude Code uses."
   },
   {
-   "type": "tf",
-   "q": "The talk says output can be JSON.",
-   "answer": true,
-   "why": "JSON and streaming JSON are named."
+   "type": "mc",
+   "q": "A script must read Claude's answer. What can you ask for?",
+   "options": [
+    "Only spoken audio",
+    "A format a program can read, such as JSON",
+    "Only printed paper",
+    "Only a picture of text"
+   ],
+   "answer": 1,
+   "why": "You can pick the output format, including JSON and streaming JSON."
   },
   {
-   "type": "recall",
-   "q": "Give one example of piping data into Claude.",
-   "model": "For example: pipe git status, a large log, or data from the Sentry command line tool into Claude, then ask for what matters.",
-   "why": "Compare with the model answer."
+   "type": "mc",
+   "q": "Which is an example of piping data into Claude?",
+   "options": [
+    "Type the whole log again by hand",
+    "Print the log and take a photo",
+    "Send a large log into Claude and ask what matters",
+    "Delete the log to make room"
+   ],
+   "answer": 2,
+   "why": "You can pipe data in and out."
   },
   {
    "type": "mc",
