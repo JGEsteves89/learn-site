@@ -49,7 +49,14 @@
   {
    "t": "think",
    "q": "Your first idea scores badly on the test set. Is the project dead?",
-   "a": "No. Read the failures. Often a prompt change, a few chunks of data, or a narrower task fixes most of it. If not, a different idea with the same test method costs little."
+   "options": [
+    "Yes: a bad first score is final",
+    "No: just ignore the score and launch",
+    "No: read the failures, then change the prompt, data or task",
+    "Yes: unless you buy the biggest model"
+   ],
+   "answer": 2,
+   "why": "The same test method works for the next idea too."
   },
   {
    "t": "text",
@@ -79,9 +86,16 @@
  ],
  "test": [
   {
-   "type": "recall",
-   "q": "Write the 7 steps of the plan from memory (short words are fine).",
-   "model": "Problem; 20 real tasks with good answers; simplest version; add data if facts are missing; guardrails and attack tests; launch gates and 10 users; feedback into test cases."
+   "type": "mc",
+   "q": "Which plan is in the right order?",
+   "options": [
+    "Build the full app, launch big, then think of tests",
+    "Define problem and test tasks, then build simple and launch small",
+    "Fine-tune first, then look for a problem",
+    "Buy a domain, design screens, then ask what it is for"
+   ],
+   "answer": 1,
+   "why": "Then add data, guardrails, gates and feedback as needed."
   },
   {
    "type": "mc",
@@ -94,14 +108,6 @@
    ],
    "answer": 1,
    "why": "The test tasks define what \"good\" means and let you compare any version."
-  },
-  {
-   "type": "num",
-   "q": "Gate: made-up facts must be below 5% of 40 test runs. 3 runs had made-up facts. What is the rate in %?",
-   "answer": 7.5,
-   "tol": 0.1,
-   "unit": "%",
-   "why": "3 / 40 = 0.075 = 7.5%. That is above 5%, so it fails the gate."
   },
   {
    "type": "mc",
@@ -130,10 +136,17 @@
    "review": "Part 14"
   },
   {
-   "type": "recall",
+   "review": "Part 7",
+   "type": "mc",
    "q": "Part 7 review: why is a test set more valuable than any single prompt?",
-   "model": "Prompts and models change, but the test set stays. It lets you compare any new version fast and keeps old failures from coming back.",
-   "review": "Part 7"
+   "options": [
+    "A test set makes the model smarter by itself",
+    "Prompts cannot be saved",
+    "Prompts and models change, but the test set keeps comparing them",
+    "A test set removes all future failures"
+   ],
+   "answer": 2,
+   "why": "It also keeps old failures from coming back."
   }
  ]
 }

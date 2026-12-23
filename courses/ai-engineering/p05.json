@@ -1,18 +1,151 @@
-{"slides":[
-{"t":"text","title":"Hook: 100 right answers, none the same","bullets":["Ask: \"Summarise this letter.\" There are thousands of good summaries.","You cannot compare to one text and say pass or fail.","So how do you test an AI answer?"]},
-{"t":"key","term":"Evaluation (\"eval\")","def":"A repeatable way to measure how good an AI system is on tasks that matter to you. Like a test suite, but for answers that can vary.","note":"The book says evaluation is the biggest blocker to real AI products."},
-{"t":"flow","title":"Three kinds of checks, from cheap to costly","items":["**Exact checks:** the answer must match (a number, a label, valid JSON)","**Rule or similarity checks:** contains the key fact, no forbidden words, close in meaning to a good answer","**Judge checks:** a person or another model grades the quality"],"caption":"Use the cheapest check that is good enough for each question."},
-{"t":"example","title":"Pick the check","problem":"Task: read a letter and return the amount due as a number. How do you check?","steps":["There is one right value (for example 125.40).","So an exact check works: compare the number.","No judge is needed."],"answer":"Exact check. Cheap, fast, and no argument about the result."},
-{"t":"key","term":"Ground truth","def":"The correct answer (or the good answer) that you wrote down before you run the test.","note":"No ground truth, no real score. Write it first."},
-{"t":"text","title":"What to measure, not only \"correct\"","bullets":["**Right facts** and **made-up facts**","**Tone** and **language variety**","**Safety:** harmful or private content","**Speed** and **cost**"],"note":"This is your checklist for the task of 6 Jan."},
-{"t":"think","q":"A chatbot passes your 5 tests. Your boss says: \"So it works.\" What is missing?","a":"Five tests is a tiny sample. You need many real examples, odd cases, repeats, and a score that you track over time."}
-],
-"summary":["Evaluation = a repeatable measurement of quality on your own tasks.","Use exact checks when there is one right answer.","Use rules, similarity or judges when many answers are good.","Write the ground truth before you run the test.","Measure facts, tone, safety, speed and cost, not only correctness."],
-"test":[
-{"type":"mc","q":"Which task can use a cheap exact check?","options":["Write a poem about spring","Return the due date from an invoice in the format YYYY-MM-DD","Explain a law kindly","Suggest names for a shop"],"answer":1,"why":"A date in a fixed format has one right value. Poems and advice have many good answers."},
-{"type":"recall","q":"What is ground truth and when do you write it?","model":"The correct or good answer for a test task. You write it before running the test, so the score is not shaped by the result."},
-{"type":"mc","q":"A summary has no single right answer. Which check fits best?","options":["Exact match with one summary","A judge (person or model) with clear criteria, plus rule checks like \"mentions the amount\"","No check","Count the words only"],"answer":1,"why":"Many summaries are good, so use criteria and graders, and add rules for facts that must be present."},
-{"type":"recall","q":"List four things to measure in an AI feature besides \"correct\".","model":"Any four of: made-up facts, tone, language variety, safety, speed, cost."},
-{"type":"tf","q":"If an AI feature passes 5 tests, you know it is ready.","answer":false,"why":"Five examples is a tiny sample. Use many real and odd cases."},
-{"type":"mc","q":"Part 3 review: why run an AI test many times?","options":["The test gets faster","Answers can vary, so you need a pass rate","The model learns from the test","To use more tokens"],"answer":1,"why":"Each run is one random sample. Many runs show how stable it is.","review":"Part 3"}
-]}
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "Hook: 100 right answers, none the same",
+   "bullets": [
+    "Ask: \"Summarise this letter.\" There are thousands of good summaries.",
+    "You cannot compare to one text and say pass or fail.",
+    "So how do you test an AI answer?"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Evaluation (\"eval\")",
+   "def": "A repeatable way to measure how good an AI system is on tasks that matter to you. Like a test suite, but for answers that can vary.",
+   "note": "The book says evaluation is the biggest blocker to real AI products."
+  },
+  {
+   "t": "flow",
+   "title": "Three kinds of checks, from cheap to costly",
+   "items": [
+    "**Exact checks:** the answer must match (a number, a label, valid JSON)",
+    "**Rule or similarity checks:** contains the key fact, no forbidden words, close in meaning to a good answer",
+    "**Judge checks:** a person or another model grades the quality"
+   ],
+   "caption": "Use the cheapest check that is good enough for each question."
+  },
+  {
+   "t": "example",
+   "title": "Pick the check",
+   "problem": "Task: read a letter and return the amount due as a number. How do you check?",
+   "steps": [
+    "There is one right value (for example 125.40).",
+    "So an exact check works: compare the number.",
+    "No judge is needed."
+   ],
+   "answer": "Exact check. Cheap, fast, and no argument about the result."
+  },
+  {
+   "t": "key",
+   "term": "Ground truth",
+   "def": "The correct answer (or the good answer) that you wrote down before you run the test.",
+   "note": "No ground truth, no real score. Write it first."
+  },
+  {
+   "t": "text",
+   "title": "What to measure, not only \"correct\"",
+   "bullets": [
+    "**Right facts** and **made-up facts**",
+    "**Tone** and **language variety**",
+    "**Safety:** harmful or private content",
+    "**Speed** and **cost**"
+   ],
+   "note": "This is your checklist for the task of 6 Jan."
+  },
+  {
+   "t": "think",
+   "q": "A chatbot passes your 5 tests. Your boss says: \"So it works.\" What is missing?",
+   "options": [
+    "Many real and odd cases, repeats and a tracked score",
+    "A bigger screen for the demo",
+    "One more test with the same easy input",
+    "A nicer name for the feature"
+   ],
+   "answer": 0,
+   "why": "Five examples cannot show the rare failures."
+  }
+ ],
+ "summary": [
+  "Evaluation = a repeatable measurement of quality on your own tasks.",
+  "Use exact checks when there is one right answer.",
+  "Use rules, similarity or judges when many answers are good.",
+  "Write the ground truth before you run the test.",
+  "Measure facts, tone, safety, speed and cost, not only correctness."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "Which task can use a cheap exact check?",
+   "options": [
+    "Write a poem about spring",
+    "Return the due date from an invoice in the format YYYY-MM-DD",
+    "Explain a law kindly",
+    "Suggest names for a shop"
+   ],
+   "answer": 1,
+   "why": "A date in a fixed format has one right value. Poems and advice have many good answers."
+  },
+  {
+   "type": "mc",
+   "q": "What is ground truth, and when do you write it?",
+   "options": [
+    "The good answer, written before you run the test",
+    "The model's first answer, saved after the test",
+    "The score a judge gives at the end",
+    "The average of all the answers"
+   ],
+   "answer": 0,
+   "why": "Writing it first stops the result from shaping the score."
+  },
+  {
+   "type": "mc",
+   "q": "A summary has no single right answer. Which check fits best?",
+   "options": [
+    "Exact match with one summary",
+    "A judge (person or model) with clear criteria, plus rule checks like \"mentions the amount\"",
+    "No check",
+    "Count the words only"
+   ],
+   "answer": 1,
+   "why": "Many summaries are good, so use criteria and graders, and add rules for facts that must be present."
+  },
+  {
+   "type": "mc",
+   "q": "What should you measure besides \"is it correct\"?",
+   "options": [
+    "Only whether the answer looks long",
+    "Logo, colours and number of buttons",
+    "Only the number of words used",
+    "Made-up facts, tone, safety, speed and cost"
+   ],
+   "answer": 3,
+   "why": "Correct is not the only thing that matters."
+  },
+  {
+   "type": "mc",
+   "q": "An AI feature passes 5 tests. Is it ready?",
+   "options": [
+    "Yes: five passes prove it",
+    "Yes: if one person ran them",
+    "No: tests cannot be used with AI",
+    "No: five is a tiny sample"
+   ],
+   "answer": 3,
+   "why": "Use many real and odd cases."
+  },
+  {
+   "type": "mc",
+   "q": "Part 3 review: why run an AI test many times?",
+   "options": [
+    "The test gets faster",
+    "Answers can vary, so you need a pass rate",
+    "The model learns from the test",
+    "To use more tokens"
+   ],
+   "answer": 1,
+   "why": "Each run is one random sample. Many runs show how stable it is.",
+   "review": "Part 3"
+  }
+ ]
+}

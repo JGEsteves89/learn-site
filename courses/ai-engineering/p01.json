@@ -1,18 +1,145 @@
-{"slides":[
-{"t":"text","title":"Hook: you can build an AI app this weekend","bullets":["A few years ago you needed a research team to make an AI.","Today you can call a ready-made model with a few lines of code.","So building is easy. **Making it good and safe is the hard part.**"]},
-{"t":"key","term":"Foundation model","def":"A very large AI model, trained once on huge amounts of data, that can do many different tasks. Examples: the models behind Claude, ChatGPT and Gemini.","note":"You do not train it. You use it, and you shape it."},
-{"t":"key","term":"AI engineering","def":"The work of building real products on top of foundation models: choosing a model, prompting it, giving it data, testing it, and running it at a good cost.","note":"Chip Huyen's book is about this job."},
-{"t":"flow","title":"Old way and new way","items":["Old: collect data, train your own small model, then build the app","New: pick a ready model, write the instructions, connect your data","New: spend most of the time on **testing** and fixing"],"caption":"The model is now a part you rent. The product is your job."},
-{"t":"text","title":"Where your skills fit","bullets":["**Software skills:** APIs, data, speed, cost, errors.","**QA skills:** write tests, find edge cases, measure quality.","Many teams build fast and test late. A good tester is rare and useful."]},
-{"t":"think","q":"A normal program gives the same answer each time. What is different about an AI feature when you test it?","a":"The answer can change each time, and many answers can be right. So you cannot just compare to one fixed text. You need other kinds of checks."},
-{"t":"text","title":"A common wrong idea","bullets":["Wrong: \"The model is smart, so the product will be fine.\"","Right: the model is only one part. Wrong answers, slow answers and high bills still happen.","A demo that works 3 times is not a product."]}
-],
-"summary":["A foundation model is a large ready-made model for many tasks.","AI engineering = building products on top of these models.","The model is a part you rent. Prompts, data, tests and cost are your job.","AI outputs vary, so testing needs new methods. Testers are very valuable here."],
-"test":[
-{"type":"mc","q":"What is a foundation model?","options":["A small model you train from zero for one task","A large model trained once that can do many tasks","The database where your app keeps data","The screen the user sees"],"answer":1,"why":"It is trained once on a lot of data and reused for many tasks. You do not usually train it yourself."},
-{"type":"recall","q":"In one or two sentences: what is AI engineering?","model":"Building real products on top of ready-made foundation models: choosing a model, writing prompts, connecting data, testing, and managing cost and speed."},
-{"type":"mc","q":"A team says: \"The model is very smart, so we need little testing.\" What is the best reply?","options":["Agree: strong models rarely fail","The model is one part; wrong, slow or costly answers still happen, so test the whole product","Testing is only needed for small models","Test only the first answer"],"answer":1,"why":"Even strong models give wrong or made-up answers. The product around it can also fail."},
-{"type":"tf","q":"With ready-made models, building a demo is easy but building a reliable product is still hard.","answer":true,"why":"Demos hide the rare failures. Reliability needs testing and monitoring."},
-{"type":"mc","q":"Why is testing an AI feature different from testing a calculator?","options":["The AI has no input","Many different answers can be right, and answers can change each time","Calculators cannot be tested","AI answers are always the same"],"answer":1,"why":"You cannot compare to one fixed text, so you need scoring rules, graders and test sets."},
-{"type":"recall","q":"Name two skills from your own background that matter in AI engineering, and why.","model":"For example: testing (writing test cases, finding edge cases, measuring quality) and backend skills (APIs, speed, cost, error handling). Both decide if the product is reliable."}
-]}
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "Hook: you can build an AI app this weekend",
+   "bullets": [
+    "A few years ago you needed a research team to make an AI.",
+    "Today you can call a ready-made model with a few lines of code.",
+    "So building is easy. **Making it good and safe is the hard part.**"
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Foundation model",
+   "def": "A very large AI model, trained once on huge amounts of data, that can do many different tasks. Examples: the models behind Claude, ChatGPT and Gemini.",
+   "note": "You do not train it. You use it, and you shape it."
+  },
+  {
+   "t": "key",
+   "term": "AI engineering",
+   "def": "The work of building real products on top of foundation models: choosing a model, prompting it, giving it data, testing it, and running it at a good cost.",
+   "note": "Chip Huyen's book is about this job."
+  },
+  {
+   "t": "flow",
+   "title": "Old way and new way",
+   "items": [
+    "Old: collect data, train your own small model, then build the app",
+    "New: pick a ready model, write the instructions, connect your data",
+    "New: spend most of the time on **testing** and fixing"
+   ],
+   "caption": "The model is now a part you rent. The product is your job."
+  },
+  {
+   "t": "text",
+   "title": "Where your skills fit",
+   "bullets": [
+    "**Software skills:** APIs, data, speed, cost, errors.",
+    "**QA skills:** write tests, find edge cases, measure quality.",
+    "Many teams build fast and test late. A good tester is rare and useful."
+   ]
+  },
+  {
+   "t": "think",
+   "q": "A normal program gives the same answer each time. What is different about an AI feature when you test it?",
+   "options": [
+    "AI features cannot be tested at all",
+    "The same input always gives the same text",
+    "Answers vary and many can be right, so one fixed text is not enough",
+    "Only the screen needs to be tested"
+   ],
+   "answer": 2,
+   "why": "You need other kinds of checks."
+  },
+  {
+   "t": "text",
+   "title": "A common wrong idea",
+   "bullets": [
+    "Wrong: \"The model is smart, so the product will be fine.\"",
+    "Right: the model is only one part. Wrong answers, slow answers and high bills still happen.",
+    "A demo that works 3 times is not a product."
+   ]
+  }
+ ],
+ "summary": [
+  "A foundation model is a large ready-made model for many tasks.",
+  "AI engineering = building products on top of these models.",
+  "The model is a part you rent. Prompts, data, tests and cost are your job.",
+  "AI outputs vary, so testing needs new methods. Testers are very valuable here."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What is a foundation model?",
+   "options": [
+    "A small model you train from zero for one task",
+    "A large model trained once that can do many tasks",
+    "The database where your app keeps data",
+    "The screen the user sees"
+   ],
+   "answer": 1,
+   "why": "It is trained once on a lot of data and reused for many tasks. You do not usually train it yourself."
+  },
+  {
+   "type": "mc",
+   "q": "What is AI engineering?",
+   "options": [
+    "Building products on top of ready-made large models",
+    "Training a new large model from zero",
+    "Writing the app screens without any model",
+    "Buying servers to run old software"
+   ],
+   "answer": 0,
+   "why": "You pick a model, write prompts, connect data, test, and manage cost and speed."
+  },
+  {
+   "type": "mc",
+   "q": "A team says: \"The model is very smart, so we need little testing.\" What is the best reply?",
+   "options": [
+    "Agree: strong models rarely fail",
+    "The model is one part; wrong, slow or costly answers still happen, so test the whole product",
+    "Testing is only needed for small models",
+    "Test only the first answer"
+   ],
+   "answer": 1,
+   "why": "Even strong models give wrong or made-up answers. The product around it can also fail."
+  },
+  {
+   "type": "mc",
+   "q": "Why is a demo easy but a reliable product hard?",
+   "options": [
+    "A demo needs a bigger model than a product",
+    "Ready-made models cannot be used in products",
+    "A product never needs a model",
+    "A demo hides rare failures; a product must handle them"
+   ],
+   "answer": 3,
+   "why": "Reliability needs testing and monitoring."
+  },
+  {
+   "type": "mc",
+   "q": "Why is testing an AI feature different from testing a calculator?",
+   "options": [
+    "The AI has no input",
+    "Many different answers can be right, and answers can change each time",
+    "Calculators cannot be tested",
+    "AI answers are always the same"
+   ],
+   "answer": 1,
+   "why": "You cannot compare to one fixed text, so you need scoring rules, graders and test sets."
+  },
+  {
+   "type": "mc",
+   "q": "Which skill from software work matters most for trusting an AI feature?",
+   "options": [
+    "Finding edge cases and measuring quality, as a tester does",
+    "Memorising the names of all models",
+    "Drawing the logo of the app",
+    "Typing prompts as fast as possible"
+   ],
+   "answer": 0,
+   "why": "Testing and backend skills decide if the product is reliable."
+  }
+ ]
+}

@@ -70,7 +70,14 @@
   {
    "t": "think",
    "q": "How can you reduce made-up facts in a Finanças helper?",
-   "a": "Give it the real documents to use (Part 10), tell it to say \"I do not know\" when the text has no answer, use low randomness, and test with questions that have no answer."
+   "options": [
+    "Ask it to sound more confident",
+    "Give it the real documents and let it say \"I do not know\"",
+    "Raise the randomness",
+    "Only test questions with clear answers"
+   ],
+   "answer": 1,
+   "why": "Also test with questions that have no answer."
   }
  ],
  "summary": [
@@ -94,17 +101,16 @@
    "why": "Exact tasks need steady output. High randomness could change digits."
   },
   {
-   "type": "recall",
-   "q": "In your own words, what is a hallucination?",
-   "model": "A false or invented answer written in a confident way, because the model predicts likely text and does not verify facts."
-  },
-  {
-   "type": "num",
-   "q": "A test passes in 9 of 10 runs. What is the pass rate in %?",
-   "answer": 90,
-   "tol": 0,
-   "unit": "%",
-   "why": "9 / 10 = 0.9 = 90%."
+   "type": "mc",
+   "q": "What is a hallucination?",
+   "options": [
+    "An answer that is very slow",
+    "An answer in the wrong language",
+    "A false answer that sounds sure",
+    "A refusal to answer"
+   ],
+   "answer": 2,
+   "why": "The model writes likely text and does not check facts."
   },
   {
    "type": "mc",
@@ -119,10 +125,16 @@
    "why": "One run is one sample of a random process."
   },
   {
-   "type": "tf",
-   "q": "The model checks facts on the internet before each answer by default.",
-   "answer": false,
-   "why": "By default it writes likely text from what it learned. Search must be added by you (Part 10)."
+   "type": "mc",
+   "q": "Does the model check facts on the internet before each answer by default?",
+   "options": [
+    "Yes: it checks every answer online",
+    "No: it writes likely text unless you add search",
+    "Yes: but only for dates",
+    "No: it cannot produce facts at all"
+   ],
+   "answer": 1,
+   "why": "Search must be added by you (Part 10)."
   },
   {
    "type": "mc",

@@ -1,18 +1,152 @@
-{"slides":[
-{"t":"text","title":"Hook: the model is 10% of the product","bullets":["Users meet a screen, not a model.","Around the model sit checks, data, logs and feedback.","Build it in small steps, and measure each step."]},
-{"t":"flow","title":"Layers of an AI product (build in this order)","items":["1. Model call with a good prompt","2. Add your data (RAG) and tools","3. **Guardrails:** check inputs and outputs","4. **Logging** and monitoring","5. **User feedback** and improvement loop"],"caption":"Add a layer only when your tests show you need it."},
-{"t":"key","term":"Guardrail","def":"A check around the model that blocks or fixes bad input or output: private data, harmful content, wrong format, banned words.","note":"Example: before showing an answer, check that it is valid JSON and in Portuguese."},
-{"t":"key","term":"Monitoring","def":"Watching the live system: errors, cost, speed, and quality scores on a sample of real use.","note":"Quality can drop without any error message, for example after a model update."},
-{"t":"text","title":"Learn from users","bullets":["Add a simple thumbs up and down, with an optional reason.","Save the question, the answer and the version used (with consent and no private data).","Turn bad cases into test cases (Part 7)."],"note":"Privacy: say what you save. In Europe, the GDPR rules apply: check your country."},
-{"t":"example","title":"A launch gate","problem":"Rules to launch: normal cases ≥ 95%, risky cases ≥ 90%, cost per request ≤ 4, first word ≤ 2 seconds. Results: normal 96%, risky 85%, cost 3.2, first word 1.5 s. Launch?","steps":["Normal 96 ≥ 95: pass.","Risky 85 < 90: fail.","Cost 3.2 ≤ 4: pass. Speed 1.5 ≤ 2: pass."],"answer":"No. One gate fails (risky cases). Fix and test again. Write the gates before you see the numbers."},
-{"t":"think","q":"Why is a small first release to 10 users often better than a big launch?","a":"You learn from real use cheaply, with little harm if it fails. The bad cases feed your test set before many people see them."}
-],
-"summary":["Build in layers: model, data and tools, guardrails, monitoring, feedback.","Guardrails check inputs and outputs.","Monitoring watches errors, cost, speed and quality in live use.","User feedback becomes new test cases.","Write launch gates first, then measure."],
-"test":[
-{"type":"mc","q":"What does a guardrail do?","options":["Trains the model","Checks or blocks bad input and output","Makes it cheaper","Stores documents"],"answer":1,"why":"It is a safety check around the model."},
-{"type":"recall","q":"Why monitor an AI app after launch even if no errors appear?","model":"Quality can drop silently, for example after a model update or new kinds of user questions. Monitoring a sample of live answers finds it."},
-{"type":"mc","q":"A user clicks thumbs down with a comment. What is the best use?","options":["Ignore it","Review it and, if real, add it as a test case","Delete it","Show it to all users"],"answer":1,"why":"Real failures are the best new tests."},
-{"type":"mc","q":"Gates: normal ≥ 90%, risky ≥ 90%. Results: normal 93%, risky 90%. What is the decision?","options":["Fail","Pass: both meet the gate","Cannot tell","Test again forever"],"answer":1,"why":"93 ≥ 90 and 90 ≥ 90. Both pass."},
-{"type":"tf","q":"You should decide your launch gates after seeing the results.","answer":false,"why":"Deciding afterwards lets you bend the rules to fit. Write gates first."},
-{"type":"mc","q":"Part 12 review: why do agents need hard limits?","options":["They look nicer","They can loop or act wrongly, costing money or causing harm","Tokens are free","Limits make them smarter"],"answer":1,"why":"Max steps, max cost and approvals stop runaway behaviour.","review":"Part 12"}
-]}
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "Hook: the model is 10% of the product",
+   "bullets": [
+    "Users meet a screen, not a model.",
+    "Around the model sit checks, data, logs and feedback.",
+    "Build it in small steps, and measure each step."
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "Layers of an AI product (build in this order)",
+   "items": [
+    "1. Model call with a good prompt",
+    "2. Add your data (RAG) and tools",
+    "3. **Guardrails:** check inputs and outputs",
+    "4. **Logging** and monitoring",
+    "5. **User feedback** and improvement loop"
+   ],
+   "caption": "Add a layer only when your tests show you need it."
+  },
+  {
+   "t": "key",
+   "term": "Guardrail",
+   "def": "A check around the model that blocks or fixes bad input or output: private data, harmful content, wrong format, banned words.",
+   "note": "Example: before showing an answer, check that it is valid JSON and in Portuguese."
+  },
+  {
+   "t": "key",
+   "term": "Monitoring",
+   "def": "Watching the live system: errors, cost, speed, and quality scores on a sample of real use.",
+   "note": "Quality can drop without any error message, for example after a model update."
+  },
+  {
+   "t": "text",
+   "title": "Learn from users",
+   "bullets": [
+    "Add a simple thumbs up and down, with an optional reason.",
+    "Save the question, the answer and the version used (with consent and no private data).",
+    "Turn bad cases into test cases (Part 7)."
+   ],
+   "note": "Privacy: say what you save. In Europe, the GDPR rules apply: check your country."
+  },
+  {
+   "t": "example",
+   "title": "A launch gate",
+   "problem": "Rules to launch: normal cases ≥ 95%, risky cases ≥ 90%, cost per request ≤ 4, first word ≤ 2 seconds. Results: normal 96%, risky 85%, cost 3.2, first word 1.5 s. Launch?",
+   "steps": [
+    "Normal 96 ≥ 95: pass.",
+    "Risky 85 < 90: fail.",
+    "Cost 3.2 ≤ 4: pass. Speed 1.5 ≤ 2: pass."
+   ],
+   "answer": "No. One gate fails (risky cases). Fix and test again. Write the gates before you see the numbers."
+  },
+  {
+   "t": "think",
+   "q": "Why is a small first release to 10 users often better than a big launch?",
+   "options": [
+    "Ten users cannot find any problem",
+    "Small releases need no tests",
+    "You learn from real use cheaply, with little harm if it fails",
+    "Big launches are not allowed for AI"
+   ],
+   "answer": 2,
+   "why": "Bad cases feed your test set before many people see them."
+  }
+ ],
+ "summary": [
+  "Build in layers: model, data and tools, guardrails, monitoring, feedback.",
+  "Guardrails check inputs and outputs.",
+  "Monitoring watches errors, cost, speed and quality in live use.",
+  "User feedback becomes new test cases.",
+  "Write launch gates first, then measure."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What does a guardrail do?",
+   "options": [
+    "Trains the model",
+    "Checks or blocks bad input and output",
+    "Makes it cheaper",
+    "Stores documents"
+   ],
+   "answer": 1,
+   "why": "It is a safety check around the model."
+  },
+  {
+   "type": "mc",
+   "q": "Why watch an AI app after launch even if no errors appear?",
+   "options": [
+    "Quality can drop silently, so sample live answers",
+    "Errors are the only thing that can go wrong",
+    "Monitoring is only needed before launch",
+    "Users always report every bad answer"
+   ],
+   "answer": 0,
+   "why": "Model updates or new kinds of questions can lower quality."
+  },
+  {
+   "type": "mc",
+   "q": "A user clicks thumbs down with a comment. What is the best use?",
+   "options": [
+    "Ignore it",
+    "Review it and, if real, add it as a test case",
+    "Delete it",
+    "Show it to all users"
+   ],
+   "answer": 1,
+   "why": "Real failures are the best new tests."
+  },
+  {
+   "type": "mc",
+   "q": "Your normal cases pass their gate, but risky cases fall just short. What do you decide?",
+   "options": [
+    "Launch: the average is close enough",
+    "Do not launch yet: one gate was missed",
+    "Lower the gate to match the result",
+    "Delete the risky cases and launch"
+   ],
+   "answer": 1,
+   "why": "Gates are written first and then followed."
+  },
+  {
+   "type": "mc",
+   "q": "When should you decide your launch gates?",
+   "options": [
+    "After, so they match the results",
+    "Only if something goes wrong",
+    "Never: a feeling is enough",
+    "Before, so you cannot bend them to fit"
+   ],
+   "answer": 3,
+   "why": "Write gates first, then measure."
+  },
+  {
+   "type": "mc",
+   "q": "Part 12 review: why do agents need hard limits?",
+   "options": [
+    "They look nicer",
+    "They can loop or act wrongly, costing money or causing harm",
+    "Tokens are free",
+    "Limits make them smarter"
+   ],
+   "answer": 1,
+   "why": "Max steps, max cost and approvals stop runaway behaviour.",
+   "review": "Part 12"
+  }
+ ]
+}

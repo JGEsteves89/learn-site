@@ -1,18 +1,149 @@
-{"slides":[
-{"t":"text","title":"Hook: the AI does not know your documents","bullets":["It has never seen your school rules, your contracts, or last week's news.","If you ask, it may guess.","Fix: **look up** the facts first, then ask."]},
-{"t":"key","term":"RAG (retrieval-augmented generation)","def":"First search your own documents for the parts that matter, then give those parts to the model with the question, so it answers from them.","note":"From Lewis et al. (2020). It is the most common way to add private knowledge."},
-{"t":"flow","title":"RAG in 4 steps","items":["User asks a question","Search finds the best matching pieces of your documents","The pieces + the question go into the prompt","The model answers from those pieces, and can cite them"],"caption":"If the search is bad, the answer will be bad."},
-{"t":"key","term":"Embedding","def":"A list of numbers that stands for the meaning of a text. Texts with similar meaning get similar numbers.","note":"\"carro\" and \"automóvel\" end up close. \"carro\" and \"banana\" end up far."},
-{"t":"text","title":"Search by meaning","bullets":["Turn every document piece into an embedding. Store them (a **vector database** or even a simple file).","Turn the question into an embedding.","Return the pieces that are **closest** in meaning."],"note":"Keyword search finds exact words. Meaning search also finds different words with the same sense. Many systems use both."},
-{"t":"think","q":"When is RAG better than just pasting everything into the prompt?","a":"When you have more text than fits in the window, when the text changes often, or when cost matters. Sending only the 3 best pieces is cheaper and often more accurate."},
-{"t":"text","title":"A gain you can test","bullets":["Answers can show the **source**, so a person can verify.","Updating knowledge = update the documents. No retraining.","Test: does it say \"not in the documents\" when there is no answer?"]}
-],
-"summary":["RAG = search your documents first, then answer from what was found.","An embedding is numbers that stand for meaning. Close numbers = close meaning.","Meaning search finds the pieces closest to the question.","RAG makes knowledge easy to update and answers easy to check.","Bad search means bad answers."],
-"test":[
-{"type":"mc","q":"What does RAG do?","options":["Trains the model again","Finds relevant document pieces and puts them in the prompt","Makes the model faster","Deletes old chats"],"answer":1,"why":"Retrieval first, then generation from what was found."},
-{"type":"recall","q":"Explain \"embedding\" to a non-technical friend.","model":"A list of numbers that captures the meaning of a text. Texts with similar meaning get similar numbers, so a computer can search by meaning."},
-{"type":"mc","q":"A user asks about a rule changed last week. Which setup gives the newest answer with the least work?","options":["Retrain the model","RAG over the updated rule documents","Raise the temperature","Wait for a new model"],"answer":1,"why":"With RAG you just update the documents."},
-{"type":"mc","q":"A RAG helper gives a wrong answer, and the right piece was never found by the search. Where is the bug?","options":["The model's writing","The retrieval (search) step","The user","The colours"],"answer":1,"why":"The model never saw the needed text. Test search and answer separately."},
-{"type":"tf","q":"RAG removes the need to test for made-up facts.","answer":false,"why":"The model can still ignore or misread the pieces. Test questions with no answer too."},
-{"type":"mc","q":"Part 2 review: why can a long document hurt a RAG prompt?","options":["It cannot","It uses window room and facts can get lost in the middle","Tokens are free","It makes the model slower for no reason"],"answer":1,"why":"Everything shares the window. Sending only the best pieces is better.","review":"Part 2"}
-]}
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "Hook: the AI does not know your documents",
+   "bullets": [
+    "It has never seen your school rules, your contracts, or last week's news.",
+    "If you ask, it may guess.",
+    "Fix: **look up** the facts first, then ask."
+   ]
+  },
+  {
+   "t": "key",
+   "term": "RAG (retrieval-augmented generation)",
+   "def": "First search your own documents for the parts that matter, then give those parts to the model with the question, so it answers from them.",
+   "note": "From Lewis et al. (2020). It is the most common way to add private knowledge."
+  },
+  {
+   "t": "flow",
+   "title": "RAG in 4 steps",
+   "items": [
+    "User asks a question",
+    "Search finds the best matching pieces of your documents",
+    "The pieces + the question go into the prompt",
+    "The model answers from those pieces, and can cite them"
+   ],
+   "caption": "If the search is bad, the answer will be bad."
+  },
+  {
+   "t": "key",
+   "term": "Embedding",
+   "def": "A list of numbers that stands for the meaning of a text. Texts with similar meaning get similar numbers.",
+   "note": "\"carro\" and \"automóvel\" end up close. \"carro\" and \"banana\" end up far."
+  },
+  {
+   "t": "text",
+   "title": "Search by meaning",
+   "bullets": [
+    "Turn every document piece into an embedding. Store them (a **vector database** or even a simple file).",
+    "Turn the question into an embedding.",
+    "Return the pieces that are **closest** in meaning."
+   ],
+   "note": "Keyword search finds exact words. Meaning search also finds different words with the same sense. Many systems use both."
+  },
+  {
+   "t": "think",
+   "q": "When is RAG better than just pasting everything into the prompt?",
+   "options": [
+    "When the document is one short line",
+    "When the answer needs no documents",
+    "When you want every page sent each time",
+    "When there is too much text or it changes often"
+   ],
+   "answer": 3,
+   "why": "Sending only the best pieces is cheaper and often more accurate."
+  },
+  {
+   "t": "text",
+   "title": "A gain you can test",
+   "bullets": [
+    "Answers can show the **source**, so a person can verify.",
+    "Updating knowledge = update the documents. No retraining.",
+    "Test: does it say \"not in the documents\" when there is no answer?"
+   ]
+  }
+ ],
+ "summary": [
+  "RAG = search your documents first, then answer from what was found.",
+  "An embedding is numbers that stand for meaning. Close numbers = close meaning.",
+  "Meaning search finds the pieces closest to the question.",
+  "RAG makes knowledge easy to update and answers easy to check.",
+  "Bad search means bad answers."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "What does RAG do?",
+   "options": [
+    "Trains the model again",
+    "Finds relevant document pieces and puts them in the prompt",
+    "Makes the model faster",
+    "Deletes old chats"
+   ],
+   "answer": 1,
+   "why": "Retrieval first, then generation from what was found."
+  },
+  {
+   "type": "mc",
+   "q": "What is an embedding?",
+   "options": [
+    "A copy of the text in a smaller font",
+    "The price of each word",
+    "Numbers that stand for the meaning of a text",
+    "A password for the documents"
+   ],
+   "answer": 2,
+   "why": "Close numbers mean close meaning, so a computer can search by meaning."
+  },
+  {
+   "type": "mc",
+   "q": "A user asks about a rule changed last week. Which setup gives the newest answer with the least work?",
+   "options": [
+    "Retrain the model",
+    "RAG over the updated rule documents",
+    "Raise the temperature",
+    "Wait for a new model"
+   ],
+   "answer": 1,
+   "why": "With RAG you just update the documents."
+  },
+  {
+   "type": "mc",
+   "q": "A RAG helper gives a wrong answer, and the right piece was never found by the search. Where is the bug?",
+   "options": [
+    "The model's writing",
+    "The retrieval (search) step",
+    "The user",
+    "The colours"
+   ],
+   "answer": 1,
+   "why": "The model never saw the needed text. Test search and answer separately."
+  },
+  {
+   "type": "mc",
+   "q": "With RAG, can you stop testing for made-up facts?",
+   "options": [
+    "Yes: it can only repeat the documents",
+    "Yes: search never fails",
+    "No: RAG always invents facts",
+    "No: the model can still misread or ignore the pieces"
+   ],
+   "answer": 3,
+   "why": "Test questions with no answer too."
+  },
+  {
+   "type": "mc",
+   "q": "Part 2 review: why can a long document hurt a RAG prompt?",
+   "options": [
+    "It cannot",
+    "It uses window room and facts can get lost in the middle",
+    "Tokens are free",
+    "It makes the model slower for no reason"
+   ],
+   "answer": 1,
+   "why": "Everything shares the window. Sending only the best pieces is better.",
+   "review": "Part 2"
+  }
+ ]
+}

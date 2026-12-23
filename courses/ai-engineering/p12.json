@@ -1,18 +1,154 @@
-{"slides":[
-{"t":"text","title":"Hook: from answering to doing","bullets":["A chatbot answers. An **agent** also takes steps.","It can search, run a calculation, write a file, book a slot.","More power means more ways to go wrong."]},
-{"t":"key","term":"Agent","def":"An AI system that decides its own next step in a loop: think, use a tool, look at the result, repeat, until the goal is done.","note":"A **tool** is a function it may call: search, database, calendar, email."},
-{"t":"flow","title":"The agent loop","items":["Read the goal and what happened so far","Choose an action (a tool call) or finish","The tool runs and returns a result","Go back to the start with the new result"],"caption":"This pattern is called ReAct: reasoning plus acting (Yao et al. 2022)."},
-{"t":"text","title":"Keep it simple first","bullets":["Often a **fixed chain** of steps is enough (more steady and cheaper).","Use an agent only when the steps cannot be known in advance.","Start with few tools and clear limits."],"note":"This is the advice from Anthropic's guide to building agents."},
-{"t":"example","title":"Why errors add up","problem":"Each step of an agent is right 90% of the time. A task needs 5 steps in a row. What is the chance it all goes right?","steps":["0.9 × 0.9 × 0.9 × 0.9 × 0.9.","0.9 squared = 0.81; cubed = 0.729; to the 4th = 0.656; to the 5th = 0.59."],"answer":"About 59%. Many steps lower the total chance fast. This is why agents need testing at each step."},
-{"t":"text","title":"How to test an agent","bullets":["Test each **tool call**: right tool, right inputs.","Test the whole task: did it reach the goal?","Set **limits**: max steps, max cost, a stop button.","Test bad tool results: errors, empty answers."]},
-{"t":"think","q":"An agent can delete files. What rule do you add first?","a":"Do not give it delete power, or require a person to approve each delete. Give the least power it needs, and keep a log of every action."}
-],
-"summary":["An agent loops: choose action, run tool, read result, repeat.","A tool is a function the agent may call.","Use a fixed chain when you can. Use an agent only when needed.","Chances multiply over steps, so long tasks fail more.","Test tool calls, the whole task, and limits (steps, cost, approval)."],
-"test":[
-{"type":"num","q":"Each step is right 80% of the time. What is the chance that 3 steps in a row are all right (in %)?","answer":51.2,"tol":0.5,"unit":"%","why":"0.8 × 0.8 × 0.8 = 0.512."},
-{"type":"mc","q":"The task is always the same 3 steps: read letter, extract fields, write a reply. What is the best design?","options":["A free agent with 10 tools","A fixed chain of 3 steps","No testing","A bigger window"],"answer":1,"why":"Known steps work better as a fixed chain: steadier, cheaper, easier to test."},
-{"type":"recall","q":"What is an agent, and what is a tool?","model":"An agent is an AI that decides its next step in a loop until the goal is done. A tool is a function it can call, like search, calendar or email."},
-{"type":"mc","q":"Which limit protects you from an agent that loops forever and burns money?","options":["A higher temperature","A maximum number of steps and a maximum cost","A longer prompt","More tools"],"answer":1,"why":"Hard limits stop runaway loops."},
-{"type":"tf","q":"For an agent, it is enough to test only the final answer.","answer":false,"why":"A right final answer can hide wrong tool calls or risky actions. Test steps too."},
-{"type":"mc","q":"Part 9 review: how can an agent be tricked by a web page it reads?","options":["It cannot","Indirect prompt injection: hidden text in the page gives it new orders","By its temperature","By its token price"],"answer":1,"why":"Content the agent reads can contain instructions. Limit its power and check actions.","review":"Part 9"}
-]}
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "Hook: from answering to doing",
+   "bullets": [
+    "A chatbot answers. An **agent** also takes steps.",
+    "It can search, run a calculation, write a file, book a slot.",
+    "More power means more ways to go wrong."
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Agent",
+   "def": "An AI system that decides its own next step in a loop: think, use a tool, look at the result, repeat, until the goal is done.",
+   "note": "A **tool** is a function it may call: search, database, calendar, email."
+  },
+  {
+   "t": "flow",
+   "title": "The agent loop",
+   "items": [
+    "Read the goal and what happened so far",
+    "Choose an action (a tool call) or finish",
+    "The tool runs and returns a result",
+    "Go back to the start with the new result"
+   ],
+   "caption": "This pattern is called ReAct: reasoning plus acting (Yao et al. 2022)."
+  },
+  {
+   "t": "text",
+   "title": "Keep it simple first",
+   "bullets": [
+    "Often a **fixed chain** of steps is enough (more steady and cheaper).",
+    "Use an agent only when the steps cannot be known in advance.",
+    "Start with few tools and clear limits."
+   ],
+   "note": "This is the advice from Anthropic's guide to building agents."
+  },
+  {
+   "t": "example",
+   "title": "Why errors add up",
+   "problem": "Each step of an agent is right 90% of the time. A task needs 5 steps in a row. What is the chance it all goes right?",
+   "steps": [
+    "0.9 × 0.9 × 0.9 × 0.9 × 0.9.",
+    "0.9 squared = 0.81; cubed = 0.729; to the 4th = 0.656; to the 5th = 0.59."
+   ],
+   "answer": "About 59%. Many steps lower the total chance fast. This is why agents need testing at each step."
+  },
+  {
+   "t": "text",
+   "title": "How to test an agent",
+   "bullets": [
+    "Test each **tool call**: right tool, right inputs.",
+    "Test the whole task: did it reach the goal?",
+    "Set **limits**: max steps, max cost, a stop button.",
+    "Test bad tool results: errors, empty answers."
+   ]
+  },
+  {
+   "t": "think",
+   "q": "An agent can delete files. What rule do you add first?",
+   "options": [
+    "Delete fast so users do not wait",
+    "Trust it if the prompt says \"be careful\"",
+    "Give it more tools",
+    "Delete only after a person approves each one"
+   ],
+   "answer": 3,
+   "why": "Give the least power it needs and keep a log."
+  }
+ ],
+ "summary": [
+  "An agent loops: choose action, run tool, read result, repeat.",
+  "A tool is a function the agent may call.",
+  "Use a fixed chain when you can. Use an agent only when needed.",
+  "Chances multiply over steps, so long tasks fail more.",
+  "Test tool calls, the whole task, and limits (steps, cost, approval)."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "The task is always the same 3 steps: read letter, extract fields, write a reply. What is the best design?",
+   "options": [
+    "A free agent with 10 tools",
+    "A fixed chain of 3 steps",
+    "No testing",
+    "A bigger window"
+   ],
+   "answer": 1,
+   "why": "Known steps work better as a fixed chain: steadier, cheaper, easier to test."
+  },
+  {
+   "type": "mc",
+   "q": "What is an agent, and what is a tool?",
+   "options": [
+    "An agent is a test; a tool is its score",
+    "An agent is a document; a tool is a chunk",
+    "An agent is a fixed script; a tool is its user",
+    "An agent picks its next step in a loop; a tool is a function it calls"
+   ],
+   "answer": 3,
+   "why": "Tools include search, calendar or email."
+  },
+  {
+   "type": "mc",
+   "q": "Which limit protects you from an agent that loops forever and burns money?",
+   "options": [
+    "A higher temperature",
+    "A maximum number of steps and a maximum cost",
+    "A longer prompt",
+    "More tools"
+   ],
+   "answer": 1,
+   "why": "Hard limits stop runaway loops."
+  },
+  {
+   "type": "mc",
+   "q": "For an agent, is testing the final answer enough?",
+   "options": [
+    "Yes: only the result matters",
+    "No: check the steps and tool calls too",
+    "Yes: agents never call the wrong tool",
+    "No: agents cannot be tested"
+   ],
+   "answer": 1,
+   "why": "A right answer can hide risky actions."
+  },
+  {
+   "type": "mc",
+   "q": "Part 9 review: how can an agent be tricked by a web page it reads?",
+   "options": [
+    "It cannot",
+    "Indirect prompt injection: hidden text in the page gives it new orders",
+    "By its temperature",
+    "By its token price"
+   ],
+   "answer": 1,
+   "why": "Content the agent reads can contain instructions. Limit its power and check actions.",
+   "review": "Part 9"
+  },
+  {
+   "type": "mc",
+   "q": "Why do long agent tasks fail more often than short ones?",
+   "options": [
+    "The model gets tired after a few minutes",
+    "Long tasks use a different language",
+    "Each step can go wrong, and the chances add up over many steps",
+    "Tools stop working after the first call"
+   ],
+   "answer": 2,
+   "why": "Use a fixed chain when you can."
+  }
+ ]
+}

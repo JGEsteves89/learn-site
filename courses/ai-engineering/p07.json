@@ -1,18 +1,154 @@
-{"slides":[
-{"t":"text","title":"Hook: the test set is your most valuable thing","bullets":["Models change every few months. Your test set stays.","With it you can switch models and know the result in an hour.","It is the AI version of a regression suite."]},
-{"t":"key","term":"Test set (eval set)","def":"A fixed list of tasks, each with what a good answer looks like, that you run every time you change the model, prompt or data.","note":"Keep it in a file under version control."},
-{"t":"flow","title":"How to build it","items":["Collect real tasks (from users, emails, support questions)","Add odd cases: empty, very long, wrong language, tricks","Write ground truth and criteria for each","Run, score, read failures, add new cases"],"caption":"Start with 20 tasks. Grow it with every real failure."},
-{"t":"text","title":"Cover the cases","bullets":["**Normal:** the common questions.","**Edge:** no answer exists, mixed languages, typos.","**Risky:** private data, harmful requests, attacks.","Tag each case so you can see scores per group."]},
-{"t":"example","title":"Read the score by group","problem":"Overall pass rate: 80% on 50 tasks. By group: normal 30 of 30 pass; edge 10 of 15; risky 0 of 5. Is 80% a good summary?","steps":["Passes: 30 + 10 + 0 = 40 of 50 = 80%.","Edge: 10/15 = 67%. Risky: 0/5 = 0%.","The average hides a total failure in risky cases."],"answer":"No. Always report by group. A 0% in risky cases can block the launch."},
-{"t":"think","q":"After launch, a user finds a bug. What do you do with it?","a":"Add it to the test set as a new case, fix the problem, and keep the case forever so it never comes back."},
-{"t":"text","title":"Mistakes to avoid","bullets":["Only easy tasks: the score looks great and means little.","Test tasks used inside the prompt as examples: the model has seen the answer. Keep them apart.","Changing the test set and the prompt at the same time: you cannot tell which helped."]}
-],
-"summary":["A test set is a fixed list of tasks with ground truth and criteria.","Start small (about 20), grow with every real failure.","Include normal, edge and risky cases, and tag them.","Report score by group, not only the average.","Keep test tasks out of your prompt examples."],
-"test":[
-{"type":"num","q":"A test set has 40 normal cases (36 pass) and 10 risky cases (5 pass). What is the overall pass rate in %?","answer":82,"tol":0.5,"unit":"%","why":"(36 + 5) / 50 = 41 / 50 = 0.82."},
-{"type":"num","q":"In the same set, what is the pass rate on the risky cases in %?","answer":50,"tol":0.5,"unit":"%","why":"5 / 10 = 0.5. The overall 82% hides this."},
-{"type":"mc","q":"A user finds a wrong answer in production. What is the best action?","options":["Ignore: one case","Add it to the test set, fix, and keep it","Delete the user's message","Raise the temperature"],"answer":1,"why":"A real failure is the best new test case. Keeping it prevents the same bug later."},
-{"type":"recall","q":"Why report scores by group (normal, edge, risky) and not only one average?","model":"An average can hide a bad group, like 0% on risky cases. Groups show where the real problems are."},
-{"type":"mc","q":"You copied three test tasks into the prompt as examples. What is the problem?","options":["Nothing","The model has seen those answers, so the score is too high","The prompt is too short","The tasks are too hard"],"answer":1,"why":"Test data must stay separate. Otherwise you measure memory, not skill."},
-{"type":"mc","q":"Part 5 review: which task is best checked with an exact check?","options":["A friendly reply to a complaint","Return the postcode from an address as text","A summary of a long report","A slogan"],"answer":1,"why":"One right value means exact checking works.","review":"Part 5"}
-]}
+{
+ "slides": [
+  {
+   "t": "text",
+   "title": "Hook: the test set is your most valuable thing",
+   "bullets": [
+    "Models change every few months. Your test set stays.",
+    "With it you can switch models and know the result in an hour.",
+    "It is the AI version of a regression suite."
+   ]
+  },
+  {
+   "t": "key",
+   "term": "Test set (eval set)",
+   "def": "A fixed list of tasks, each with what a good answer looks like, that you run every time you change the model, prompt or data.",
+   "note": "Keep it in a file under version control."
+  },
+  {
+   "t": "flow",
+   "title": "How to build it",
+   "items": [
+    "Collect real tasks (from users, emails, support questions)",
+    "Add odd cases: empty, very long, wrong language, tricks",
+    "Write ground truth and criteria for each",
+    "Run, score, read failures, add new cases"
+   ],
+   "caption": "Start with 20 tasks. Grow it with every real failure."
+  },
+  {
+   "t": "text",
+   "title": "Cover the cases",
+   "bullets": [
+    "**Normal:** the common questions.",
+    "**Edge:** no answer exists, mixed languages, typos.",
+    "**Risky:** private data, harmful requests, attacks.",
+    "Tag each case so you can see scores per group."
+   ]
+  },
+  {
+   "t": "example",
+   "title": "Read the score by group",
+   "problem": "Overall pass rate: 80% on 50 tasks. By group: normal 30 of 30 pass; edge 10 of 15; risky 0 of 5. Is 80% a good summary?",
+   "steps": [
+    "Passes: 30 + 10 + 0 = 40 of 50 = 80%.",
+    "Edge: 10/15 = 67%. Risky: 0/5 = 0%.",
+    "The average hides a total failure in risky cases."
+   ],
+   "answer": "No. Always report by group. A 0% in risky cases can block the launch."
+  },
+  {
+   "t": "think",
+   "q": "After launch, a user finds a bug. What do you do with it?",
+   "options": [
+    "Add it to the test set, fix it, and keep the case",
+    "Delete the report once it is fixed",
+    "Wait until ten users report it",
+    "Put it in the prompt as an example and test it"
+   ],
+   "answer": 0,
+   "why": "Then it cannot come back unnoticed."
+  },
+  {
+   "t": "text",
+   "title": "Mistakes to avoid",
+   "bullets": [
+    "Only easy tasks: the score looks great and means little.",
+    "Test tasks used inside the prompt as examples: the model has seen the answer. Keep them apart.",
+    "Changing the test set and the prompt at the same time: you cannot tell which helped."
+   ]
+  }
+ ],
+ "summary": [
+  "A test set is a fixed list of tasks with ground truth and criteria.",
+  "Start small (about 20), grow with every real failure.",
+  "Include normal, edge and risky cases, and tag them.",
+  "Report score by group, not only the average.",
+  "Keep test tasks out of your prompt examples."
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "A user finds a wrong answer in production. What is the best action?",
+   "options": [
+    "Ignore: one case",
+    "Add it to the test set, fix, and keep it",
+    "Delete the user's message",
+    "Raise the temperature"
+   ],
+   "answer": 1,
+   "why": "A real failure is the best new test case. Keeping it prevents the same bug later."
+  },
+  {
+   "type": "mc",
+   "q": "Why report scores by group (normal, edge, risky) and not only one average?",
+   "options": [
+    "Averages are not allowed in testing",
+    "Groups make the model faster",
+    "An average can hide a group that fails badly",
+    "One number is too hard to calculate"
+   ],
+   "answer": 2,
+   "why": "Groups show where the real problems are."
+  },
+  {
+   "type": "mc",
+   "q": "You copied three test tasks into the prompt as examples. What is the problem?",
+   "options": [
+    "Nothing",
+    "The model has seen those answers, so the score is too high",
+    "The prompt is too short",
+    "The tasks are too hard"
+   ],
+   "answer": 1,
+   "why": "Test data must stay separate. Otherwise you measure memory, not skill."
+  },
+  {
+   "type": "mc",
+   "q": "Part 5 review: which task is best checked with an exact check?",
+   "options": [
+    "A friendly reply to a complaint",
+    "Return the postcode from an address as text",
+    "A summary of a long report",
+    "A slogan"
+   ],
+   "answer": 1,
+   "why": "One right value means exact checking works.",
+   "review": "Part 5"
+  },
+  {
+   "type": "mc",
+   "q": "What belongs in a good first test set?",
+   "options": [
+    "Only easy cases that are sure to pass",
+    "Only the cases used as prompt examples",
+    "Normal, edge and risky cases, each tagged",
+    "Thousands of random sentences before starting"
+   ],
+   "answer": 2,
+   "why": "Start small, about 20, and grow with real failures."
+  },
+  {
+   "type": "mc",
+   "q": "Almost all normal cases pass, but half of the risky cases fail. What does this mean?",
+   "options": [
+    "It is ready, because most cases pass",
+    "The risky cases should be removed",
+    "The normal cases are wrong",
+    "There is a serious problem, even if the average looks good"
+   ],
+   "answer": 3,
+   "why": "Risky failures matter most."
+  }
+ ]
+}
