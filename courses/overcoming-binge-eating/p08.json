@@ -34,8 +34,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: write your own list of 5 activities.",
-   "a": "Choose ones you can **really do at night**, and keep the list where you can see it."
+   "q": "What makes a good list of other activities for urges?",
+   "options": [
+    "Big projects for some future day",
+    "Things you can really do then, kept where you see it",
+    "A list of foods you may not eat"
+   ],
+   "answer": 1,
+   "why": "Urges rise and pass."
   },
   {
    "title": "Talk about it with another reader",

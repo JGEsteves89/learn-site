@@ -36,8 +36,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: write your crisis card, 3 things.",
-   "a": "Put it where the binge usually starts."
+   "q": "Where is a crisis card most useful?",
+   "options": [
+    "Where a binge usually starts",
+    "Hidden in a drawer you never open",
+    "Only at your therapist's office"
+   ],
+   "answer": 0,
+   "why": "It has to be at hand when the crisis comes."
   },
   {
    "title": "Talk about it with another reader",

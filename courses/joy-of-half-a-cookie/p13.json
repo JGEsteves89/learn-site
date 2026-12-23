@@ -39,8 +39,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: fill in one row for today.",
-   "a": "Curiosity, not blame."
+   "q": "With what attitude should you track feelings and desire?",
+   "options": [
+    "Strict judgement of each row",
+    "Only write down the good days",
+    "Curiosity, not blame"
+   ],
+   "answer": 2,
+   "why": "Forgive and go on."
   },
   {
    "title": "Talk about it with another reader",

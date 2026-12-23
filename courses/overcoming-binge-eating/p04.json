@@ -50,8 +50,14 @@
   },
   {
    "t": "think",
-   "q": "Which road sounds most like you, or is yours different?",
-   "a": "The workbook asks you to **draw your own path**."
+   "q": "Your own story does not match either road exactly. What does the workbook ask?",
+   "options": [
+    "Pick the closest road and ignore the rest",
+    "Draw your own path",
+    "Stop, because the model is only for others"
+   ],
+   "answer": 1,
+   "why": "Many causes can keep it going."
   },
   {
    "title": "Talk about it with another reader",
@@ -67,10 +73,15 @@
  ],
  "test": [
   {
-   "type": "tf",
-   "q": "Every binge problem starts with a diet.",
-   "answer": false,
-   "why": "One road goes from painful feelings with little dieting."
+   "type": "mc",
+   "q": "Does every binge problem start with a diet?",
+   "options": [
+    "Yes: dieting is always first",
+    "No: it always starts with weight",
+    "No: one road starts from painful feelings"
+   ],
+   "answer": 2,
+   "why": "There is no single cause."
   },
   {
    "type": "mc",

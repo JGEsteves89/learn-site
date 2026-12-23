@@ -73,14 +73,13 @@ function slideHTML(s) {
     case 'flow': return tag('Picture') + `<h2>${esc(s.title)}</h2><div class="flow">${s.items.map((x, i) => (i ? '<span>↓</span>' : '') + `<div>${md(x)}</div>`).join('')}</div><p class="cap">${md(s.caption || '')}</p>`;
     case 'bars': { const max = Math.max(...s.data.map(d => d[1]));
       return tag('Picture') + `<h2>${esc(s.title)}</h2><div class="bars">${s.data.map(d => `<div class="b"><div class="l"><span>${esc(d[0])}</span><b>${esc(d[1])}${esc(s.unit || '')}</b></div><div class="tr"><i style="width:${Math.max(2, d[1] / max * 100)}%"></i></div></div>`).join('')}</div><p class="cap">${md(s.caption || '')}</p>`; }
-    case 'think': return tag('Stop and think') + `<h2>${md(s.q)}</h2>` + (s.options ? `${optionsHTML(s)}<div id="tfb"></div>` : `<button class="btn alt" data-reveal>Show the answer</button><div class="box" hidden>${md(s.a)}</div>`);
+    case 'think': return tag('Stop and think') + `<h2>${md(s.q)}</h2>` + `${optionsHTML(s)}<div id="tfb"></div>`;
     case 'summary': return tag('Summary') + `<h2>${esc(s.title)}</h2><ul>${s.items.map(x => `<li>${md(x)}</li>`).join('')}</ul>`;
     default: return (s.title ? `<h2>${esc(s.title)}</h2>` : '') + `<ul>${(s.bullets || []).map(x => `<li>${md(x)}</li>`).join('')}</ul>` + (s.note ? `<div class="box">${md(s.note)}</div>` : '');
   }
 }
 
 // Multiple choice options, in random order (data-k keeps the original index).
-const norm = (q) => q.type === 'tf' ? Object.assign({}, q, { options: ['True', 'False'], answer: q.answer ? 0 : 1 }) : q;
 const optionsHTML = (q) => shuffle(q.options.map((o, k) => k)).map(k => `<button class="opt" data-k="${k}">${md(q.options[k])}</button>`).join('');
 const markOptions = (right, pick) => $app.querySelectorAll('.opt').forEach(o => { const k = +o.dataset.k; o.classList.remove('sel'); if (k === right) o.classList.add('right'); else if (k === pick) o.classList.add('wrong'); });
 const feedback = (ok, why) => `<div class="fb ${ok ? 'ok' : 'no'}"><b>${ok ? 'Correct.' : 'Not quite.'}</b> ${md(why || '')}</div>`;
@@ -100,8 +99,6 @@ function slides(c, part, data) {
     <div class="card" id="card">${slideHTML(all[i])}</div>
     <div class="nav"><button class="btn alt" id="prev" ${i ? '' : 'disabled'}>‹ Back</button>
     ${i < all.length - 1 ? '<button class="btn" id="next">Next ›</button>' : `<a class="btn" href="#/${c.id}/${part.id}/test">Start the test ›</a>`}</div>`;
-    const r = $app.querySelector('[data-reveal]');
-    if (r) r.onclick = () => { r.hidden = true; r.nextElementSibling.hidden = false; };
     const s = all[i]; let done = false;
     $app.querySelectorAll('.opt').forEach(o => o.onclick = () => { if (done) return; done = true; const k = +o.dataset.k; markOptions(s.answer, k); document.getElementById('tfb').innerHTML = feedback(k === s.answer, s.why); });
     const p = document.getElementById('prev'), n = document.getElementById('next');
@@ -128,7 +125,7 @@ function runTest(c, part, qs, title) {
   $crumb.textContent = title;
   let i = 0, score = 0, checked = false, pick = null;
   function draw() {
-    const q = norm(qs[i]);
+    const q = qs[i];
     $app.innerHTML = `<p class="mute">${q.from ? 'From: ' + esc(q.from) + ' · ' : ''}${q.review ? 'Review from ' + esc(q.review) + ' · ' : ''}Question ${i + 1} of ${qs.length}</p><div class="bar"><i style="width:${i / qs.length * 100}%"></i></div>
     <h2>${md(q.q)}</h2>${optionsHTML(q)}<div id="fb"></div><button class="btn" id="go" disabled>Check</button>`;
     const go = document.getElementById('go');

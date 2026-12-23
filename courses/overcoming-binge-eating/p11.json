@@ -36,8 +36,14 @@
   },
   {
    "t": "think",
-   "q": "Which food rule do you break most often?",
-   "a": "Strict rules that break are a common start of a binge."
+   "q": "Why notice which food rule you break most often?",
+   "options": [
+    "So you can make the rule stricter",
+    "So you can skip more meals",
+    "Strict rules that break often start a binge"
+   ],
+   "answer": 2,
+   "why": "Stop the binges first, then think about weight."
   },
   {
    "title": "Talk about it with another reader",

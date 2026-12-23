@@ -38,8 +38,14 @@
   },
   {
    "t": "think",
-   "q": "When in the day are you most likely to lose control, and what happened in the hours before?",
-   "a": "The book asks you to **write it down** for some days. The pattern (a long gap, a mood, a place) shows what to change first."
+   "q": "Why write down when you lose control and what came before?",
+   "options": [
+    "To see the pattern and know what to change first",
+    "To punish yourself for it",
+    "To count calories exactly"
+   ],
+   "answer": 0,
+   "why": "The pattern may be a long gap, a mood or a place."
   }
  ],
  "summary": [
@@ -61,10 +67,15 @@
    "why": "Hunger plus a broken rule leads to all-or-nothing eating."
   },
   {
-   "type": "tf",
-   "q": "Regular eating means leaving as long as you can between meals.",
-   "answer": false,
-   "why": "It means planned meals and snacks, planned ahead."
+   "type": "mc",
+   "q": "What does \"regular eating\" mean?",
+   "options": [
+    "Leaving as long as you can between meals",
+    "Eating whenever an urge arrives",
+    "Planned meals and snacks, decided ahead"
+   ],
+   "answer": 2,
+   "why": "Long gaps feed binges."
   },
   {
    "type": "mc",

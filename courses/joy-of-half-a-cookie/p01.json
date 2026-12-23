@@ -35,8 +35,14 @@
   },
   {
    "t": "think",
-   "q": "How hungry are you right now, from 1 to 10?",
-   "a": "Asking this **before eating** helps you tell hunger from habit, boredom or stress."
+   "q": "Why rate your hunger before eating?",
+   "options": [
+    "To tell hunger apart from habit, boredom or stress",
+    "To earn the right to eat",
+    "To skip any meal under 10"
+   ],
+   "answer": 0,
+   "why": "Ask before you start, not after."
   }
  ],
  "summary": [
@@ -58,10 +64,15 @@
    "why": "Pleasure drops after some bites."
   },
   {
-   "type": "tf",
-   "q": "The book asks you to forbid your favourite foods.",
-   "answer": false,
-   "why": "It teaches you to enjoy smaller amounts with attention."
+   "type": "mc",
+   "q": "What does the book say about your favourite foods?",
+   "options": [
+    "Enjoy smaller amounts with attention",
+    "Forbid them completely",
+    "Eat them only when you are stressed"
+   ],
+   "answer": 0,
+   "why": "No forbidden foods, and no all-or-nothing."
   },
   {
    "type": "mc",

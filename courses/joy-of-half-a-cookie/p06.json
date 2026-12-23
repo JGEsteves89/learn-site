@@ -27,8 +27,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: look up one food you eat often.",
-   "a": "Were you surprised?"
+   "q": "You look up a food you eat often. What is the spirit of this exercise?",
+   "options": [
+    "Find a reason to ban it",
+    "Feel guilty about past meals",
+    "Learn about your own foods with curiosity"
+   ],
+   "answer": 2,
+   "why": "Learn your foods without the food police."
   },
   {
    "title": "Talk about it with another reader",

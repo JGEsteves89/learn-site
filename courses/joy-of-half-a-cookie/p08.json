@@ -26,8 +26,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: check your hunger 3 times today.",
-   "a": "Morning, afternoon, evening."
+   "q": "Why check your hunger at several times in a day?",
+   "options": [
+    "To learn how your own hunger signal feels",
+    "To eat on every check",
+    "To find a time to stop eating for good"
+   ],
+   "answer": 0,
+   "why": "Morning, afternoon and evening can feel different."
   },
   {
    "title": "Talk about it with another reader",
@@ -41,10 +47,15 @@
  ],
  "test": [
   {
-   "type": "tf",
-   "q": "Stress and real hunger can happen together.",
-   "answer": true,
-   "why": "The author's worksheet says they do."
+   "type": "mc",
+   "q": "Can stress and real hunger happen at the same time?",
+   "options": [
+    "No: stress removes all hunger",
+    "Yes, both can be there together",
+    "No: it is always one or the other"
+   ],
+   "answer": 1,
+   "why": "The author's worksheet says they can."
   }
  ]
 }

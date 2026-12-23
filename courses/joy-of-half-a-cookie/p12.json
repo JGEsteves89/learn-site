@@ -18,8 +18,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: at your next meal, say why you chose it.",
-   "a": "A choice, not an autopilot."
+   "q": "What is the aim of saying why you chose a meal?",
+   "options": [
+    "To make it a choice, not an autopilot",
+    "To justify yourself to others",
+    "To make sure it is a diet food"
+   ],
+   "answer": 0,
+   "why": "Choose on purpose."
   },
   {
    "title": "Talk about it with another reader",
@@ -34,14 +40,14 @@
  "test": [
   {
    "type": "mc",
-   "q": "Was the chapter 12 text found?",
+   "q": "You want to choose a meal the mindful way. What do you do?",
    "options": [
-    "Yes, all of it",
-    "It does not exist",
-    "No, only its title and general ideas"
+    "Take whatever comes first, without thinking",
+    "Choose it on purpose, noticing why",
+    "Follow a list of forbidden foods"
    ],
-   "answer": 2,
-   "why": "Do not trust more than that."
+   "answer": 1,
+   "why": "The idea of this part is to choose on purpose."
   }
  ]
 }

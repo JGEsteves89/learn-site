@@ -29,8 +29,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: before eating, rate your hunger 1 to 10.",
-   "a": "Also name any other reason."
+   "q": "You are about to eat. Besides rating hunger, what should you do?",
+   "options": [
+    "Assume hunger is the only reason",
+    "Weigh yourself first",
+    "Name any other reason for wanting food"
+   ],
+   "answer": 2,
+   "why": "Many things start eating, not only hunger."
   },
   {
    "title": "Talk about it with another reader",

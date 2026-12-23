@@ -35,8 +35,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: name your feeling right now in one word.",
-   "a": "Naming is the start of handling it."
+   "q": "Why name your feeling in a word?",
+   "options": [
+    "Naming it makes it vanish at once",
+    "It shows the feeling is wrong",
+    "Naming it is the start of handling it"
+   ],
+   "answer": 2,
+   "why": "First name, then accept, then choose."
   },
   {
    "title": "Talk about it with another reader",
@@ -52,10 +58,15 @@
  ],
  "test": [
   {
-   "type": "tf",
-   "q": "Radical acceptance means you approve of what happened.",
-   "answer": false,
-   "why": "It means stopping the fight with reality."
+   "type": "mc",
+   "q": "What does radical acceptance mean?",
+   "options": [
+    "Approving of everything that happened",
+    "Giving up on any change",
+    "Stopping the fight with reality"
+   ],
+   "answer": 2,
+   "why": "You accept what is real before you change it."
   }
  ]
 }

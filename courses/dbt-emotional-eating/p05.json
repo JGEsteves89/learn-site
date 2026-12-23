@@ -30,8 +30,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: do two chain analyses this week.",
-   "a": "Use many small links. \"I was sad, so I ate\" is **too short**."
+   "q": "Which chain analysis is the most useful?",
+   "options": [
+    "\"I was sad, so I ate\"",
+    "Many small links, including what you felt",
+    "Only the foods you ate"
+   ],
+   "answer": 1,
+   "why": "Small links show where a skill could go."
   },
   {
    "title": "Talk about it with another reader",

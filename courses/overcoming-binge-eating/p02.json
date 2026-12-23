@@ -32,8 +32,14 @@
   },
   {
    "t": "think",
-   "q": "Think of your last episode. Was it a large amount, a loss of control, or both?",
-   "a": "The definition needs **both**."
+   "q": "Someone ate a large meal at a party but felt fully in control. Is it a binge?",
+   "options": [
+    "No: a binge also needs loss of control",
+    "Yes: the amount is enough",
+    "Yes: any party meal counts"
+   ],
+   "answer": 0,
+   "why": "The definition needs both."
   },
   {
    "title": "Talk about it with another reader",
@@ -60,10 +66,15 @@
    "why": "Both are needed."
   },
   {
-   "type": "tf",
-   "q": "Only people who are overweight binge.",
-   "answer": false,
-   "why": "People of any weight can."
+   "type": "mc",
+   "q": "Who can binge?",
+   "options": [
+    "Only people who are overweight",
+    "People of any weight",
+    "Only people who are dieting for the first time"
+   ],
+   "answer": 1,
+   "why": "Weight does not decide it."
   }
  ]
 }

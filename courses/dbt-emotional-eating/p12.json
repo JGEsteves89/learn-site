@@ -28,8 +28,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: plan one pleasant thing for this week that is not food.",
-   "a": "Then give it your full attention."
+   "q": "You planned a pleasant activity that is not food. How do you get the most from it?",
+   "options": [
+    "Give it your full attention",
+    "Do it while checking your phone",
+    "Use it to avoid a hard task forever"
+   ],
+   "answer": 0,
+   "why": "Plan good moments, and stay in them."
   },
   {
    "title": "Talk about it with another reader",

@@ -46,8 +46,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: breathe slowly into your belly for 2 minutes now.",
-   "a": "Practise **when calm**, so it is ready when you are not."
+   "q": "When should you practise belly breathing?",
+   "options": [
+    "Only in the middle of a binge",
+    "Only after a hard week has ended",
+    "When calm, so it is ready when you are not"
+   ],
+   "answer": 2,
+   "why": "A skill practised in calm moments is easier to use in hard ones."
   },
   {
    "title": "Talk about it with another reader",

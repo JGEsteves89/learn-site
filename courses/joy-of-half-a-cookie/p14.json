@@ -38,8 +38,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: score your last 7 days on these.",
-   "a": "Pick **one** to raise next week."
+   "q": "You review your last week and see several weak areas. What next?",
+   "options": [
+    "Pick one to improve next week",
+    "Change all of them at once",
+    "Stop checking, since it is not perfect"
+   ],
+   "answer": 0,
+   "why": "Long habits take months."
   },
   {
    "title": "Talk about it with another reader",

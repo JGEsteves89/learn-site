@@ -23,8 +23,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: eat something you like and note the bite where pleasure drops.",
-   "a": "That is a natural stop point."
+   "q": "A favourite food starts to taste less good after some bites. What is that?",
+   "options": [
+    "A sign to eat faster",
+    "A sign the food has gone bad",
+    "A natural point to stop"
+   ],
+   "answer": 2,
+   "why": "Attention helps you notice it."
   },
   {
    "title": "Talk about it with another reader",

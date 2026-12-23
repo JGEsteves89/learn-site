@@ -28,8 +28,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: compare bite 1 and bite 5.",
-   "a": "Choose what you **really** like."
+   "q": "Why compare the first bite with the fifth?",
+   "options": [
+    "To notice enjoyment fading and choose what you really like",
+    "To make the meal last all day",
+    "To prove that all food tastes the same"
+   ],
+   "answer": 0,
+   "why": "Choose quality, and taste it."
   },
   {
    "title": "Talk about it with another reader",

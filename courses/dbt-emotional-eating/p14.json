@@ -36,8 +36,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: imagine your riskiest evening, step by step, using a skill.",
-   "a": "That is **coping ahead**."
+   "q": "Your riskiest evening is coming. What is \"coping ahead\"?",
+   "options": [
+    "Try not to think about it at all",
+    "Decide to skip dinner that day",
+    "Picture it step by step, using a skill"
+   ],
+   "answer": 2,
+   "why": "Rehearsing makes the skill easier to use."
   },
   {
    "title": "Talk about it with another reader",

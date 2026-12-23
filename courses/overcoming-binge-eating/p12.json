@@ -32,8 +32,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: write what you will do the day after a binge.",
-   "a": "A written plan beats deciding while upset."
+   "q": "Why write now what you will do the day after a binge?",
+   "options": [
+    "A written plan beats deciding while upset",
+    "It makes a binge more likely to be fun",
+    "It means you never need to review again"
+   ],
+   "answer": 0,
+   "why": "Spot setbacks early and restart what helped."
   },
   {
    "title": "Talk about it with another reader",

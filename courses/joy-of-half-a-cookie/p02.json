@@ -35,8 +35,14 @@
   },
   {
    "t": "think",
-   "q": "Do your days and nights look like hers?",
-   "a": "Skipping in the day can feed the night."
+   "q": "Someone skips food all day and overeats at night. What is likely going on?",
+   "options": [
+    "The skipping in the day feeds the night",
+    "Night eating is only about willpower",
+    "The two have nothing to do with each other"
+   ],
+   "answer": 0,
+   "why": "This was the cycle the author described."
   },
   {
    "title": "Talk about it with another reader",

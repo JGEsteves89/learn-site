@@ -32,8 +32,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: take one all-or-nothing thought and add AND.",
-   "a": "Make a **card** with the sentence that works."
+   "q": "Which sentence uses AND to replace all-or-nothing thinking?",
+   "options": [
+    "\"I slipped, so the day is ruined\"",
+    "\"I must never slip again\"",
+    "\"I slipped, and I can still do the next thing well\""
+   ],
+   "answer": 2,
+   "why": "Keep the sentence that works on a card."
   },
   {
    "title": "Talk about it with another reader",

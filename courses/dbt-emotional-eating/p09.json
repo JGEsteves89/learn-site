@@ -36,8 +36,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: next urge, wait and watch it for 10 minutes.",
-   "a": "Where do you feel it in the body? Does it change?"
+   "q": "An urge arrives. What does urge surfing look like?",
+   "options": [
+    "Watch how it feels and changes, without acting",
+    "Obey it quickly so it goes away",
+    "Fight it by pretending it is not there"
+   ],
+   "answer": 0,
+   "why": "Urges do not have to be obeyed."
   },
   {
    "title": "Talk about it with another reader",

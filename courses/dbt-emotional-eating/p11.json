@@ -29,8 +29,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: pick the weakest of the six and write one plan.",
-   "a": "Track the days you did it."
+   "q": "You know sleep is your weak point. What fits the advice?",
+   "options": [
+    "Wait until everything is perfect",
+    "Start a strict diet to compensate",
+    "Write one plan for it and track the days you did it"
+   ],
+   "answer": 2,
+   "why": "Being tired, ill or hungry raises binge risk."
   },
   {
    "title": "Talk about it with another reader",

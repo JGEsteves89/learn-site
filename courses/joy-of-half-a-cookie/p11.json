@@ -37,8 +37,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: which food would you hardly miss?",
-   "a": "Start there."
+   "q": "You want to cut back a little. Where do you start?",
+   "options": [
+    "With your favourite food",
+    "With a whole meal each day",
+    "With a food you would hardly miss"
+   ],
+   "answer": 2,
+   "why": "Test it, do not force it."
   },
   {
    "title": "Talk about it with another reader",

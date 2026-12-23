@@ -27,8 +27,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: eat one thing while doing nothing else.",
-   "a": "Notice judgements and **let them go by**."
+   "q": "While eating mindfully you catch yourself judging. What do you do?",
+   "options": [
+    "Argue with it until you win",
+    "Stop eating because you failed",
+    "Notice the judgement, let it go and return to eating"
+   ],
+   "answer": 2,
+   "why": "Do one thing at a time, without judging."
   },
   {
    "title": "Talk about it with another reader",

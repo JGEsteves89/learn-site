@@ -28,8 +28,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: name one thing that works and one that blocks you.",
-   "a": "If a step is not working, **stay on it** longer before adding more."
+   "q": "A step is not working yet. What does the advice say?",
+   "options": [
+    "Add several new steps at once",
+    "Stay on it longer before adding more",
+    "Give up on the whole programme"
+   ],
+   "answer": 1,
+   "why": "Review before adding."
   },
   {
    "title": "Talk about it with another reader",

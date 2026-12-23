@@ -39,8 +39,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: which value does binge eating work against?",
-   "a": "Your values are your **reason** on hard days."
+   "q": "On a hard day, how can your values help?",
+   "options": [
+    "They make urges impossible",
+    "They replace the need for any skill",
+    "They give you your own reason to keep going"
+   ],
+   "answer": 2,
+   "why": "Ask which value binge eating works against."
   },
   {
    "title": "Talk about it with another reader",

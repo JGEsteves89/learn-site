@@ -43,8 +43,14 @@
   },
   {
    "t": "think",
-   "q": "Which principle is hardest for you to believe?",
-   "a": "Start by **noticing**, not fixing."
+   "q": "One principle feels hard to believe. How should you start?",
+   "options": [
+    "By noticing, not fixing",
+    "By forcing yourself to obey it",
+    "By dropping the whole programme"
+   ],
+   "answer": 0,
+   "why": "Curiosity comes first."
   },
   {
    "title": "Talk about it with another reader",
@@ -72,10 +78,15 @@
    "why": "That is how the book puts it."
   },
   {
-   "type": "tf",
-   "q": "The book says calories do not matter.",
-   "answer": false,
-   "why": "Calories count, without fear."
+   "type": "mc",
+   "q": "What is the book's view on calories?",
+   "options": [
+    "They do not matter at all",
+    "They count, but without fear",
+    "They are the only thing that matters"
+   ],
+   "answer": 1,
+   "why": "Food facts are part of outer wisdom."
   }
  ]
 }

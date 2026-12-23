@@ -42,8 +42,14 @@
   },
   {
    "t": "think",
-   "q": "Which feeling most often comes just before you want food when you are not hungry?",
-   "a": "Naming the feeling is the first skill. Then you can choose a response that fits **that feeling**."
+   "q": "You want food but you are not hungry. What is a helpful first step?",
+   "options": [
+    "Eat quickly so the urge ends",
+    "Name the feeling you are having",
+    "Tell yourself feelings do not matter"
+   ],
+   "answer": 1,
+   "why": "Once you name it, you can choose a response that fits that feeling."
   }
  ],
  "summary": [
@@ -65,10 +71,15 @@
    "why": "Food gives short relief, so the habit repeats."
   },
   {
-   "type": "tf",
-   "q": "After a slip, the book says you have failed and should give up for the day.",
-   "answer": false,
-   "why": "Learn from it and commit again right away."
+   "type": "mc",
+   "q": "You slip and binge. What does the book say to do next?",
+   "options": [
+    "Give up for the rest of the day",
+    "Skip meals to make up for it",
+    "Learn from it and commit again right away"
+   ],
+   "answer": 2,
+   "why": "A slip is something to learn from, not the end."
   },
   {
    "type": "mc",

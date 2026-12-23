@@ -28,8 +28,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: draw your binge count for the last weeks.",
-   "a": "A trend is more useful than one bad day."
+   "q": "Why draw your binge count over several weeks?",
+   "options": [
+    "A trend tells you more than one bad day",
+    "One bad day shows everything",
+    "So you can punish yourself for high days"
+   ],
+   "answer": 0,
+   "why": "Look at the direction, not a single point."
   },
   {
    "title": "Talk about it with another reader",

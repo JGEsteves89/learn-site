@@ -24,8 +24,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: halfway through a meal, pause and rate fullness.",
-   "a": "Then decide."
+   "q": "Halfway through a meal, what does the book suggest?",
+   "options": [
+    "Finish the plate before thinking",
+    "Pause, rate your fullness, then decide",
+    "Stop at once, always"
+   ],
+   "answer": 1,
+   "why": "Aim to stop at moderately full."
   },
   {
    "title": "Talk about it with another reader",

@@ -36,8 +36,14 @@
   },
   {
    "t": "think",
-   "q": "Which of these effects would you most like to lose?",
-   "a": "That answer is your **reason to change**. Write it down."
+   "q": "Why write down the effect you would most like to lose?",
+   "options": [
+    "It makes the effect disappear",
+    "It becomes your reason to change",
+    "It shows that nothing can change"
+   ],
+   "answer": 1,
+   "why": "Effects can be physical, mental and social."
   },
   {
    "title": "Talk about it with another reader",

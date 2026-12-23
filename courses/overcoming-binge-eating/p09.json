@@ -39,8 +39,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: do a binge analysis of your last episode.",
-   "a": "Look for the **first** thing that went wrong, not the last."
+   "q": "In a binge analysis, what are you mainly looking for?",
+   "options": [
+    "Only the last food eaten",
+    "Someone else to blame",
+    "The first thing that went wrong"
+   ],
+   "answer": 2,
+   "why": "Early links are the easiest to change."
   },
   {
    "title": "Talk about it with another reader",

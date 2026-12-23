@@ -41,8 +41,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: write tomorrow's eating times now.",
-   "a": "Plan **times** first. Do not skip the next one after a slip."
+   "q": "You binged in the afternoon. What about the next planned time?",
+   "options": [
+    "Skip it to make up for the binge",
+    "Keep it and eat as planned",
+    "Wait until the next day"
+   ],
+   "answer": 1,
+   "why": "After a slip, go back to the plan."
   },
   {
    "title": "Talk about it with another reader",
@@ -70,10 +76,15 @@
    "why": "Skipping sets up the next binge."
   },
   {
-   "type": "tf",
-   "q": "Regular eating is mainly about eating less.",
-   "answer": false,
-   "why": "It is about planned times, so hunger does not build up."
+   "type": "mc",
+   "q": "What is the main point of regular eating?",
+   "options": [
+    "Eating as little as possible",
+    "Never eating snacks",
+    "Planned times, so hunger does not build up"
+   ],
+   "answer": 2,
+   "why": "Three meals and two or three snacks."
   }
  ]
 }

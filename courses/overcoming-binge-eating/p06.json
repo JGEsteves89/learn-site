@@ -53,8 +53,14 @@
   },
   {
    "t": "think",
-   "q": "Exercise: write down today's eating, with place and feeling.",
-   "a": "Do it **at the moment**, not from memory at night."
+   "q": "When is the best time to write your food record?",
+   "options": [
+    "From memory at night",
+    "At the moment you eat",
+    "Once at the end of the week"
+   ],
+   "answer": 1,
+   "why": "Records written at the time are more exact."
   },
   {
    "title": "Talk about it with another reader",
